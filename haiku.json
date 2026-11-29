@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-11-28T12:34:33.871903+00:00",
- "data": "2026-11-28",
- "testo": "Cielo di piombo\nnel forno del fornaio\nrossa la brace",
- "nota": "Osservato il bagliore del forno a legna in una fredda mattina coperta.",
+ "aggiornato": "2026-11-29T12:47:21.456078+00:00",
+ "data": "2026-11-29",
+ "testo": "Sole tra nubi\nsul finestrino appannato\ndito di un bimbo",
+ "nota": "Un bambino disegna sul vetro di un'auto parcheggiata al freddo.",
  "archivio": [
+  {
+   "data": "2026-11-29",
+   "testo": "Sole tra nubi\nsul finestrino appannato\ndito di un bimbo",
+   "nota": "Un bambino disegna sul vetro di un'auto parcheggiata al freddo."
+  },
   {
    "data": "2026-11-28",
    "testo": "Cielo di piombo\nnel forno del fornaio\nrossa la brace",
@@ -448,11 +453,6 @@
    "data": "2026-09-01",
    "testo": "Grigia mattina\nsul muro dell'orto scioglie\nla vite un pampino",
    "nota": "Sul muro dell'orto una foglia di vite già si arrossa nel cielo coperto."
-  },
-  {
-   "data": "2026-08-31",
-   "testo": "Sole già basso\nsul portone di quercia\ngraffio di gatto",
-   "nota": "Nel tardo pomeriggio sereno un gatto affila le unghie su un vecchio portone."
   }
  ]
 }
