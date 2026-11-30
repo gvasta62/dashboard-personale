@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-11-29T12:47:21.456078+00:00",
- "data": "2026-11-29",
- "testo": "Sole tra nubi\nsul finestrino appannato\ndito di un bimbo",
- "nota": "Un bambino disegna sul vetro di un'auto parcheggiata al freddo.",
+ "aggiornato": "2026-11-30T14:43:21.051442+00:00",
+ "data": "2026-11-30",
+ "testo": "Sole radente\nsull'uscio del tabacchi\nscalda un anziano",
+ "nota": "Un vecchio fermo al sole di fine novembre davanti a un negozio.",
  "archivio": [
+  {
+   "data": "2026-11-30",
+   "testo": "Sole radente\nsull'uscio del tabacchi\nscalda un anziano",
+   "nota": "Un vecchio fermo al sole di fine novembre davanti a un negozio."
+  },
   {
    "data": "2026-11-29",
    "testo": "Sole tra nubi\nsul finestrino appannato\ndito di un bimbo",
@@ -448,11 +453,6 @@
    "data": "2026-09-02",
    "testo": "Cielo coperto\nsul banco del mercato\nmele annerite",
    "nota": "Al mercato di settembre le prime mele di stagione, ammaccate sotto il grigio."
-  },
-  {
-   "data": "2026-09-01",
-   "testo": "Grigia mattina\nsul muro dell'orto scioglie\nla vite un pampino",
-   "nota": "Sul muro dell'orto una foglia di vite già si arrossa nel cielo coperto."
   }
  ]
 }
