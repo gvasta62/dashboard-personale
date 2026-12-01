@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-11-30T14:43:21.051442+00:00",
- "data": "2026-11-30",
- "testo": "Sole radente\nsull'uscio del tabacchi\nscalda un anziano",
- "nota": "Un vecchio fermo al sole di fine novembre davanti a un negozio.",
+ "aggiornato": "2026-12-01T22:03:57.358523+00:00",
+ "data": "2026-12-02",
+ "testo": "Grigio di nebbia\nsul filo della scala\nfuma una tazza",
+ "nota": "Una tazza di caffè che fuma vicino alla scala, nel cielo coperto.",
  "archivio": [
+  {
+   "data": "2026-12-02",
+   "testo": "Grigio di nebbia\nsul filo della scala\nfuma una tazza",
+   "nota": "Una tazza di caffè che fuma vicino alla scala, nel cielo coperto."
+  },
   {
    "data": "2026-11-30",
    "testo": "Sole radente\nsull'uscio del tabacchi\nscalda un anziano",
@@ -448,11 +453,6 @@
    "data": "2026-09-03",
    "testo": "Sole tra le nubi\nsul fusto della quercia\nsale una formica",
    "nota": "Una formica risale la corteccia mentre il sole filtra tra le nuvole."
-  },
-  {
-   "data": "2026-09-02",
-   "testo": "Cielo coperto\nsul banco del mercato\nmele annerite",
-   "nota": "Al mercato di settembre le prime mele di stagione, ammaccate sotto il grigio."
   }
  ]
 }
