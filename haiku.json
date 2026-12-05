@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-04T04:53:50.583773+00:00",
- "data": "2026-12-04",
- "testo": "Cielo di vetro\nsul cordolo gelato\nstride una gazza",
- "nota": "Mattina serena e gelida, una gazza nera e bianca grida su un marciapiede.",
+ "aggiornato": "2026-12-05T12:46:47.939540+00:00",
+ "data": "2026-12-05",
+ "testo": "Freddo pungente\nsulla fune del pozzo\nscricchiola il gelo",
+ "nota": "Un vecchio pozzo di campagna con la corda irrigidita dal gelo mattutino.",
  "archivio": [
+  {
+   "data": "2026-12-05",
+   "testo": "Freddo pungente\nsulla fune del pozzo\nscricchiola il gelo",
+   "nota": "Un vecchio pozzo di campagna con la corda irrigidita dal gelo mattutino."
+  },
   {
    "data": "2026-12-04",
    "testo": "Cielo di vetro\nsul cordolo gelato\nstride una gazza",
@@ -448,11 +453,6 @@
    "data": "2026-09-06",
    "testo": "Sole di settembre\ntra le zolle già arate\nbrilla un vetro rotto",
    "nota": "Un frammento di vetro luccica nel campo arato sotto il sole limpido."
-  },
-  {
-   "data": "2026-09-05",
-   "testo": "Meriggio caldo\nsul muretto un ramarro\nresta immobile",
-   "nota": "Ho osservato un ramarro fermo al sole sopra un vecchio muro di campagna."
   }
  ]
 }
