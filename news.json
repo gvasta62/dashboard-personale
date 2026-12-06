@@ -1,65 +1,70 @@
 {
- "aggiornato": "2026-12-05T18:13:17.897426+00:00",
+ "aggiornato": "2026-12-06T00:18:28.311154+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
     {
-     "titolo": "Meloni, in arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_2b5338a3-6783-464d-9c55-8475fbef98e0.html",
-     "data": "2026-12-05T18:07:45+00:00"
+     "titolo": "Allerta a Singapore per virus delle zecche in espansione in Asia",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_c8aea369-30d4-4b8c-bd62-bfcb1675b78d.html",
+     "data": "2026-12-06T00:11:40+00:00"
     },
     {
-     "titolo": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_a476f6bd-a33a-4707-b571-d8874e733d1b.html",
-     "data": "2026-12-05T17:47:48+00:00"
+     "titolo": "Allegri, 'non ci aspettavamo sconfitta, girone d'andata disastroso'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/allegri-non-ci-aspettavamo-sconfitta-girone-dandata-disastroso_d5f3b72b-821a-4a03-990a-06c34a58787f.html",
+     "data": "2026-12-05T22:45:14+00:00"
     },
     {
-     "titolo": "Pakistan, '8 ostaggi uccisi dopo attacco a miniera, morti pure 7 miliziani'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/pakistan-8-ostaggi-uccisi-dopo-attacco-a-miniera-morti-pure-7-miliziani_e730d7f1-b654-4cab-91e0-ad89c111a3af.html",
-     "data": "2026-12-05T17:42:46+00:00"
+     "titolo": "Calcio: Italdonne ai Mondiali, Malagò 'mancava questo tassello, chiuso un cerchio'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-italdonne-ai-mondiali-malago-mancava-questo-tassello-chiuso-un-cerchio_cd1e30cf-db4d-45ff-ac60-daacbb20221b.html",
+     "data": "2026-12-05T22:27:42+00:00"
     },
     {
-     "titolo": "Meloni ad Atreju, 'FdI non si riposiziona in base agli ospiti, vuole influenzarli'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_3e520319-65c8-4378-aefc-113cba0fe0e1.html",
-     "data": "2026-12-05T17:39:15+00:00"
+     "titolo": "Calcio: Italdonne ai Mondiali, Soncin 'ci aspetta un'estate di passione azzurra'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-italdonne-ai-mondiali-soncin-ci-aspetta-unestate-di-passione-azzurra_37670b5e-20a8-4e8b-ade8-6742d7dda95a.html",
+     "data": "2026-12-05T22:20:01+00:00"
     },
     {
-     "titolo": "'Difendiamo la sanità pubblica', migliaia in corteo a Roma",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/difendiamo-la-sanita-pubblica-migliaia-in-corteo-a-roma_c0189ac7-8f3f-41de-8b34-004b8fe664b9.html",
-     "data": "2026-12-05T15:06:14+00:00"
+     "titolo": "Calcio: 2-0 alla Finlandia, azzurre qualificate ai Mondiali",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-2-0-alla-finlandia-azzurre-qualificate-ai-mondiali_41d4f389-7b2d-4014-a50b-da164dcc466e.html",
+     "data": "2026-12-05T22:03:50+00:00"
     },
     {
-     "titolo": "Uccise il Ceo di UnitedHealth, i legali di Mangione chiedono 25 anni di carcere",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/uccise-il-ceo-di-unitedhealth-i-legali-di-mangione-chiedono-25-anni-di-carcere_3a4a155a-08b8-4ae2-a711-ba622c7ac485.html",
-     "data": "2026-12-05T14:45:06+00:00"
+     "titolo": "Serie A: Napoli-Lecce 0-1",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-napoli-lecce-0-1_f885ac4d-5577-49c0-81ce-c6f2e1fb5424.html",
+     "data": "2026-12-05T21:39:47+00:00"
     },
     {
-     "titolo": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/colto-da-malore-il-padre-di-elon-musk-in-terapia-intensiva-a-roma_be9234b7-7b9b-44fa-b760-2cde2220ea43.html",
-     "data": "2026-12-05T14:39:27+00:00"
+     "titolo": "Calcio: Frosinone; rabbia Alvini 'meritavamo la vittoria dopo una grandissima partita'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-frosinone-rabbia-alvini-meritavamo-la-vittoria-dopo-una-grandissima-partita_2b52178a-e84f-4e7e-a15a-77eccaee8ea5.html",
+     "data": "2026-12-05T20:52:55+00:00"
     },
     {
-     "titolo": "Tg1, per Garlasco indagato l'ex comandante dei Ris Luciano Garofano",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/tg1-per-garlasco-indagato-lex-comandante-dei-ris-luciano-garofano_4ee011a2-6de1-4a4a-a27d-f0467c452564.html",
-     "data": "2026-12-05T13:48:10+00:00"
+     "titolo": "Il killer di Fort Hood è stato fucilato",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_fe688722-a2ca-4be5-8b07-079c028bac53.html",
+     "data": "2026-12-05T19:30:55+00:00"
     },
     {
-     "titolo": "Bitcoin ancora in calo, scende sotto i 42.000 dollari",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_2f671798-5820-4753-9220-7bb822b7619a.html",
-     "data": "2026-12-05T13:42:24+00:00"
+     "titolo": "Serie A: Frosinone-Inter 4-4",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-frosinone-inter-4-4_47e281b3-094a-4a71-93f2-583a07641606.html",
+     "data": "2026-12-05T18:59:58+00:00"
     },
     {
-     "titolo": "Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_dad453b7-d793-4a74-92a0-0636002fb587.html",
-     "data": "2026-12-05T12:44:03+00:00"
+     "titolo": "Meloni, dipinti come Hannibal Lecter ma milioni di italiani ci chiedono di proseguire",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/meloni-dipinti-come-hannibal-lecter-ma-milioni-di-italiani-ci-chiedono-di-proseguire_4322ef7e-ff4a-403a-b5fc-a1332da9c2a3.html",
+     "data": "2026-12-05T18:44:38+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Caro materiali: Marchetti (Lega), Salvini sblocca le risorse per l'Umbria",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/05/caro-materiali-marchetti-lega-salvini-sblocca-le-risorse-per-lumbria_e9589ebd-7915-476c-9cec-4db3c47fbade.html",
+     "data": "2026-12-05T18:42:08+00:00"
+    },
     {
      "titolo": "Si è acceso il Natale ad Assisi, videomapping dedicati a San Francesco",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/05/si-e-acceso-il-natale-ad-assisi-videomapping-dedicati-a-san-francesco_ed790a2e-b612-409b-bfba-95290d4d362c.html",
@@ -114,17 +119,47 @@
      "titolo": "Primo piano sull'autore, 'La donna nel cinema: la sfida di uno sguardo diverso'",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/05/primo-piano-sullautore-la-donna-nel-cinema-la-sfida-di-uno-sguardo-diverso_758abea6-5f38-40b0-a467-8f5bd03887ab.html",
      "data": "2026-12-05T12:16:24+00:00"
-    },
-    {
-     "titolo": "Barbanera 2027 anche in confezione natalizia",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/05/barbanera-2027-anche-in-confezione-natalizia_161ede4d-e63a-4a29-84fe-f6299445fd9f.html",
-     "data": "2026-12-05T12:09:52+00:00"
     }
    ]
   },
   "cronaca": {
    "nome": "Cronaca",
    "voci": [
+    {
+     "titolo": "#AccadeOggi",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+     "data": "2026-12-05T22:59:00+00:00"
+    },
+    {
+     "titolo": "Garlasco: anche il generale Garofano è indagato dalla Procura di Pavia",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/garlasco-anche-il-generale-garofano-e-indagato-dalla-procura-di-pavia_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html",
+     "data": "2026-12-05T19:54:47+00:00"
+    },
+    {
+     "titolo": "Torna per funerale dell'amico ma resta lui stesso vittima di un incidente",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/torna-per-funerale-dellamico-ma-resta-lui-stesso-vittima-di-un-incidente_2a369af8-4622-411a-9106-80f587c92ac4.html",
+     "data": "2026-12-05T19:55:18+00:00"
+    },
+    {
+     "titolo": "A Crotone il sudario con oltre 18mila nomi di bambini e ragazzi morti a Gaza",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/a-crotone-il-sudario-con-oltre-18mila-nomi-di-bambini-e-ragazzi-morti-a-gaza_d436467e-968e-4366-8573-c3646ddce70d.html",
+     "data": "2026-12-05T19:39:13+00:00"
+    },
+    {
+     "titolo": "Legali Garofano, decreto di perquisizione Marino diffuso dagli inquirenti",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/legali-garofano-decreto-di-perquisizione-marino-diffuso-dagli-inquirenti_e8d1dd24-71b2-4aa6-adba-23e9d9a40ac9.html",
+     "data": "2026-12-05T19:18:11+00:00"
+    },
+    {
+     "titolo": "Nuovo sbarco a Lampedusa dalla Libia, morto un migrante",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/nuovo-sbarco-a-lampedusa-dalla-libia-morto-un-migrante_b9ef7a7c-1b51-44e3-9ed3-1e003b76429c.html",
+     "data": "2026-12-05T20:14:39+00:00"
+    },
+    {
+     "titolo": "Nel Cuneese fiamme in un condominio accanto alle piste da sci",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/nel-cuneese-fiamme-in-un-condominio-accanto-alle-piste-da-sci_e264b78b-135f-478f-9056-4cec7b413a77.html",
+     "data": "2026-12-05T18:56:14+00:00"
+    },
     {
      "titolo": "Morto anziano travolto in auto da una vettura con ladri in fuga",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/morto-anziano-travolto-in-auto-da-una-vettura-con-ladri-in-fuga_eb6437cf-e336-4011-8284-507c585cc91e.html",
@@ -141,55 +176,30 @@
      "data": "2026-12-05T17:32:31+00:00"
     },
     {
+     "titolo": "Da biologo a star della tv, la parabola del generale Garofano",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/da-biologo-a-star-della-tv-la-parabola-del-generale-garofano_f4e4b319-ab97-4e4e-993f-d63cbebb643b.html",
+     "data": "2026-12-05T19:03:48+00:00"
+    },
+    {
      "titolo": "Morto nel blitz della Polizia, alcun segno di colluttazione",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/ansa-boxmorto-nel-blitz-della-polizia-niente-segni-di-colluttazione_212f5b96-caa6-4ef2-a766-83ed538967a5.html",
-     "data": "2026-12-05T17:43:48+00:00"
-    },
-    {
-     "titolo": "Da gennaio a febbraio 10 appuntamenti per 'Arma 1814 Ski Challenge'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/da-gennaio-a-febbraio-10-appuntamenti-per-arma-1814-ski-challenge_d31275ce-4f0f-44e7-aba6-efa8431b6d9b.html",
-     "data": "2026-12-05T16:38:12+00:00"
-    },
-    {
-     "titolo": "Manifestante arrestato a Firenze, 'preso a pedate dagli agenti'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/manifestante-arrestato-a-firenze-preso-a-pedate-dagli-agenti_b867e7cc-603c-4d5e-bed8-d3ca56f77ef1.html",
-     "data": "2026-12-05T17:20:29+00:00"
-    },
-    {
-     "titolo": "'Difendiamo la sanità pubblica', migliaia in corteo a Roma",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/difendiamo-la-sanita-pubblica-migliaia-in-corteo-a-roma_4e280a68-94d0-4e13-8f6a-109012d50ee8.html",
-     "data": "2026-12-05T15:06:10+00:00"
-    },
-    {
-     "titolo": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/colto-da-malore-il-padre-di-elon-musk-in-terapia-intensiva-a-roma_8a00e12b-7af9-466e-97ef-0cafb97468bc.html",
-     "data": "2026-12-05T17:21:01+00:00"
-    },
-    {
-     "titolo": "Turismo a Cortina, camere occupate al 70% nel primo weekend di dicembre",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/turismo-a-cortina-camere-occupate-al-70-nel-primo-weekend-di-dicembre_805871be-7028-406c-af65-a452c0695930.html",
-     "data": "2026-12-05T14:15:19+00:00"
-    },
-    {
-     "titolo": "Indagato per false informazioni ai pm l'ex comandante dei Ris, Luciano Garofano",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/indagato-per-false-informazioni-ai-pm-lex-comandante-dei-ris-luciano-garofano_a762b0fd-8d2b-498b-b7db-8ce50d0e674a.html",
-     "data": "2026-12-05T15:52:10+00:00"
-    },
-    {
-     "titolo": "Tg1, per Garlasco indagato l'ex comandante dei Ris Luciano Garofano",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/tg1-per-garlasco-indagato-lex-comandante-dei-ris-luciano-garofano_a2e977af-37aa-4ce9-9689-9ec9144fa218.html",
-     "data": "2026-12-05T13:48:10+00:00"
-    },
-    {
-     "titolo": "Colto da malore, il padre di Elon Musk in terapia intensiva a Roma",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/colto-da-malore-il-padre-di-elon-musk-in-terapia-intensiva-a-roma_9ca2424a-92d7-442a-8683-c707666036d8.html",
-     "data": "2026-12-05T13:35:56+00:00"
+     "data": "2026-12-05T19:09:34+00:00"
     }
    ]
   },
   "politica": {
    "nome": "Politica",
    "voci": [
+    {
+     "titolo": "L'affondo del centrosinistra: 'Meloni lontana dal Paese dice solo bugie'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html",
+     "data": "2026-12-05T20:27:19+00:00"
+    },
+    {
+     "titolo": "Meloni, dipinti come Hannibal Lecter ma milioni di italiani ci chiedono di proseguire",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-dipinti-come-hannibal-lecter-ma-milioni-di-italiani-ci-chiedono-di-proseguire_ab8d3752-3a93-4e0a-a8df-6a6c6aeb44ca.html",
+     "data": "2026-12-05T18:44:38+00:00"
+    },
     {
      "titolo": "Meloni, in arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-in-arrivo-un-nuovo-intervento-da-25-miliardi-contro-il-caro-bollette_3bd7e1fa-c580-40fc-ba88-db5a247600fb.html",
@@ -201,14 +211,14 @@
      "data": "2026-12-05T17:39:14+00:00"
     },
     {
-     "titolo": "Meloni ad Atreju: 'In arrivo un nuovo intervento da 2,5 miliardi contro il caro bollette'",
+     "titolo": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
-     "data": "2026-12-05T18:09:25+00:00"
+     "data": "2026-12-05T20:41:20+00:00"
     },
     {
      "titolo": "Rischi cyber e allucinazioni, il manuale IA per i deputati",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/rischi-cyber-e-allucinazioni-il-manuale-ia-per-i-deputati_a7b75518-ac39-44a6-af59-9cad24c5ae8e.html",
-     "data": "2026-12-05T17:12:09+00:00"
+     "data": "2026-12-05T18:51:01+00:00"
     },
     {
      "titolo": "I dubbi di FdI sui dati Istat sulla sanità, insorgono Pd e M5s",
@@ -234,11 +244,6 @@
      "titolo": "++ Manfredi, 'pronto per il bis a Napoli per i prossimi 5 anni' ++",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/manfredi-pronto-per-il-bis-a-napoli-per-i-prossimi-5-anni_955c2acc-8ae0-4a02-831e-4ddbf2247765.html",
      "data": "2026-12-05T11:10:12+00:00"
-    },
-    {
-     "titolo": "La dichiarazione dei Nobel per la Pace, 'stop all'Ia senza regole'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/04/la-dichiarazione-dei-nobel-per-la-pace-stop-allia-senza-regole_5b46812e-7857-4a10-985e-a15ec3930b3f.html",
-     "data": "2026-12-04T19:40:53+00:00"
     }
    ]
   },
@@ -246,9 +251,24 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Elettricità futura, 'spiace che Meloni veda elettrico unico responsabile caro energia'",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/elettricita-futura-spiace-che-meloni-veda-elettrico-unico-responsabile-caro_436159ac-d12e-4c4e-9284-7d9d0e2970d4.html",
+     "data": "2026-12-05T19:15:59+00:00"
+    },
+    {
+     "titolo": "++ Meloni, ai medici in piazza ha già dato risposte l'ultimo Cdm ++",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/meloni-ai-medici-in-piazza-ha-gia-dato-risposte-lultimo-cdm_5d6c8b71-f1d0-485c-8c76-5d45a2c35595.html",
+     "data": "2026-12-05T18:23:58+00:00"
+    },
+    {
      "titolo": "Migliaia in piazza a Roma per 'La Terra chiamò - Insieme per il clima'",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/migliaia-in-piazza-a-roma-per-la-terra-chiamo-insieme-per-il-clima_59c749b1-9de7-4708-a92a-ba83498c2fdd.html",
-     "data": "2026-12-05T17:50:40+00:00"
+     "data": "2026-12-05T20:05:08+00:00"
+    },
+    {
+     "titolo": "Verso l'intesa Ue sull'euro digitale, resta il nodo dell'accesso per i sanzionati",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/verso-lintesa-ue-sulleuro-digitale-resta-il-nodo-dellaccesso-per-i-sanzionati_a073ffc1-3818-4404-976b-194be67263e6.html",
+     "data": "2026-12-05T20:09:01+00:00"
     },
     {
      "titolo": ">>>ANSA/ Cala la domanda di gas in Asia e il prezzo scende in Europa",
@@ -286,30 +306,45 @@
      "data": "2026-12-05T13:05:58+00:00"
     },
     {
-     "titolo": "Su euro digitale si cerca intesa Ue il 9, 'accesso universale' ma nodo sanzioni",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/su-euro-digitale-si-cerca-intesa-ue-il-9-accesso-universale-ma-nodo-sanzioni_8b086e67-d5f8-41ea-a093-0f77a7ce358f.html",
-     "data": "2026-12-05T14:07:56+00:00"
-    },
-    {
-     "titolo": "Ponte dell'8 dicembre da record. L'Italia vola, prenotazioni +4,4% rispetto al 2025",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/ponte-dell8-dicembre-da-record.-litalia-vola-prenotazioni-44-rispetto-al-2025_b8920216-9f85-43d5-82b7-75cb38810df3.html",
-     "data": "2026-12-05T16:29:14+00:00"
-    },
-    {
-     "titolo": "Per il gas 3/o ribasso settimanale consecutivo a 80,2 euro ad Amsterdam",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/per-il-gas-3o-ribasso-settimanale-consecutivo-a-802-euro-ad-amsterdam_8965e156-595d-434a-a9e4-aa64fbcb98ca.html",
-     "data": "2026-12-05T10:34:06+00:00"
-    },
-    {
-     "titolo": "Mocio (Assiom Forex), 2027 incerto ma Pil in crescita e Bce 'colomba'",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/mocio-assiom-forex-2027-incerto-ma-pil-in-crescita-e-bce-colomba_07d66823-56ec-4f94-9d18-4e20b73f3cbd.html",
-     "data": "2026-12-05T10:33:32+00:00"
+     "titolo": "Gli agenti immobiliari: 'Con il condono risolvere il nodo delle piccole difformità'",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/gli-agenti-immobiliari-con-il-condono-risolvere-il-nodo-delle-piccole-difformita_6dd31438-c76f-45c0-9b21-8cc8eee8fddc.html",
+     "data": "2026-12-05T19:29:31+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Allerta a Singapore per virus delle zecche in espansione in Asia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_29370105-623a-4331-9b4b-7135cb4bab75.html",
+     "data": "2026-12-06T00:11:55+00:00"
+    },
+    {
+     "titolo": "Brasile, Jair Bolsonaro dimesso dopo 15 giorni di ricovero in ospedale",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-jair-bolsonaro-dimesso-dopo-15-giorni-di-ricovero-in-ospedale_ce3174cc-59a3-4377-83bc-c38ccd43ed63.html",
+     "data": "2026-12-05T23:34:53+00:00"
+    },
+    {
+     "titolo": "Brasile, Lula sottoposto a due interventi chirurgici a San Paolo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/brasile-lula-sottoposto-a-due-interventi-chirurgici-a-san-paolo_19e8f06f-d535-419b-b40c-debff84ae67d.html",
+     "data": "2026-12-05T23:12:15+00:00"
+    },
+    {
+     "titolo": "Pasdaran, cinque petroliere colpite mentre tentavano di attraversare Hormuz",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/pasdaran-cinque-petroliere-colpite-mentre-tentavano-di-attraversare-hormuz_9c81b52f-8d3a-4eaf-be8d-993b9e76a2f3.html",
+     "data": "2026-12-05T20:47:28+00:00"
+    },
+    {
+     "titolo": "Il killer di Fort Hood è stato fucilato",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_0cdda5be-b8d6-477e-92de-22347f19d0fd.html",
+     "data": "2026-12-05T19:31:11+00:00"
+    },
+    {
+     "titolo": "Pakistan, un australiano e due sudafricani tra le vittime in attacco a miniera",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/05/pakistan-un-australiano-e-due-sudafricani-tra-le-vittime-in-attacco-a-miniera_60782fe8-9ec7-4b9b-9837-6ddad3424de8.html",
+     "data": "2026-12-05T18:12:31+00:00"
+    },
     {
      "titolo": "OpenAI e Anthropic hanno scoperto debolezze nella crittografia di internet",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/openai-e-anthropic-hanno-scoperto-debolezze-nella-crittografia-di-internet_db3c7b16-0765-4ea9-8530-a4e53aef3dce.html",
@@ -339,36 +374,6 @@
      "titolo": "Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html",
      "data": "2026-12-05T12:27:34+00:00"
-    },
-    {
-     "titolo": "Board of peace, 'accuse ad Hamas di sfruttare sofferenza a Gaza, inaccettabile'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/board-of-peace-accuse-ad-hamas-di-sfruttare-sofferenza-a-gaza-inaccettabile_f875f0d4-b422-4eac-bada-789aa1165263.html",
-     "data": "2026-12-05T12:23:48+00:00"
-    },
-    {
-     "titolo": "Capo MI6, 'da IA rischi potenzialmente catastrofici, Cina e Occidente collaborino'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/capo-mi6-da-ia-rischi-potenzialmente-catastrofici-cina-e-occidente-collaborino_75032235-3d6e-4809-9f0f-481f1ec29a82.html",
-     "data": "2026-12-05T11:50:45+00:00"
-    },
-    {
-     "titolo": "Ue, attacchi sistematici russi sui civili in Ucraina possibili crimini di guerra",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/ue-attacchi-sistematici-russi-sui-civili-in-ucraina-possibili-crimini-di-guerra_88383b7a-8fe6-4018-af02-704750951f89.html",
-     "data": "2026-12-05T11:29:29+00:00"
-    },
-    {
-     "titolo": "Gambia vota per presidenziali a turno unico, favorito di poco l'uscente Barrow",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/05/gambia-vota-per-presidenziali-a-turno-unico-favorito-di-poco-luscente-barrow_5ac56f25-9f29-4dd7-8d65-5311fb6266e6.html",
-     "data": "2026-12-05T09:24:43+00:00"
-    },
-    {
-     "titolo": "Coalizione saudita, 'attacco Houthi al porto di Fasaran, danni ma nessuna vittima'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/coalizione-saudita-attacco-houthi-al-porto-di-fasaran-danni-ma-nessuna-vittima_479c35d8-f378-4e81-b072-44bd87af179e.html",
-     "data": "2026-12-05T09:23:23+00:00"
-    },
-    {
-     "titolo": "Mosca, 'massicci attacchi su industrie militari e siti energetici in Ucraina'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/05/mosca-massicci-attacchi-su-industrie-militari-e-siti-energetici-in-ucraina_b50758c0-84b9-4888-a834-bbc5365e4e43.html",
-     "data": "2026-12-05T09:21:43+00:00"
     }
    ]
   },
@@ -441,64 +446,64 @@
    "nome": "Sport",
    "voci": [
     {
-     "titolo": "Serie A: Frosinone-Inter 4-1 DIRETTA",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-frosinone-inter-4-1-diretta_f513c088-e726-4ffe-a619-abcd96e0f62c.html",
-     "data": "2026-12-05T17:51:58+00:00"
+     "titolo": "Allegri, 'non ci aspettavamo sconfitta, girone d'andata disastroso'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/allegri-non-ci-aspettavamo-sconfitta-girone-dandata-disastroso_a5e981ec-9001-4ece-bf96-23d0f1dcb995.html",
+     "data": "2026-12-05T22:45:14+00:00"
     },
     {
-     "titolo": "F1: Abu Dhabi; Hamilton replica a Vasseur 'mai cercato di fare il team principal'",
-     "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/05/f1-abu-dhabi-hamilton-replica-a-vasseur-mai-cercato-di-fare-il-team-principal_6c3f01e9-22e7-4263-8285-78a57062ab7f.html",
-     "data": "2026-12-05T17:22:48+00:00"
+     "titolo": "Calcio: Italdonne ai Mondiali, Malagò 'mancava questo tassello, chiuso un cerchio'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-italdonne-ai-mondiali-malago-mancava-questo-tassello-chiuso-un-cerchio_ea854763-96c1-4eae-881d-510a85e6d76b.html",
+     "data": "2026-12-05T22:27:57+00:00"
     },
     {
-     "titolo": "Manchester United-Coventry si gioca, in campo dopo le proteste",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/manchester-united-coventry-si-gioca-in-campo-dopo-le-proteste_2714e587-ad4c-4ce7-9eb6-bda29d8bda6c.html",
-     "data": "2026-12-05T16:57:55+00:00"
+     "titolo": "Calcio: Italdonne ai Mondiali, Soncin 'ci aspetta un'estate di passione azzurra'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-italdonne-ai-mondiali-soncin-ci-aspetta-unestate-di-passione-azzurra_6aac5945-23e8-4cac-a9de-00292758c0bc.html",
+     "data": "2026-12-05T22:20:00+00:00"
     },
     {
-     "titolo": "Como: Fabregas 'sconfitta solo mia, partita persa nel primo tempo'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/como-fabregas-sconfitta-solo-mia-partita-persa-nel-primo-tempo_fc141985-0af4-45c9-844a-bfb8820d1a99.html",
-     "data": "2026-12-05T16:43:22+00:00"
+     "titolo": "L'Italia gela la Finlandia e vola a Brasile 2027",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/litalia-gela-la-finlandia-e-vola-ai-mondiali-a-taranto-parte-la-festa_5dddb14a-372f-448d-a84f-6da978fa550d.html",
+     "data": "2026-12-05T22:46:30+00:00"
     },
     {
-     "titolo": "Serie A: Colpo del Monza trascinato da Varela, cade ancora il Como",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-colpo-del-monza-trascinato-da-varela-cade-ancora-il-como_ff40ae5d-e1ef-43bf-ab6e-cc125941a01a.html",
-     "data": "2026-12-05T16:35:49+00:00"
+     "titolo": "Serie A: il Napoli cola a picco, Inter show a Frosinone, cade ancora il Como",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-il-napoli-cola-a-picco-inter-show-a-frosinone-cade-ancora-il-como_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+     "data": "2026-12-05T22:04:43+00:00"
     },
     {
-     "titolo": "Monza: Juric 'partita perfetta, non li abbiamo mai fatti giocare'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/monza-juric-partita-perfetta-non-li-abbiamo-mai-fatti-giocare_edcb661e-9604-4386-8ee1-15176d2a0dd4.html",
-     "data": "2026-12-05T16:36:14+00:00"
+     "titolo": "Calcio: 2-0 alla Finlandia, azzurre qualificate ai Mondiali",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-2-0-alla-finlandia-azzurre-qualificate-ai-mondiali_afd3c37c-0945-4597-bafd-1f9e8ca0e410.html",
+     "data": "2026-12-05T22:03:51+00:00"
     },
     {
-     "titolo": "Il solito Varela e Mangas, colpo del Monza con il Como",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/il-solito-varela-e-mangas-colpo-del-monza-con-il-como_024a6530-cd60-4bb3-b2bd-8a321df82fa6.html",
-     "data": "2026-12-05T16:10:12+00:00"
+     "titolo": "Serie A: Napoli-Lecce 0-1",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-napoli-lecce-0-1_5c891bdf-8e55-44a8-b073-f7cf14fa424c.html",
+     "data": "2026-12-05T21:39:44+00:00"
     },
     {
-     "titolo": "F1: Antonelli, 'contento del risultato, abbiamo provato per l'anno prossimo'",
-     "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/05/f1-antonelli-contento-del-risultato-abbiamo-provato-per-lanno-prossimo_43ead491-a757-4d90-aa1f-a1e04e3cdfb2.html",
-     "data": "2026-12-05T15:34:04+00:00"
+     "titolo": "Chivu respinge le critiche 'presuntuosi? Sull'Inter aspettative alte'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/chivu-respinge-le-critiche-presuntuosi-sullinter-aspettative-alte_edb3e49c-d6bc-4697-bb27-24325d8a2ba3.html",
+     "data": "2026-12-05T20:57:11+00:00"
     },
     {
-     "titolo": "F1: Hadjar, 'riuscire a fare pole quest'anno mi dà una grande spinta'",
-     "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/05/f1-hadjar-riuscire-a-fare-pole-questanno-mi-da-una-grande-spinta_e11e2487-84b4-4876-af58-1f951de78b18.html",
-     "data": "2026-12-05T15:24:47+00:00"
+     "titolo": "Calcio: Frosinone; rabbia Alvini 'meritavamo la vittoria dopo una grandissima partita'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/calcio-frosinone-rabbia-alvini-meritavamo-la-vittoria-dopo-una-grandissima-partita_aea40b6e-783b-4df1-aee4-1c2e1a978673.html",
+     "data": "2026-12-05T20:53:11+00:00"
     },
     {
-     "titolo": "Da Vittozzi a Tabanelli, gli azzurri e l'onda lunga vincente dei Giochi",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/05/da-vittozzi-a-tabanelli-gli-azzurri-e-londa-lunga-vincente-dei-giochi_a6117398-793e-42e1-8241-c1c7e375843a.html",
-     "data": "2026-12-05T15:42:58+00:00"
+     "titolo": "Rimonta-show dell'Inter, con Esposito è 4-4 a Frosinone",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/rimonta-show-dellinter-con-esposito-e-4-4-a-frosinone_f513c088-e726-4ffe-a619-abcd96e0f62c.html",
+     "data": "2026-12-05T20:34:24+00:00"
     },
     {
-     "titolo": "Fiorentina; Vanoli 'Cagliari decisiva per me? Conta per la squadra'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/fiorentina-vanoli-cagliari-decisiva-per-me-conta-per-la-squadra_31b6fd30-8cb3-43b6-84f7-ec28228f1a87.html",
-     "data": "2026-12-05T15:16:09+00:00"
+     "titolo": "Lo United si sblocca, dopo la protesta dei tifosi 3-1 al Coventry",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/lo-united-si-sblocca-dopo-la-protesta-dei-tifosi-3-1-al-coventry_7222da44-3506-4fce-b661-800c49862258.html",
+     "data": "2026-12-05T19:44:48+00:00"
     },
     {
-     "titolo": "Milan: Gila si ferma per un problema al ginocchio, salta il Parma",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/05/milan-gila-si-ferma-per-un-problema-al-ginocchio-salta-il-parma_37e8a171-b5e0-4c2e-8dde-d0b4c9eeeb37.html",
-     "data": "2026-12-05T15:13:11+00:00"
+     "titolo": "Sci: Italia modesta in SuperG, a Beaver Creek vince Haaser",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/05/sci-italia-modesta-in-superg-a-beaver-creek-vince-haaser_ef802645-2817-4e80-95bf-987b41c7d8a4.html",
+     "data": "2026-12-05T19:59:10+00:00"
     }
    ]
   }
