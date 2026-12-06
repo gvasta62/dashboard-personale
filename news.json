@@ -1,10 +1,30 @@
 {
- "aggiornato": "2026-12-06T00:18:28.311154+00:00",
+ "aggiornato": "2026-12-06T07:52:43.788202+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_d534e6cb-135e-4499-ba18-ddcb42d1b9c4.html",
+     "data": "2026-12-06T06:26:24+00:00"
+    },
+    {
+     "titolo": "Squalo attacca un surfista in Australia, ritrovati resti umani",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/squalo-attacca-un-surfista-in-australia-ritrovati-resti-umani_bb995912-46f7-4541-8a48-e8457d46b7b2.html",
+     "data": "2026-12-06T05:35:45+00:00"
+    },
+    {
+     "titolo": "Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_f8b0350d-5164-430d-9aad-bbe433cb4a87.html",
+     "data": "2026-12-06T04:46:21+00:00"
+    },
+    {
+     "titolo": "Media, missili e droni ucraini su impianto chimico russo",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html",
+     "data": "2026-12-06T04:06:39+00:00"
+    },
     {
      "titolo": "Allerta a Singapore per virus delle zecche in espansione in Asia",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_c8aea369-30d4-4b8c-bd62-bfcb1675b78d.html",
@@ -34,26 +54,6 @@
      "titolo": "Serie A: Napoli-Lecce 0-1",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-napoli-lecce-0-1_f885ac4d-5577-49c0-81ce-c6f2e1fb5424.html",
      "data": "2026-12-05T21:39:47+00:00"
-    },
-    {
-     "titolo": "Calcio: Frosinone; rabbia Alvini 'meritavamo la vittoria dopo una grandissima partita'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-frosinone-rabbia-alvini-meritavamo-la-vittoria-dopo-una-grandissima-partita_2b52178a-e84f-4e7e-a15a-77eccaee8ea5.html",
-     "data": "2026-12-05T20:52:55+00:00"
-    },
-    {
-     "titolo": "Il killer di Fort Hood è stato fucilato",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_fe688722-a2ca-4be5-8b07-079c028bac53.html",
-     "data": "2026-12-05T19:30:55+00:00"
-    },
-    {
-     "titolo": "Serie A: Frosinone-Inter 4-4",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-frosinone-inter-4-4_47e281b3-094a-4a71-93f2-583a07641606.html",
-     "data": "2026-12-05T18:59:58+00:00"
-    },
-    {
-     "titolo": "Meloni, dipinti come Hannibal Lecter ma milioni di italiani ci chiedono di proseguire",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/meloni-dipinti-come-hannibal-lecter-ma-milioni-di-italiani-ci-chiedono-di-proseguire_4322ef7e-ff4a-403a-b5fc-a1332da9c2a3.html",
-     "data": "2026-12-05T18:44:38+00:00"
     }
    ]
   },
@@ -193,7 +193,7 @@
     {
      "titolo": "L'affondo del centrosinistra: 'Meloni lontana dal Paese dice solo bugie'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/laffondo-del-centrosinistra-meloni-lontana-dal-paese-dice-solo-bugie_963a90b0-b3bf-4876-889a-921e6e7de8a0.html",
-     "data": "2026-12-05T20:27:19+00:00"
+     "data": "2026-12-06T06:09:58+00:00"
     },
     {
      "titolo": "Meloni, dipinti come Hannibal Lecter ma milioni di italiani ci chiedono di proseguire",
@@ -213,7 +213,7 @@
     {
      "titolo": "Meloni attacca il campo largo e promette 2,5 miliardi contro il caro bollette",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/05/meloni-ad-atreju-fdi-non-si-riposiziona-in-base-agli-ospiti-vuole-influenzarli_29d7e9c7-1986-4f3c-864f-0ba71e1a015f.html",
-     "data": "2026-12-05T20:41:20+00:00"
+     "data": "2026-12-06T06:28:10+00:00"
     },
     {
      "titolo": "Rischi cyber e allucinazioni, il manuale IA per i deputati",
@@ -316,6 +316,21 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_27e8c738-6ffb-40a2-b610-12e565886ee3.html",
+     "data": "2026-12-06T06:26:39+00:00"
+    },
+    {
+     "titolo": "Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_8e9f4ada-f9a2-4a7f-8f6a-c32a1a5cfb4d.html",
+     "data": "2026-12-06T04:46:36+00:00"
+    },
+    {
+     "titolo": "Media, missili e droni ucraini su impianto chimico russo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_960f6731-2841-4f2d-a673-d5e1a1ae820f.html",
+     "data": "2026-12-06T04:06:54+00:00"
+    },
+    {
      "titolo": "Allerta a Singapore per virus delle zecche in espansione in Asia",
      "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_29370105-623a-4331-9b4b-7135cb4bab75.html",
      "data": "2026-12-06T00:11:55+00:00"
@@ -359,21 +374,6 @@
      "titolo": "Venezuela, attaccato il corteo della leader dell'opposizione Machado",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/venezuela-attaccato-il-corteo-della-leader-dellopposizione-machado_4d704b1d-5c7a-4c4f-aa68-4170afd33219.html",
      "data": "2026-12-05T16:45:24+00:00"
-    },
-    {
-     "titolo": "Mercosur, Lula avverte Argentina e Uruguay sul rispetto degli accordi",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/05/mercosur-lula-avverte-argentina-e-uruguay-sul-rispetto-degli-accordi_383bb2f2-ab61-440f-9445-2a412c28714d.html",
-     "data": "2026-12-05T14:45:53+00:00"
-    },
-    {
-     "titolo": "Uccise il Ceo di UnitedHealth, i legali di Mangione chiedono 25 anni di carcere",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/05/uccise-il-ceo-di-unitedhealth-i-legali-di-mangione-chiedono-25-anni-di-carcere_da895beb-8a98-498d-8532-79ad812fe34a.html",
-     "data": "2026-12-05T14:45:22+00:00"
-    },
-    {
-     "titolo": "Municipi di Gaza dichiarano lo stato di disastro, 'crisi senza precedenti'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/05/municipi-di-gaza-dichiarano-lo-stato-di-disastro-crisi-senza-precedenti_0c0d7980-3038-41a1-9b4c-810cebd7515a.html",
-     "data": "2026-12-05T12:27:34+00:00"
     }
    ]
   },
