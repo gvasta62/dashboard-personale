@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-06T12:45:00.794524+00:00",
- "data": "2026-12-06",
- "testo": "Sole domenicale\nsul sagrato di San Lorenzo\nfuma l'incenso",
- "nota": "Alla messa d'avvento il fumo dell'incenso esce dal portale nell'aria fredda.",
+ "aggiornato": "2026-12-07T14:26:54.266984+00:00",
+ "data": "2026-12-07",
+ "testo": "Cielo coperto\nsul banco della lana\npigola un merlo",
+ "nota": "Un merlo infreddolito sul mercato sotto il grigio di dicembre.",
  "archivio": [
+  {
+   "data": "2026-12-07",
+   "testo": "Cielo coperto\nsul banco della lana\npigola un merlo",
+   "nota": "Un merlo infreddolito sul mercato sotto il grigio di dicembre."
+  },
   {
    "data": "2026-12-06",
    "testo": "Sole domenicale\nsul sagrato di San Lorenzo\nfuma l'incenso",
@@ -448,11 +453,6 @@
    "data": "2026-09-08",
    "testo": "Nuvole spesse\nsul selciato di travertino\nun fico caduto",
    "nota": "Un fico maturo schiacciato sulle pietre della strada, sotto un cielo chiuso."
-  },
-  {
-   "data": "2026-09-07",
-   "testo": "Cielo di lana\nsul cesto dell'uva nera\ncammina un'ape",
-   "nota": "La vendemmia comincia, l'uva raccolta nel cesto sotto le nubi basse."
   }
  ]
 }
