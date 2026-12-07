@@ -1,10 +1,20 @@
 {
- "aggiornato": "2026-12-06T22:58:45.691438+00:00",
+ "aggiornato": "2026-12-07T03:58:29.498501+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_151cd784-3491-4fce-bca0-62c830414aca.html",
+     "data": "2026-12-07T00:59:34+00:00"
+    },
+    {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+1,04%)",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-tokyo-apertura-in-rialzo-104_76850245-99ed-4a8e-b0e4-33b8206db8d3.html",
+     "data": "2026-12-07T00:28:42+00:00"
+    },
     {
      "titolo": "Usa, F-16 precipitato a Hormuz è stato colpito da fuoco amico",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_565b08df-884c-4df2-8c89-fbc2d740a0a7.html",
@@ -44,16 +54,6 @@
      "titolo": "Il Volo omaggia Kimi Antonelli sulle note di 'Nessun dorma'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/il-volo-omaggia-kimi-antonelli-sulle-note-di-nessun-dorma_04275791-2849-469c-9cb7-c07fcf90f4fb.html",
      "data": "2026-12-06T16:39:14+00:00"
-    },
-    {
-     "titolo": "Trump, i tassi sono troppo alti, ci serve un taglio drastico",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/trump-i-tassi-sono-troppo-alti-ci-serve-un-taglio-drastico_89b280f7-e2e4-4565-aef0-cfaa078a7e7b.html",
-     "data": "2026-12-06T15:40:16+00:00"
-    },
-    {
-     "titolo": "Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_30bfa14b-03f2-4026-b467-a72ee82dedf1.html",
-     "data": "2026-12-06T14:58:29+00:00"
     }
    ]
   },
@@ -256,6 +256,11 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+1,04%)",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/07/borsa-tokyo-apertura-in-rialzo-104_f691f677-48c4-44ab-971f-7257b4f27bbe.html",
+     "data": "2026-12-07T00:28:42+00:00"
+    },
+    {
      "titolo": "Bozza condono, sanabili anche le difformità realizzate dopo la fine dei lavori",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/bozza-condono-sanabili-anche-le-difformita-realizzate-dopo-la-fine-dei-lavori_34471e7a-a702-47be-807a-d9feab3c8c54.html",
      "data": "2026-12-06T18:53:05+00:00"
@@ -299,17 +304,17 @@
      "titolo": "Boom dei prezzi dei biglietti aerei per le feste, fino a 561 euro per andare a Catania",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/06/assoutenti-prezzi-aerei-fuori-controllo-fino-a-560-euro-per-volare_30aded63-b3b9-4a0f-ab65-8a475d88d324.html",
      "data": "2026-12-06T11:28:07+00:00"
-    },
-    {
-     "titolo": "Elettricità futura, 'spiace che Meloni veda elettrico unico responsabile caro energia'",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/elettricita-futura-spiace-che-meloni-veda-elettrico-unico-responsabile-caro_436159ac-d12e-4c4e-9284-7d9d0e2970d4.html",
-     "data": "2026-12-05T19:15:59+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_5adcf86e-18c2-4b5d-944d-456a255bc32b.html",
+     "data": "2026-12-07T00:59:49+00:00"
+    },
     {
      "titolo": "Usa, F-16 precipitato a Hormuz è stato colpito da fuoco amico",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_75ba91c0-b45e-4731-bf03-dec161c1555a.html",
@@ -364,11 +369,6 @@
      "titolo": "Mosca, '80.000 utenze senza elettricità nel Luhansk dopo raid ucraino'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/mosca-80.000-utenze-senza-elettricita-nel-luhansk-dopo-raid-ucraino_4bb8b2e7-a617-4365-b36c-ff2cf1e49fd6.html",
      "data": "2026-12-06T11:14:35+00:00"
-    },
-    {
-     "titolo": "Ministro Gb, 'favorevole abbattere missili russi sull'Ucraina se minaciano Paesi Nato'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/06/ministro-gb-favorevole-abbattere-missili-russi-sullucraina-se-minaciano-paesi-nato_5ffc82eb-7ac9-4351-870a-0fb32fd2e316.html",
-     "data": "2026-12-06T11:11:19+00:00"
     }
    ]
   },
