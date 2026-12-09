@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-08T15:00:53.878267+00:00",
- "data": "2026-12-08",
- "testo": "Aria gelata\nsui gradini dell'Immacolata\ncola la cera",
- "nota": "Nel giorno della festa, candele che gocciolano al freddo sulla scalinata.",
+ "aggiornato": "2026-12-09T17:29:49.647182+00:00",
+ "data": "2026-12-09",
+ "testo": "Nuvole basse\nsul manico dell'ascia\nposa una foglia",
+ "nota": "Nel cortile il legno già spaccato, una foglia secca scesa sull'ascia abbandonata.",
  "archivio": [
+  {
+   "data": "2026-12-09",
+   "testo": "Nuvole basse\nsul manico dell'ascia\nposa una foglia",
+   "nota": "Nel cortile il legno già spaccato, una foglia secca scesa sull'ascia abbandonata."
+  },
   {
    "data": "2026-12-08",
    "testo": "Aria gelata\nsui gradini dell'Immacolata\ncola la cera",
@@ -448,11 +453,6 @@
    "data": "2026-09-10",
    "testo": "Lampo improvviso\nsotto l'arco etrusco\nsi stringe un ombrello",
    "nota": "Durante il temporale ho visto un passante ripararsi sotto l'antica porta cittadina."
-  },
-  {
-   "data": "2026-09-09",
-   "testo": "Pioggia leggera\nsui gradini del Duomo\nscende una piuma",
-   "nota": "Rovesci lievi sulle scale della cattedrale, una piuma bagnata scivola giù."
   }
  ]
 }
