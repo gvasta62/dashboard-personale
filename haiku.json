@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-10T19:03:01.735079+00:00",
- "data": "2026-12-10",
- "testo": "Grigio sospeso\nsul filo del bucato\npende una gleba",
- "nota": "Un grumo di terra secca attaccato a un panno steso sotto il cielo coperto.",
+ "aggiornato": "2026-12-11T20:17:13.331469+00:00",
+ "data": "2026-12-11",
+ "testo": "Pioggia sottile\nsul vetro dell'ombrello\nscivola Perugia",
+ "nota": "Un passante con l'ombrello traslucido, la città sfocata sopra la plastica bagnata.",
  "archivio": [
+  {
+   "data": "2026-12-11",
+   "testo": "Pioggia sottile\nsul vetro dell'ombrello\nscivola Perugia",
+   "nota": "Un passante con l'ombrello traslucido, la città sfocata sopra la plastica bagnata."
+  },
   {
    "data": "2026-12-10",
    "testo": "Grigio sospeso\nsul filo del bucato\npende una gleba",
@@ -448,11 +453,6 @@
    "data": "2026-09-12",
    "testo": "Cielo velato\nsul filo dei panni stesi\ngocce di rugiada",
    "nota": "Osservate le gocce raccolte sui panni all'aperto sotto la coltre grigia del mattino."
-  },
-  {
-   "data": "2026-09-11",
-   "testo": "Rovescio breve\nsul tavolino di ferro\ngira una foglia",
-   "nota": "Un tavolino di bar bagnato dalla pioggia leggera, con una foglia che ruota."
   }
  ]
 }
