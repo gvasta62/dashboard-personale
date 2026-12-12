@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-11T20:17:13.331469+00:00",
- "data": "2026-12-11",
- "testo": "Pioggia sottile\nsul vetro dell'ombrello\nscivola Perugia",
- "nota": "Un passante con l'ombrello traslucido, la città sfocata sopra la plastica bagnata.",
+ "aggiornato": "2026-12-12T19:06:06.335174+00:00",
+ "data": "2026-12-12",
+ "testo": "Nebbia d'inverno\nsul bordo della tazzina\nsosta una vespa",
+ "nota": "Al bar sotto i portici, un'ape intirizzita ferma sul caffè.",
  "archivio": [
+  {
+   "data": "2026-12-12",
+   "testo": "Nebbia d'inverno\nsul bordo della tazzina\nsosta una vespa",
+   "nota": "Al bar sotto i portici, un'ape intirizzita ferma sul caffè."
+  },
   {
    "data": "2026-12-11",
    "testo": "Pioggia sottile\nsul vetro dell'ombrello\nscivola Perugia",
@@ -448,11 +453,6 @@
    "data": "2026-09-13",
    "testo": "Grigio uniforme\nsul ferro del cancello\nriposa un ragno",
    "nota": "Ho osservato un ragno immobile al centro della tela sul cancello arrugginito."
-  },
-  {
-   "data": "2026-09-12",
-   "testo": "Cielo velato\nsul filo dei panni stesi\ngocce di rugiada",
-   "nota": "Osservate le gocce raccolte sui panni all'aperto sotto la coltre grigia del mattino."
   }
  ]
 }
