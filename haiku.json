@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-12T19:06:06.335174+00:00",
- "data": "2026-12-12",
- "testo": "Nebbia d'inverno\nsul bordo della tazzina\nsosta una vespa",
- "nota": "Al bar sotto i portici, un'ape intirizzita ferma sul caffè.",
+ "aggiornato": "2026-12-13T18:39:11.427512+00:00",
+ "data": "2026-12-13",
+ "testo": "Cielo serrato\nsul tronco dell'ulivo\ndorme una rete",
+ "nota": "Le reti arrotolate ai piedi degli ulivi dopo la raccolta, sotto il cielo coperto.",
  "archivio": [
+  {
+   "data": "2026-12-13",
+   "testo": "Cielo serrato\nsul tronco dell'ulivo\ndorme una rete",
+   "nota": "Le reti arrotolate ai piedi degli ulivi dopo la raccolta, sotto il cielo coperto."
+  },
   {
    "data": "2026-12-12",
    "testo": "Nebbia d'inverno\nsul bordo della tazzina\nsosta una vespa",
@@ -448,11 +453,6 @@
    "data": "2026-09-14",
    "testo": "Aria coperta\nsul filare di viti\nun grappolo pesa",
    "nota": "Ho osservato un grappolo maturo che piega il tralcio sotto il cielo grigio."
-  },
-  {
-   "data": "2026-09-13",
-   "testo": "Grigio uniforme\nsul ferro del cancello\nriposa un ragno",
-   "nota": "Ho osservato un ragno immobile al centro della tela sul cancello arrugginito."
   }
  ]
 }
