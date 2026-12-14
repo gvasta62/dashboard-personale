@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-13T18:39:11.427512+00:00",
- "data": "2026-12-13",
- "testo": "Cielo serrato\nsul tronco dell'ulivo\ndorme una rete",
- "nota": "Le reti arrotolate ai piedi degli ulivi dopo la raccolta, sotto il cielo coperto.",
+ "aggiornato": "2026-12-14T20:12:36.854481+00:00",
+ "data": "2026-12-14",
+ "testo": "Brina sul filare\ntra le foglie dell'alloro\nsi spezza un cristallo",
+ "nota": "Nella siepe gelata un cristallo di brina cede e si rompe.",
  "archivio": [
+  {
+   "data": "2026-12-14",
+   "testo": "Brina sul filare\ntra le foglie dell'alloro\nsi spezza un cristallo",
+   "nota": "Nella siepe gelata un cristallo di brina cede e si rompe."
+  },
   {
    "data": "2026-12-13",
    "testo": "Cielo serrato\nsul tronco dell'ulivo\ndorme una rete",
@@ -448,11 +453,6 @@
    "data": "2026-09-15",
    "testo": "Sole tra i rami\nsull'olivo argentato\ntremola un'ombra",
    "nota": "Nella luce chiara di settembre l'ombra dell'olivo vibra sul terreno."
-  },
-  {
-   "data": "2026-09-14",
-   "testo": "Aria coperta\nsul filare di viti\nun grappolo pesa",
-   "nota": "Ho osservato un grappolo maturo che piega il tralcio sotto il cielo grigio."
   }
  ]
 }
