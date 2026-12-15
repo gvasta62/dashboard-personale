@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-14T20:12:36.854481+00:00",
- "data": "2026-12-14",
- "testo": "Brina sul filare\ntra le foglie dell'alloro\nsi spezza un cristallo",
- "nota": "Nella siepe gelata un cristallo di brina cede e si rompe.",
+ "aggiornato": "2026-12-15T23:56:14.691348+00:00",
+ "data": "2026-12-16",
+ "testo": "Nebbia sui coppi\ndentro il pozzo del chiostro\ntace l'acquasanta",
+ "nota": "Nella nebbia il cortile silenzioso del chiostro, con l'acqua ferma e immobile.",
  "archivio": [
+  {
+   "data": "2026-12-16",
+   "testo": "Nebbia sui coppi\ndentro il pozzo del chiostro\ntace l'acquasanta",
+   "nota": "Nella nebbia il cortile silenzioso del chiostro, con l'acqua ferma e immobile."
+  },
   {
    "data": "2026-12-14",
    "testo": "Brina sul filare\ntra le foglie dell'alloro\nsi spezza un cristallo",
@@ -448,11 +453,6 @@
    "data": "2026-09-16",
    "testo": "Nubi spezzate\nsul muro della torre\nsecca una lucertola",
    "nota": "Ho osservato una lucertola immobile sul muro caldo della torre, tra le nuvole."
-  },
-  {
-   "data": "2026-09-15",
-   "testo": "Sole tra i rami\nsull'olivo argentato\ntremola un'ombra",
-   "nota": "Nella luce chiara di settembre l'ombra dell'olivo vibra sul terreno."
   }
  ]
 }
