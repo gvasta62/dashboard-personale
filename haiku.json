@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-15T23:56:14.691348+00:00",
- "data": "2026-12-16",
- "testo": "Nebbia sui coppi\ndentro il pozzo del chiostro\ntace l'acquasanta",
- "nota": "Nella nebbia il cortile silenzioso del chiostro, con l'acqua ferma e immobile.",
+ "aggiornato": "2026-12-17T10:41:43.626684+00:00",
+ "data": "2026-12-17",
+ "testo": "Cielo di lana\nsul muro dell'Acquedotto\nsuda la pietra",
+ "nota": "Osservata l'umidità del giorno coperto che bagna le pietre antiche dell'Acquedotto.",
  "archivio": [
+  {
+   "data": "2026-12-17",
+   "testo": "Cielo di lana\nsul muro dell'Acquedotto\nsuda la pietra",
+   "nota": "Osservata l'umidità del giorno coperto che bagna le pietre antiche dell'Acquedotto."
+  },
   {
    "data": "2026-12-16",
    "testo": "Nebbia sui coppi\ndentro il pozzo del chiostro\ntace l'acquasanta",
@@ -448,11 +453,6 @@
    "data": "2026-09-17",
    "testo": "Tuono lontano\nnel solco dell'aratro\nscorre l'acqua",
    "nota": "Ho osservato la pioggia del temporale che riempie i solchi del campo."
-  },
-  {
-   "data": "2026-09-16",
-   "testo": "Nubi spezzate\nsul muro della torre\nsecca una lucertola",
-   "nota": "Ho osservato una lucertola immobile sul muro caldo della torre, tra le nuvole."
   }
  ]
 }
