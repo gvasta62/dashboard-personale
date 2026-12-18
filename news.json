@@ -1,10 +1,30 @@
 {
- "aggiornato": "2026-12-17T23:42:03.276762+00:00",
+ "aggiornato": "2026-12-18T02:50:11.922531+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_0d54f505-d207-4c3b-aa4a-8001c1a4b221.html",
+     "data": "2026-12-18T01:26:12+00:00"
+    },
+    {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+0,93%)",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_add8b2b4-44dc-44fa-b6af-af7e57298c62.html",
+     "data": "2026-12-18T00:32:36+00:00"
+    },
+    {
+     "titolo": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_a35b9a4b-0b34-43f3-8d2b-29355834f579.html",
+     "data": "2026-12-18T00:14:52+00:00"
+    },
+    {
+     "titolo": "Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_6695b9e0-9ebf-4d90-9258-e6e73368aa54.html",
+     "data": "2026-12-17T23:45:14+00:00"
+    },
     {
      "titolo": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', domani si torna al tavolo",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-domani-si-torna-al-tavolo_64957d3e-2872-46f7-8d6a-7998bf9c89cf.html",
@@ -34,26 +54,6 @@
      "titolo": "Governo, da 2030 fondo per le pensioni delle Forze dell'ordine,18,4 miliardi in 34 anni",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/governo-da-2030-fondo-per-le-pensioni-delle-forze-dellordine184-miliardi-in-34-anni_11211b50-1ff7-4185-9e84-01ca69bd5dd8.html",
      "data": "2026-12-17T19:52:22+00:00"
-    },
-    {
-     "titolo": "Manovra, verso assegno per vittime di errori giudiziari con oltre 3 anni di carcere",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-verso-assegno-per-vittime-di-errori-giudiziari-con-oltre-3-anni_bbf7061a-7e26-47cc-a719-b903b5cafd2f.html",
-     "data": "2026-12-17T19:53:09+00:00"
-    },
-    {
-     "titolo": "Via libera anche al Senato, il Congresso supera il veto di Trump su Epstein",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump-su-epstein_43b8c2f4-b2bd-4fcc-b572-6f7593e0367d.html",
-     "data": "2026-12-17T19:45:57+00:00"
-    },
-    {
-     "titolo": "Eisenkot sente Meloni, 'grazie per il sostegno contro le sanzioni ad Israele'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/eisenkot-sente-meloni-grazie-per-il-sostegno-contro-le-sanzioni-ad-israele_199bb560-525d-4030-a739-d7fb74a7055a.html",
-     "data": "2026-12-17T19:34:54+00:00"
-    },
-    {
-     "titolo": "Blanche annuncia battaglia dopo il veto superato, contesteremo in tribunale",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/blanche-annuncia-battaglia-dopo-il-veto-superato-contesteremo-in-tribunale_ced6d601-fec7-4c16-a383-ab197ded5b28.html",
-     "data": "2026-12-17T19:18:05+00:00"
     }
    ]
   },
@@ -256,6 +256,11 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+0,93%)",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_a209060d-babc-4830-999a-a15b3cc5dfff.html",
+     "data": "2026-12-18T00:32:36+00:00"
+    },
+    {
      "titolo": "Manovra: exit tax, giovani, payback e militari, le novità",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/manovra-exit-tax-giovani-payback-e-militari-le-novita_ab92c1d2-991f-41f4-9da3-8827c09b320e.html",
      "data": "2026-12-17T19:46:01+00:00"
@@ -309,17 +314,42 @@
      "titolo": "Lo spread tra Btp e Bund decennali tedeschi chiude in calo a 100,8 punti",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-decennali-tedeschi-chiude-in-calo-a-1008-punti_9ff1e756-7a7b-4671-b7cb-18b444885ec1.html",
      "data": "2026-12-17T17:21:13+00:00"
-    },
-    {
-     "titolo": "Stellantis smentisce l'aumento di capitale, Urso convoca il tavolo automotive",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-chiude-brillante-in-piazza-affari-198.-urso-convoca-il-tavolo-auto_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html",
-     "data": "2026-12-17T18:04:39+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_33eae21b-915a-4650-b97c-6763f10b2665.html",
+     "data": "2026-12-18T01:26:27+00:00"
+    },
+    {
+     "titolo": "Riciclaggio in Messico, il Gafi dispone il monitoraggio intensificato",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/riciclaggio-in-messico-il-gafi-dispone-il-monitoraggio-intensificato_11ef7a2b-7230-4747-bbf8-0c61289a7e01.html",
+     "data": "2026-12-18T01:02:37+00:00"
+    },
+    {
+     "titolo": "Il presidente argentino, 'stiamo annientando l'inflazione' e attacca di nuovo Lula",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/il-presidente-argentino-stiamo-annientando-linflazione-e-attacca-di-nuovo-lula_f7f3d16d-4c56-4dbc-a8a6-b5b2693548b3.html",
+     "data": "2026-12-18T01:01:52+00:00"
+    },
+    {
+     "titolo": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_e690cd47-5409-4d0d-b377-0b81447ac587.html",
+     "data": "2026-12-18T00:14:56+00:00"
+    },
+    {
+     "titolo": "Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_48a0ce31-1be7-4981-9b0c-5a8461850c9e.html",
+     "data": "2026-12-17T23:45:30+00:00"
+    },
+    {
+     "titolo": "Cuba, rimpasto di governo e riassetto dei dicasteri",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/cuba-rimpasto-di-governo-e-riassetto-dei-dicasteri_a441f506-f29a-4a9c-9580-7be390e7753f.html",
+     "data": "2026-12-17T23:39:38+00:00"
+    },
     {
      "titolo": "Brasile, sospesa la nomina a senatore di Deltan Dallagnol",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/brasile-sospesa-la-nomina-a-senatore-di-deltan-dallagnol_23ed7df7-ea3d-4e93-ab06-b9c17f08cdd0.html",
@@ -349,36 +379,6 @@
      "titolo": "Trump, parlato con Xi di meccanismi di salvaguardia sull'IA",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-parlato-con-xi-di-meccanismi-di-salvaguardia-sullia_0822c6e2-aadc-4ac9-a134-1b7d7e17e028.html",
      "data": "2026-12-17T22:04:35+00:00"
-    },
-    {
-     "titolo": "Trump, non ho nulla da nascondere, Epstein non era un mio amico",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-non-ho-nulla-da-nascondere-epstein-non-era-un-mio-amico_1686e55c-0cc5-4c91-80b1-e41f9799f2ae.html",
-     "data": "2026-12-17T22:04:50+00:00"
-    },
-    {
-     "titolo": "Via libera anche al Senato, il Congresso supera il veto di Trump su Epstein",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump-su-epstein_cfd10030-8998-421e-946f-dae1993eefc1.html",
-     "data": "2026-12-17T19:46:10+00:00"
-    },
-    {
-     "titolo": "Blanche annuncia battaglia dopo il veto superato, contesteremo in tribunale",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/blanche-annuncia-battaglia-dopo-il-veto-superato-contesteremo-in-tribunale_113c2ded-4773-4b09-aa7b-7d135a055df7.html",
-     "data": "2026-12-17T19:18:51+00:00"
-    },
-    {
-     "titolo": "Von der Leyen tende la mano alla Serbia, 'aiuti oltre l'emergenza Baric'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/von-der-leyen-tende-la-mano-alla-serbia-aiuti-oltre-lemergenza_3e943261-9e80-4921-a03c-4f2874d6011d.html",
-     "data": "2026-12-17T19:17:27+00:00"
-    },
-    {
-     "titolo": "Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/epstein-via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump_2878a64e-2c82-47b7-b238-f0e139e645ca.html",
-     "data": "2026-12-17T21:03:04+00:00"
-    },
-    {
-     "titolo": "Perù e Corea rafforzano l'accordo di Associazione Strategica Bilaterale",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/peru-e-corea-rafforzano-laccordo-di-associazione-strategica-bilaterale_ea501b44-a591-4c34-9449-b854d34e2b5e.html",
-     "data": "2026-12-17T19:01:14+00:00"
     }
    ]
   },
