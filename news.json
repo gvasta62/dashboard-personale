@@ -1,10 +1,30 @@
 {
- "aggiornato": "2026-12-18T23:11:33.663294+00:00",
+ "aggiornato": "2026-12-19T02:23:10.451964+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "I cinema Usa si preparano al 'Dunesday', weekend da record al box office",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/i-cinema-usa-si-preparano-al-dunesday-weekend-da-record-al-box-office_f6e1f9dd-fb67-4492-a009-74fb01f05982.html",
+     "data": "2026-12-19T02:06:51+00:00"
+    },
+    {
+     "titolo": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_33340fc1-4990-471a-9064-5c0719237a5a.html",
+     "data": "2026-12-19T01:47:24+00:00"
+    },
+    {
+     "titolo": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_07b4fbcb-93c7-4690-97e5-3aca37a1d4d9.html",
+     "data": "2026-12-19T00:50:01+00:00"
+    },
+    {
+     "titolo": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_839ccb39-cdda-4e9c-9888-42074dd6367a.html",
+     "data": "2026-12-19T00:09:04+00:00"
+    },
     {
      "titolo": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html",
@@ -34,26 +54,6 @@
      "titolo": "Gli Usa impongono nuove sanzioni a Cuba",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html",
      "data": "2026-12-18T20:59:31+00:00"
-    },
-    {
-     "titolo": "Il presidente cileno annuncia un nuovo rimpasto di governo, il quarto in nove mesi",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/il-presidente-cileno-annuncia-un-nuovo-rimpasto-di-governo-il-quarto-in-nove-mesi_1109dfd8-e63f-4fc3-bd68-efe391b9d9f4.html",
-     "data": "2026-12-18T20:58:34+00:00"
-    },
-    {
-     "titolo": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_30526a21-00dc-4f96-89a6-950ab4bb9e1f.html",
-     "data": "2026-12-18T20:48:10+00:00"
-    },
-    {
-     "titolo": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_19ac733c-1036-4daa-9f67-76e703d71c1c.html",
-     "data": "2026-12-18T20:09:12+00:00"
-    },
-    {
-     "titolo": "Si dimette Zaluzhny ambasciatore ucraino a Londra, considerato rivale di Zelensky",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html",
-     "data": "2026-12-18T19:22:56+00:00"
     }
    ]
   },
@@ -191,6 +191,11 @@
    "nome": "Politica",
    "voci": [
     {
+     "titolo": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_a6cd2e83-7a36-498e-a97f-271b516e9ab1.html",
+     "data": "2026-12-19T00:50:17+00:00"
+    },
+    {
      "titolo": "Pd e M5s trattano a oltranza su Kiev, Schlein richiama ad uno \"sforzo unitario\"",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/pd-e-m5s-trattano-a-oltranza-su-kiev-schlein-richiama-ad-uno-sforzo-unitario_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
      "data": "2026-12-18T19:46:17+00:00"
@@ -198,7 +203,7 @@
     {
      "titolo": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-     "data": "2026-12-18T23:10:04+00:00"
+     "data": "2026-12-19T00:54:22+00:00"
     },
     {
      "titolo": "Bonus mamme, psicologo a scuola, fondi al 5xmille: gli ultimi ritocchi alla manovra",
@@ -244,17 +249,17 @@
      "titolo": "Il Papa ai ragazzi, il Natale è iniziato con un grande 'wow'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/il-papa-ai-ragazzi-il-natale-e-iniziato-con-un-grande-wow_66c23d7a-be07-40d4-a58d-c56c2555636e.html",
      "data": "2026-12-18T11:49:57+00:00"
-    },
-    {
-     "titolo": "Avs, la nostra proposta non supera lo stallo nel campo largo, ma avanti per l'unità",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/avs-la-nostra-proposta-non-supera-lo-stallo-nel-campo-largo-ma-avanti_9eebf41f-2862-4f00-994c-a4f1d844e66f.html",
-     "data": "2026-12-18T11:25:40+00:00"
     }
    ]
   },
   "economia": {
    "nome": "Economia",
    "voci": [
+    {
+     "titolo": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_dddaa4ff-e3a4-4bbe-94d7-73a59470c517.html",
+     "data": "2026-12-19T00:52:20+00:00"
+    },
     {
      "titolo": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_6fea1700-c81f-43e8-932e-61a125f4e8db.html",
@@ -309,17 +314,27 @@
      "titolo": "Borsa: l'Europa conclude in aumento, Londra +0,8%",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-leuropa-conclude-in-aumento-londra-08_98e27560-68b5-4df2-a433-aab752e4eb0f.html",
      "data": "2026-12-18T16:46:16+00:00"
-    },
-    {
-     "titolo": "Borsa: Milano chiude in rialzo, Ftse Mib +1,08%",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-chiude-in-rialzo-ftse-mib-108_2409d82c-6834-4b7a-a492-d401859fa53d.html",
-     "data": "2026-12-18T16:43:07+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_c06b2d75-8b49-4b7c-b285-0d088e489301.html",
+     "data": "2026-12-19T01:47:39+00:00"
+    },
+    {
+     "titolo": "Perù, confermati 14 anni di carcere per l'ex presidente Vizcarra",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/peru-confermati-14-anni-di-carcere-per-lex-presidente-vizcarra_11be46ff-8872-49a7-9cb9-3b3ea288d19f.html",
+     "data": "2026-12-19T00:42:59+00:00"
+    },
+    {
+     "titolo": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_734dada9-73d5-4e0d-896f-d8d90e3801bf.html",
+     "data": "2026-12-19T00:09:06+00:00"
+    },
     {
      "titolo": "Venezuela, la presidente ad interim Delcy Rodríguez ha graziato Dinorah Figuera",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/venezuela-la-presidente-ad-interim-delcy-rodriguez-ha-graziato-dinorah-figuera_cb1b7be7-4ab6-4f3c-a3ed-afbf3d675d62.html",
@@ -364,21 +379,6 @@
      "titolo": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_6b7c486c-b09f-4ccb-b091-b6949090bbc9.html",
      "data": "2026-12-18T20:48:14+00:00"
-    },
-    {
-     "titolo": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_ceff27f2-7295-46ec-b34a-3654d9858f08.html",
-     "data": "2026-12-18T20:09:27+00:00"
-    },
-    {
-     "titolo": "Colombia, la Banca centrale alza i tassi al 12,5%",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/colombia-la-banca-centrale-alza-i-tassi-al-125_77042f41-d139-421f-81cd-c665af8e5c02.html",
-     "data": "2026-12-18T19:57:30+00:00"
-    },
-    {
-     "titolo": "Sette pompieri condannati per gli incendi che provocarono 138 vittime in Cile nel 2024",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/18/sette-pompieri-condannati-per-gli-incendi-che-provocarono-138-vittime_84975386-e92f-412f-8a19-10d1e5e48a86.html",
-     "data": "2026-12-18T19:33:54+00:00"
     }
    ]
   },
