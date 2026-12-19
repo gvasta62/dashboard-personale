@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-18T10:11:53.021866+00:00",
- "data": "2026-12-18",
- "testo": "Rovescio tiepido\nsul cerchione di una bici\ntrema una goccia",
- "nota": "Dopo lo scroscio leggero, una bicicletta appoggiata al muro con l'acqua sul metallo.",
+ "aggiornato": "2026-12-19T09:44:49.025788+00:00",
+ "data": "2026-12-19",
+ "testo": "Rovescio breve\nsul rubinetto del porto\ngoccia la ruggine",
+ "nota": "Dopo lo scroscio, una fontanella arrugginita in piazza lascia cadere l'ultima goccia.",
  "archivio": [
+  {
+   "data": "2026-12-19",
+   "testo": "Rovescio breve\nsul rubinetto del porto\ngoccia la ruggine",
+   "nota": "Dopo lo scroscio, una fontanella arrugginita in piazza lascia cadere l'ultima goccia."
+  },
   {
    "data": "2026-12-18",
    "testo": "Rovescio tiepido\nsul cerchione di una bici\ntrema una goccia",
@@ -448,11 +453,6 @@
    "data": "2026-09-19",
    "testo": "Nebbia sul colle\ntra due cipressi neri\nsparisce il campo",
    "nota": "La foschia del mattino inghiotte le colline lasciando solo le cime dei cipressi."
-  },
-  {
-   "data": "2026-09-18",
-   "testo": "Scroscio di pioggia\nnella pozza del vicolo\nsalta un mattone",
-   "nota": "Durante il temporale, le gocce fanno saltare l'acqua sui sanpietrini bagnati."
   }
  ]
 }
