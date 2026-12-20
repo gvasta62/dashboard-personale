@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-20T15:54:50.632823+00:00",
+ "aggiornato": "2026-12-20T19:39:44.431668+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "'Dunesday', Avengers e clan di Arrakis segnano record storico di 465 milioni in Usa",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/dunesday-avengers-e-clan-di-arrakis-segnano-record-storico-di-465-milioni-in-usa_067d5b0e-48c4-4b15-b3c7-5be09a75a3b1.html",
+     "data": "2026-12-20T18:43:58+00:00"
+    },
+    {
+     "titolo": "Leone nel quartiere bene di Roma, il benessere non è privilegio da difendere",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/leone-nel-quartiere-bene-di-roma-il-benessere-non-e-privilegio-da-difendere_500acf1d-b4a4-40b9-a24c-551a985a2990.html",
+     "data": "2026-12-20T16:20:07+00:00"
+    },
+    {
+     "titolo": "Mattarella a sorpresa alla messa del Papa, breve incontro con Leone",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_dc100c92-b0e1-490c-b377-34766784a022.html",
+     "data": "2026-12-20T16:09:08+00:00"
+    },
     {
      "titolo": "Mattarella a sorpresa alla messa del Papa",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa_e9aa9caf-c0ca-48db-935f-e06c027c7cb1.html",
@@ -39,27 +54,32 @@
      "titolo": "Pizzaballa a Gaza, 'spero che possiamo immaginare un futuro diverso'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_161e256f-cb0d-4aa7-bf38-db33e6703c33.html",
      "data": "2026-12-20T12:39:06+00:00"
-    },
-    {
-     "titolo": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/oltre-200mila-manifestanti-pro-hezbollah-a-beirut-continueremo_3bb6d793-a0c5-44ba-9492-513e816d4563.html",
-     "data": "2026-12-20T12:37:30+00:00"
-    },
-    {
-     "titolo": "Migranti, pronta una missione dell'Italia in Ruanda",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_3bae326a-b529-4ac1-b9aa-f411cfa7915c.html",
-     "data": "2026-12-20T11:44:18+00:00"
-    },
-    {
-     "titolo": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_6968fd6b-397b-4278-ac36-6c618e909266.html",
-     "data": "2026-12-20T11:33:06+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_9f6e23f3-ed74-44cc-8615-cfa91949dc74.html",
+     "data": "2026-12-20T19:34:55+00:00"
+    },
+    {
+     "titolo": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_81e3eb9b-6a65-4396-ab69-7426b23d8136.html",
+     "data": "2026-12-20T19:34:57+00:00"
+    },
+    {
+     "titolo": "Il prefetto Capaparo, immensa Sir Sicoma Monini Perugia",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_f0a6aa2b-360a-467c-9dad-d62ce54cbe55.html",
+     "data": "2026-12-20T19:35:34+00:00"
+    },
+    {
+     "titolo": "Perugia vince il suo quarto Mondiale di pallavolo per club",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/20/pallavolo-perugia-vince-il-suo-quarto-mondiale-per-club_6ef24d41-9048-4739-acee-1c519e464e31.html",
+     "data": "2026-12-20T19:34:39+00:00"
+    },
     {
      "titolo": "Giornali come doni portatati da babbo Natale alla residenza protetta",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/20/giornali-come-doni-portatati-da-babbo-natale-alla-residenza-protetta_ff4faf2d-ace0-4459-8166-d101b31fb225.html",
@@ -99,26 +119,6 @@
      "titolo": "Iniziative di solidarietà dei vigili del fuoco a Città di Castello",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/19/iniziative-di-solidarieta-dei-vigili-del-fuoco-a-citta-di-castello_5a15f46a-190d-4f43-a034-acd068911265.html",
      "data": "2026-12-19T15:49:42+00:00"
-    },
-    {
-     "titolo": "Caforio, l'oncologia umbra sta facendo grandi passi avanti",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/19/caforio-loncologia-umbra-sta-facendo-grandi-passi-avanti_2710743b-0d2a-44e1-b99d-f5c02024c7f0.html",
-     "data": "2026-12-19T15:50:39+00:00"
-    },
-    {
-     "titolo": "Frecciargento, per Melasecche (Lega) bene il ripristino del vecchio orario",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/19/frecciargento-per-melasecche-lega-bene-il-ripristino-del-vecchio-orario_42b63ce5-bb35-4f1c-ac17-85d7c9f36a76.html",
-     "data": "2026-12-19T16:41:39+00:00"
-    },
-    {
-     "titolo": "San Francesco nell'arte dei Madonnari, ad Assisi una mostra unica al mondo",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/19/san-francesco-nellarte-dei-madonnari-ad-assisi-una-mostra-unica-al-mondo_aaed571b-aa7c-4b9e-8698-50ec9bcaf000.html",
-     "data": "2026-12-19T14:57:23+00:00"
-    },
-    {
-     "titolo": "In Umbria 'svolta sulle liste d'attesa', via al Piano 2026-2028",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/19/in-umbria-svolta-sulle-liste-dattesa-via-al-piano-2026-2028_69c75ae8-ba96-45b5-9db3-665c68a8ef20.html",
-     "data": "2026-12-19T15:24:32+00:00"
     }
    ]
   },
@@ -126,9 +126,34 @@
    "nome": "Cronaca",
    "voci": [
     {
-     "titolo": "Si ingrossa un fiume a Ventimiglia, 15 migranti salvati dai vigili del fuoco",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/si-ingrossa-un-fiume-a-ventimiglia-15-migranti-salvati-dai-vigili-del-fuoco_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html",
-     "data": "2026-12-20T13:58:29+00:00"
+     "titolo": "#AccadeOggi",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+     "data": "2026-12-20T19:09:44+00:00"
+    },
+    {
+     "titolo": "Naufragio Lampedusa, superstiti in partenza per Porto Empedocle",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-superstiti-in-partenza-per-porto-empedocle_c5a54940-1a82-4621-8c0f-fac635427a0f.html",
+     "data": "2026-12-20T18:36:23+00:00"
+    },
+    {
+     "titolo": "Il maltempo sferza l'Italia, frane e smottamenti al Nord",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html",
+     "data": "2026-12-20T18:16:21+00:00"
+    },
+    {
+     "titolo": "Raffica di arrivi a Lampedusa, Sea Watch: 'Non rintracciamo una barca'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/raffica-di-sbarchi-con-mare-in-tempesta-a-lampedusa-muore-una-donna_7316b6d0-b0f5-4f2a-9f2f-b82d3a3d424f.html",
+     "data": "2026-12-20T19:13:25+00:00"
+    },
+    {
+     "titolo": "La rotta del gommone naufragato sorvolata da aerei Frontex, i pm chiederanno dati",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/la-rotta-del-gommone-naufragato-sorvolata-da-aerei-frontex-i-pm-chiederanno-dati_512013bb-24e9-4d9b-a382-1d2d23774473.html",
+     "data": "2026-12-20T19:12:42+00:00"
+    },
+    {
+     "titolo": "Mattarella a sorpresa alla messa del Papa, breve incontro con Leone",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_fe5a6e53-5c6a-43d3-9003-4f90af86ea70.html",
+     "data": "2026-12-20T16:09:02+00:00"
     },
     {
      "titolo": "Frontale tra auto nel Piacentino, muore un sacerdote",
@@ -146,6 +171,11 @@
      "data": "2026-12-20T13:19:06+00:00"
     },
     {
+     "titolo": "'Un'aula separata per un alunno disabile', polemica a Cerignola",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/unaula-separata-per-un-alunno-disabile-polemica-a-cerignola_dca404c4-651d-41d1-bb70-f770dbf1f87a.html",
+     "data": "2026-12-20T19:31:09+00:00"
+    },
+    {
      "titolo": "Pizzaballa a Gaza, 'spero che possiamo immaginare un futuro diverso'",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_6de9bab7-da60-4c3d-b6f1-60ce60ae6c0f.html",
      "data": "2026-12-20T12:39:09+00:00"
@@ -154,36 +184,6 @@
      "titolo": "Migranti in cattive condizioni salute, una donna muore dopo il trasferimento da Lampedusa all'ospedale di Palermo",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/migranti-in-cattive-condizioni-salute-una-donna-muore-dopo-il-trasferimento-da-lampedusa_fe066169-93d1-421f-bb2a-7c6b090fc331.html",
      "data": "2026-12-20T14:26:23+00:00"
-    },
-    {
-     "titolo": "Migranti, pronta una missione dell'Italia in Ruanda",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_7319f575-a200-4bef-aa9d-6b376c09dd6b.html",
-     "data": "2026-12-20T11:44:21+00:00"
-    },
-    {
-     "titolo": "Ragazza 28enne morta in un frontale tra due auto, il compagno positivo all'alcol test",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ragazza-28enne-morta-in-un-frontale-tra-due-auto-il-compagno-positivo-allalcol_9a8d08a2-fb39-46ad-9df7-1ddbcfe89d59.html",
-     "data": "2026-12-20T14:12:44+00:00"
-    },
-    {
-     "titolo": "Ragazzo di 17 anni accoltellato davanti a una discoteca nel Varesotto, grave",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ragazzo-di-17-anni-accoltellato-davanti-a-una-discoteca-nel-varesotto-grave_712c0f81-3f87-4132-a303-d8b324d8ffbd.html",
-     "data": "2026-12-20T11:14:07+00:00"
-    },
-    {
-     "titolo": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
-     "data": "2026-12-20T10:56:40+00:00"
-    },
-    {
-     "titolo": "Ragazzo di 17 anni accoltellato davanti a una discoteca nel Varesotto, è grave",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ragazzo-di-17-anni-accoltellato-davanti-a-una-discoteca-nel-varesotto-e-grave_f89c3373-844f-4e94-811a-d26bbc26e9a0.html",
-     "data": "2026-12-20T13:38:03+00:00"
-    },
-    {
-     "titolo": "Naufragio Lampedusa, bare delle 19 vittime accatastate al cimitero",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/naufragio-lampedusa-bare-delle-19-vittime-accatastate-al-cimitero_ba2fd72c-7e88-4082-be00-0c3e21cd8234.html",
-     "data": "2026-12-20T10:42:43+00:00"
     }
    ]
   },
@@ -191,19 +191,24 @@
    "nome": "Politica",
    "voci": [
     {
+     "titolo": "Leone, messa ai Parioli a Roma. Mattarella a sorpresa in chiesa",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+     "data": "2026-12-20T18:57:36+00:00"
+    },
+    {
+     "titolo": "Leone nel quartiere bene di Roma, il benessere non è privilegio da difendere",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-nel-quartiere-bene-di-roma-il-benessere-non-e-privilegio-da-difendere_7cba5970-3915-41f1-b9b6-cf7950dbfdd1.html",
+     "data": "2026-12-20T16:20:07+00:00"
+    },
+    {
      "titolo": "Mattarella a sorpresa alla messa del Papa",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa_e22d2685-b287-42f3-a1cc-2c9316200f68.html",
      "data": "2026-12-20T15:46:29+00:00"
     },
     {
-     "titolo": "Mattarella a sorpresa alla messa del Papa",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
-     "data": "2026-12-20T15:48:33+00:00"
-    },
-    {
-     "titolo": "Migranti, l'Italia accelera sull'hub in Ruanda, missione del Viminale",
+     "titolo": "L'Italia accelera sull'hub in Ruanda, missione del Viminale",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-litalia-accelera-sullhub-in-ruanda-missione-del-viminale_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html",
-     "data": "2026-12-20T15:02:40+00:00"
+     "data": "2026-12-20T18:28:14+00:00"
     },
     {
      "titolo": "Filini (FdI), determinati a risolvere il caso Campania sul condono 2003",
@@ -213,7 +218,7 @@
     {
      "titolo": "La manovra tornerà in Commissione per un aggiustamento tecnico",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-     "data": "2026-12-20T15:29:14+00:00"
+     "data": "2026-12-20T16:36:31+00:00"
     },
     {
      "titolo": "A 17 anni dal sisma riapre il Duomo dell'Aquila, 'una festa di tutti'",
@@ -306,6 +311,26 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+     "data": "2026-12-20T18:58:37+00:00"
+    },
+    {
+     "titolo": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William&nbsp;",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/20/dopo-quella-di-harry-e-meghan-arriva-la-cartolina-di-auguri-di-kate-e-williamnbsp_e9733931-f519-4d5c-936d-8b165723c867.html",
+     "data": "2026-12-20T18:33:01+00:00"
+    },
+    {
+     "titolo": "Brasile, Lula annuncia Audo Faleiro nuovo ministro degli Esteri",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/brasile-lula-annuncia-audo-faleiro-nuovo-ministro-degli-esteri_e2f1ae1a-1047-4721-b2ac-042ea5e5d2a1.html",
+     "data": "2026-12-20T16:27:45+00:00"
+    },
+    {
+     "titolo": "Buffon, Bonucci e Chiellini a Buenos Aires per l'addio di Tévez",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/buffon-bonucci-e-chiellini-a-buenos-aires-per-laddio-di-tevez_9b8bb3cb-b57d-4beb-a0fb-49961f14eee1.html",
+     "data": "2026-12-20T16:03:31+00:00"
+    },
+    {
      "titolo": "Perù, sale a 22 il bilancio delle vittime della frana a Huancavelica",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/peru-sale-a-22-il-bilancio-delle-vittime-della-frana-a-huancavelica_8521ccb3-e42c-4cf2-bd3b-8b408615a505.html",
      "data": "2026-12-20T15:43:31+00:00"
@@ -314,11 +339,6 @@
      "titolo": "Strage nel Risaralda in Colombia, 8 morti e 7 feriti in attacco armato",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/strage-nel-risaralda-in-colombia-8-morti-e-7-feriti-in-attacco-armato_f4876118-6dc6-43c4-8227-79bd206263bb.html",
      "data": "2026-12-20T15:33:42+00:00"
-    },
-    {
-     "titolo": "Dopo quella di Harry e Meghan, arriva la cartolina di auguri di Kate e William",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/20/kate-william-e-i-figli-nel-bosco-di-windsor-la-cartolina-di-natale-2027_e9733931-f519-4d5c-936d-8b165723c867.html",
-     "data": "2026-12-20T15:19:02+00:00"
     },
     {
      "titolo": "Media, 'almeno un morto e 4 feriti durante proteste a Beirut'",
@@ -349,21 +369,6 @@
      "titolo": "Cuba, nel 2025 quasi 95 aborti ogni 100 parti",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/cuba-nel-2025-quasi-95-aborti-ogni-100-parti_5c53d639-85ba-4230-9b42-e51aecef2911.html",
      "data": "2026-12-20T12:20:08+00:00"
-    },
-    {
-     "titolo": "Bolivia, il presidente Paz promulga la nuova legge sugli investimenti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/bolivia-il-presidente-paz-promulga-la-nuova-legge-sugli-investimenti_37b88ee9-806b-48ab-9aff-7be4b0f1fc56.html",
-     "data": "2026-12-20T11:29:42+00:00"
-    },
-    {
-     "titolo": "Golan, 'non permetteremo l'intifada di Netanyahu' e della 'banda di fascisti'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/golan-non-permetteremo-lintifada-di-netanyahu-e-della-banda-di-fascisti_540ec87a-826e-4129-9fc2-8c7be8699fd3.html",
-     "data": "2026-12-20T09:37:53+00:00"
-    },
-    {
-     "titolo": "Eisenkot, 'l'opposizione assuma un atteggiamento responsabile'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/eisenkot-lopposizione-assuma-un-atteggiamento-responsabile_ce1517bf-a3a8-4c6f-b026-6174f0be71fd.html",
-     "data": "2026-12-20T08:46:20+00:00"
     }
    ]
   },
@@ -436,64 +441,64 @@
    "nome": "Sport",
    "voci": [
     {
-     "titolo": "Serie A: Venezia-Monza in campo 1-2 DIRETTA",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-venezia-monza-in-campo-1-2-diretta_697f357f-c2c0-4bb3-b8fa-df253d5344fd.html",
-     "data": "2026-12-20T15:30:51+00:00"
+     "titolo": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
+     "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_10caa00c-afe1-4bd3-b457-6410681e81bd.html",
+     "data": "2026-12-20T19:29:00+00:00"
     },
     {
-     "titolo": "Serie A: la Fiorentina in caduta libera, ko con il Bologna ed è contestazione",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-la-fiorentina-in-caduta-libera-ko-con-il-bologna-ed-e-contestazione_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html",
-     "data": "2026-12-20T15:23:03+00:00"
+     "titolo": "Calcio donne: Juve avanza in Coppa Italia, ai quarti c'è il Milan",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-donne-juve-avanza-in-coppa-italia-ai-quarti-ce-il-milan_52c7f0ae-a38c-4856-a671-e5dd891a18fd.html",
+     "data": "2026-12-20T19:26:57+00:00"
     },
     {
-     "titolo": "Bologna: Palladino \"bravi i ragazzi, nelle difficoltà hanno saputo reagire\"",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/bologna-palladino-bravi-i-ragazzi-nelle-difficolta-hanno-saputo-reagire_e9edcd74-f53e-4c81-b297-35efc073462e.html",
-     "data": "2026-12-20T15:07:13+00:00"
+     "titolo": "Abate al suo Torino, 'portiamoci dietro questo veleno'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/abate-al-suo-torino-portiamoci-dietro-questo-veleno_a3432c71-25d1-4a22-883f-cf23108aedb4.html",
+     "data": "2026-12-20T19:24:53+00:00"
     },
     {
-     "titolo": "Paratici, non accettabile il cammino fino ad oggi della Fiorentina",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/paratici-non-accettabile-il-cammino-fino-ad-oggi-della-fiorentina_d0959a34-6acc-4fb3-a39d-4fb475434527.html",
-     "data": "2026-12-20T14:59:09+00:00"
+     "titolo": "Zaniolo inventa, Zarraga e Gueye segnano, Genoa ko con l'Udinese",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/zaniolo-inventa-zarraga-e-gueye-segnano-genoa-ko-con-ludinese_ee8fcf89-e337-4c2a-896b-da8943442550.html",
+     "data": "2026-12-20T19:06:47+00:00"
     },
     {
-     "titolo": "Lecce, con Di Francesco è risoluzione consensuale",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/lecce-con-di-francesco-e-risoluzione-consensuale_1a55c3b7-90dd-4b88-b254-8f6a58a663b9.html",
-     "data": "2026-12-20T14:31:38+00:00"
+     "titolo": "L'Udinese torna a vincere, il Genoa ko in casa",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ludinese-torna-a-vincere-il-genoa-ko-in-casa_c0aea346-1264-4ac2-9a1d-82efd443e8e6.html",
+     "data": "2026-12-20T19:03:06+00:00"
     },
     {
-     "titolo": "Fiorentina: Paratici 'tutti responsabili, ma avanti con Vanoli'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/fiorentina-paratici-tutti-responsabili-ma-avanti-con-vanoli_e931af8f-29f9-40a1-af53-51c475154c35.html",
-     "data": "2026-12-20T14:23:02+00:00"
+     "titolo": "Premier: l'Arsenal vince 3-2 nel testa-coda, Manchester United sempre più ultimo",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/premier-larsenal-vince-3-2-nel-testa-coda-manchester-united-sempre-piu_d6e9564c-1ef0-4b01-85df-480002b0749f.html",
+     "data": "2026-12-20T18:42:42+00:00"
     },
     {
-     "titolo": "Torino-Cagliari, l'ex Glik accolto con cori e applausi",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/torino-cagliari-lex-glik-accolto-con-cori-e-applausi_2eae029e-bf1f-4003-8cc9-986686e07ad9.html",
-     "data": "2026-12-20T14:14:03+00:00"
+     "titolo": "Pallavolo: Perugia vince il suo quarto Mondiale per club",
+     "link": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/pallavolo-perugia-vince-il-suo-quarto-mondiale-per-club_6762bcc5-0328-4bdd-b3dd-19adb5f30ca5.html",
+     "data": "2026-12-20T18:47:02+00:00"
     },
     {
-     "titolo": "Fiorentina altra sconfitta, e scatta la contestazione dei tifosi",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/fiorentina-altra-sconfitta-e-scatta-la-contestazione-dei-tifosi_ebb1bc23-6e98-40d5-8cb0-8ceb94cd394b.html",
-     "data": "2026-12-20T14:12:09+00:00"
+     "titolo": "Supercoppa italiana: Inter-Lazio in campo martedì alle 21 DIRETTA",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/supercoppa-italiana-inter-lazio-in-campo-martedi-alle-21-diretta_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+     "data": "2026-12-20T18:35:21+00:00"
     },
     {
-     "titolo": "Ciclocross: Casasola vince anche a Koksijde, quarto trionfo di fila in Coppa",
-     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/20/ciclocross-casasola-vince-anche-a-koksijde-quarto-trionfo-di-fila-in-coppa_bc20bc77-ce9b-437e-8449-8ac7dc33b936.html",
-     "data": "2026-12-20T13:58:36+00:00"
+     "titolo": "Calcio: l'Arsenal vince 3-2 nel testa-coda, United sempre più ultimo",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-larsenal-vince-3-2-nel-testa-coda-united-sempre-piu-ultimo_518a2f54-400f-48f2-a788-f392c821bbce.html",
+     "data": "2026-12-20T18:28:40+00:00"
     },
     {
-     "titolo": "Serie A: Fiorentina-Bologna 1-3",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-fiorentina-bologna-1-3_e012476f-5d0a-431f-97d2-e17efffee6a7.html",
-     "data": "2026-12-20T13:31:05+00:00"
+     "titolo": "Gila ko e il Milan cerca rinforzi, ma tutte le big sono già a caccia",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/gila-ko-e-il-milan-cerca-rinforzi-ma-tutte-le-big-sono-gia-a-caccia_39fbc0e9-6ea5-407e-9b66-200ad092297b.html",
+     "data": "2026-12-20T18:24:29+00:00"
     },
     {
-     "titolo": "Surf: Fioravanti doma l'onda alle Hawaii, trionfa al Pipeline ed è n.2 al mondo",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/surf-fioravanti-doma-londa-alle-hawaii-trionfa-al-pipeline-ed-e-n.2-al-mondo_322a8ddd-1954-4367-ab09-029b4fd4b80c.html",
-     "data": "2026-12-20T13:25:39+00:00"
+     "titolo": "Surf: impresa Fioravanti, vince alle Hawaii battendo il fuoriclasse Medina",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/20/surf-impresa-fioravanti-vince-alle-hawaii-battendo-il-fuoriclasse-medina_04533b65-d146-4929-9f8b-614c71b279be.html",
+     "data": "2026-12-20T17:38:59+00:00"
     },
     {
-     "titolo": "Ufficiale, Scariolo nuovo coach dell'Hapoel Tel Aviv",
-     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/20/ufficiale-scariolo-nuovo-coach-dellhapoel-tel-aviv_4fea916e-696d-4791-b080-4034d74c0d46.html",
-     "data": "2026-12-20T13:23:02+00:00"
+     "titolo": "Torino: Cairo, 'anche i tifosi hanno fatto un regalo per le mie nozze'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/torino-cairo-anche-i-tifosi-hanno-fatto-un-regalo-per-le-mie-nozze_0d84c326-ad6e-4246-b5b3-1016a8ad46b8.html",
+     "data": "2026-12-20T17:39:30+00:00"
     }
    ]
   }
