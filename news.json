@@ -1,10 +1,30 @@
 {
- "aggiornato": "2026-12-20T00:12:03.383777+00:00",
+ "aggiornato": "2026-12-20T05:23:11.679054+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Giordania, nove persone giustiziate per 'terrorismo'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_a1948456-7b43-4605-bc56-2f42bffefd39.html",
+     "data": "2026-12-20T03:33:07+00:00"
+    },
+    {
+     "titolo": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html",
+     "data": "2026-12-20T02:56:29+00:00"
+    },
+    {
+     "titolo": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_cab3f799-46eb-4d1e-acb7-2322d51142bf.html",
+     "data": "2026-12-20T01:36:40+00:00"
+    },
+    {
+     "titolo": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html",
+     "data": "2026-12-20T00:35:21+00:00"
+    },
     {
      "titolo": "Serie A: Roma-Juventus 0-3",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/serie-a-roma-juventus-0-3_0340cf19-6abc-44b9-ac3f-39b7e9615d0d.html",
@@ -34,26 +54,6 @@
      "titolo": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html",
      "data": "2026-12-19T15:40:53+00:00"
-    },
-    {
-     "titolo": "Fonti Mit, costo Ponte Stretto non cambia, fondi già previsti rimodulati",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_fc60f265-5916-4784-95a7-8ad044723f47.html",
-     "data": "2026-12-19T15:40:34+00:00"
-    },
-    {
-     "titolo": "Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_96bed496-0ff9-48fa-8d9e-ae1de51b2684.html",
-     "data": "2026-12-19T15:40:48+00:00"
-    },
-    {
-     "titolo": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_aaffe444-67aa-46f6-ae1a-676db19cac04.html",
-     "data": "2026-12-19T14:53:56+00:00"
-    },
-    {
-     "titolo": "Meloni rinnova il Comitato di bioetica, Vescovi presidente, c'è la scrittrice Tamaro",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-rinnova-il-comitato-di-bioetica-vescovi-presidente-ce-la-scrittrice-tamaro_89323e51-4d03-4266-994e-23722a51b5c8.html",
-     "data": "2026-12-19T14:48:05+00:00"
     }
    ]
   },
@@ -321,6 +321,26 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Giordania, nove persone giustiziate per 'terrorismo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html",
+     "data": "2026-12-20T03:33:07+00:00"
+    },
+    {
+     "titolo": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
+     "data": "2026-12-20T02:56:33+00:00"
+    },
+    {
+     "titolo": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_8f656b5e-725a-4bd9-8109-7ee9f100051f.html",
+     "data": "2026-12-20T01:36:40+00:00"
+    },
+    {
+     "titolo": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_241ca3ae-7da7-4692-9a9d-2fab5e5c0166.html",
+     "data": "2026-12-20T00:35:21+00:00"
+    },
+    {
      "titolo": "Media, tre i neonati morti di freddo a Gaza da novembre",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_9e53d1bd-fb26-42d2-8b5e-d41baa176d69.html",
      "data": "2026-12-19T19:50:05+00:00"
@@ -359,26 +379,6 @@
      "titolo": "Nuovo sversamento dalla miniera Los Bronces in Cile, chiesta sospensione attività",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/19/nuovo-sversamento-dalla-miniera-los-bronces-in-cile-chiesta-sospensione-attivita_0af0c429-4afe-41ec-b48b-b0bc3fc57dac.html",
      "data": "2026-12-19T15:32:53+00:00"
-    },
-    {
-     "titolo": "Tajani, 'solidarietà alla Romania, condanno ogni azione che minacci alleati'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/tajani-solidarieta-alla-romania-condanno-ogni-azione-che-minacci-alleati_eb16b69b-e065-4858-befd-e37261da8ed6.html",
-     "data": "2026-12-19T14:41:59+00:00"
-    },
-    {
-     "titolo": "Oklahoma, libero dopo 30 anni e 9 'ultimi pasti' nel braccio della morte",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/19/oklahoma-libero-dopo-30-anni-e-9-ultimi-pasti-nel-braccio-della-morte_ce0b9ea9-4668-489b-ac38-e51a3f79fe65.html",
-     "data": "2026-12-19T14:38:09+00:00"
-    },
-    {
-     "titolo": "Nepal chiede 'piena responsabilità' per l'uccisione dei caschi blu",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/19/nepal-chiede-piena-responsabilita-per-luccisione-dei-caschi-blu_b58d2ec0-68eb-4d42-9ff0-33bb0566cfd0.html",
-     "data": "2026-12-19T14:37:16+00:00"
-    },
-    {
-     "titolo": "Nepal chiede 'piena responsabilità' per l'uccisione dei caschi blu",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/19/nepal-chiede-piena-responsabilita-per-luccisione-dei-caschi-blu_13f5c176-00ee-42f9-9559-4bef2535a2f5.html",
-     "data": "2026-12-19T14:37:19+00:00"
     }
    ]
   },
