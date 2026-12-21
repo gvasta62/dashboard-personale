@@ -1,10 +1,20 @@
 {
- "aggiornato": "2026-12-20T22:54:52.080036+00:00",
+ "aggiornato": "2026-12-21T01:38:41.462004+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Doomsday e Dune fanno il record al box office Usa, 443 milioni di dollari",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/doomsday-e-dune-fanno-il-record-al-box-office-usa-443-milioni-di-dollari_86580077-ee21-46b3-ba60-8ecf9fb02f34.html",
+     "data": "2026-12-21T01:21:39+00:00"
+    },
+    {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_13313b5c-3060-413d-968f-b3fcaffa6da2.html",
+     "data": "2026-12-21T00:24:15+00:00"
+    },
     {
      "titolo": "'Dunesday', Avengers e clan di Arrakis segnano record storico di 465 milioni in Usa",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/dunesday-avengers-e-clan-di-arrakis-segnano-record-storico-di-465-milioni-in-usa_067d5b0e-48c4-4b15-b3c7-5be09a75a3b1.html",
@@ -44,16 +54,6 @@
      "titolo": "Manovra: 183 milioni in 3 anni a disposizione dei parlamentari, anche per micro-misure",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_291b88ca-7da2-4ba4-b5bf-f6dc536cc4b0.html",
      "data": "2026-12-20T13:32:10+00:00"
-    },
-    {
-     "titolo": "Media, l'Iran chiuderà martedì gli uffici pubblici per risparmiare energia",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/media-liran-chiudera-martedi-gli-uffici-pubblici-per-risparmiare-energia_452739b3-7fb7-4290-beec-83b449cae0b7.html",
-     "data": "2026-12-20T13:02:48+00:00"
-    },
-    {
-     "titolo": "Pizzaballa a Gaza, 'spero che possiamo immaginare un futuro diverso'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/pizzaballa-a-gaza-spero-che-possiamo-immaginare-un-futuro-diverso_161e256f-cb0d-4aa7-bf38-db33e6703c33.html",
-     "data": "2026-12-20T12:39:06+00:00"
     }
    ]
   },
@@ -256,6 +256,11 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+1,08%)",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_29a38b68-3250-4e42-a716-c01ad349989c.html",
+     "data": "2026-12-21T00:24:14+00:00"
+    },
+    {
      "titolo": "Leonardo Maria Del Vecchio, sui conti di Lmdv Capital sensazionalismo spicciolo",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/leonardo-maria-del-vecchio-sui-conti-di-lmdv-capital-sensazionalismo-spicciolo_5cb00fc0-4505-4c86-859d-81b4d5e90991.html",
      "data": "2026-12-20T15:48:30+00:00"
@@ -304,17 +309,22 @@
      "titolo": "Mimit, cala ancora prezzo medio, self benzina a 1,868 euro, gasolio a 2,129",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_ec8dd90b-1766-4396-a729-5ed15f1c0932.html",
      "data": "2026-12-20T15:48:49+00:00"
-    },
-    {
-     "titolo": "Dal fondo per Crans all'indipendenza economica delle donne, le novità della manovra",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/dal-fondo-per-crans-allindipendenza-economica-delle-donne-le-novita-della_0539bc14-3c69-4056-9747-187054ea5f5f.html",
-     "data": "2026-12-20T14:51:07+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Panama, 37 anni dopo l'invasione Usa ancora vittime senza nome",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/panama-37-anni-dopo-linvasione-usa-ancora-vittime-senza-nome_99129ec5-2d20-4487-b9e7-9496877f4e89.html",
+     "data": "2026-12-21T01:25:41+00:00"
+    },
+    {
+     "titolo": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/21/messico-i-partiti-di-opposizione-pan-e-pri-si-alleano-per-la-camera-2027_6609e83f-deee-425c-b6aa-4cc2a2dadc94.html",
+     "data": "2026-12-21T01:01:48+00:00"
+    },
     {
      "titolo": "Violente proteste a Tel Aviv. Golan, 'No all'Intifada di Bibi'",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/violente-proteste-a-tel-aviv.-golan-no-allintifada-di-bibi_f37d0afe-f610-45a6-b45e-8b20b89fa2c7.html",
@@ -364,16 +374,6 @@
      "titolo": "Oltre 200mila manifestanti pro-Hezbollah a Beirut, 'continueremo'",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/oltre-200mila-manifestanti-pro-hezbollah-a-beirut-continueremo_591760de-41b9-4a7a-86ef-996c410ea165.html",
      "data": "2026-12-20T12:37:30+00:00"
-    },
-    {
-     "titolo": "In Messico zapatisti in piazza con famiglie desaparecidos, 'verità e giustizia'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/in-messico-zapatisti-in-piazza-con-famiglie-desaparecidos-verita-e-giustizia_5bbc8c19-cfb9-4a76-ab7c-44953008eaa3.html",
-     "data": "2026-12-20T12:31:42+00:00"
-    },
-    {
-     "titolo": "Cuba, nel 2025 quasi 95 aborti ogni 100 parti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/20/cuba-nel-2025-quasi-95-aborti-ogni-100-parti_5c53d639-85ba-4230-9b42-e51aecef2911.html",
-     "data": "2026-12-20T12:20:08+00:00"
     }
    ]
   },
@@ -446,14 +446,19 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Orsato difende gli arbitri e spiega 'non fischiamo i contatti, ma i falli'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/orsato-difende-gli-arbitri-e-spiega-non-fischiamo-i-contatti-ma-i-falli_ca1c8b88-7b70-4f65-8a57-8707d78a70da.html",
+     "data": "2026-12-20T22:55:43+00:00"
+    },
+    {
+     "titolo": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
+     "data": "2026-12-20T22:53:19+00:00"
+    },
+    {
      "titolo": "Calcio: Sarri, 'più compatti e ordinati, ma difensivamente ancora fragili'",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-sarri-piu-compatti-e-ordinati-ma-difensivamente-ancora-fragili_c643557e-6689-4c08-81fa-dfa8ded2d7a7.html",
      "data": "2026-12-20T22:47:40+00:00"
-    },
-    {
-     "titolo": "C'è solo l'Inter in scia della super Lazio, il Napoli non vince più ma Allegri resta",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
-     "data": "2026-12-20T22:34:58+00:00"
     },
     {
      "titolo": "De Laurentiis 'Allegri resta, ma quando si gioca in A certi errori non ammessi'",
@@ -499,11 +504,6 @@
      "titolo": "Calcio donne: Juve avanza in Coppa Italia, ai quarti c'è il Milan",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/calcio-donne-juve-avanza-in-coppa-italia-ai-quarti-ce-il-milan_52c7f0ae-a38c-4856-a671-e5dd891a18fd.html",
      "data": "2026-12-20T19:26:57+00:00"
-    },
-    {
-     "titolo": "Abate al suo Torino, 'portiamoci dietro questo veleno'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/abate-al-suo-torino-portiamoci-dietro-questo-veleno_a3432c71-25d1-4a22-883f-cf23108aedb4.html",
-     "data": "2026-12-20T19:24:53+00:00"
     }
    ]
   }
