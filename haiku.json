@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-22T10:54:52.370074+00:00",
- "data": "2026-12-22",
- "testo": "Pioggia leggera\nsul mestolo del mercato\nluccica il rame",
- "nota": "Un banco al mercato, mestoli di rame bagnati che brillano sotto i rovesci.",
+ "aggiornato": "2026-12-23T11:02:58.171495+00:00",
+ "data": "2026-12-23",
+ "testo": "Cielo coperto\nsul presepe di cartone\nmanca un pastore",
+ "nota": "In una nicchia di vicolo, un presepe allestito con una figura vuota.",
  "archivio": [
+  {
+   "data": "2026-12-23",
+   "testo": "Cielo coperto\nsul presepe di cartone\nmanca un pastore",
+   "nota": "In una nicchia di vicolo, un presepe allestito con una figura vuota."
+  },
   {
    "data": "2026-12-22",
    "testo": "Pioggia leggera\nsul mestolo del mercato\nluccica il rame",
@@ -448,11 +453,6 @@
    "data": "2026-09-23",
    "testo": "Sereno chiaro\nsul pozzo del cortile\nun secchio vuoto",
    "nota": "Un vecchio secchio appeso al pozzo, immobile nella luce limpida del mattino."
-  },
-  {
-   "data": "2026-09-22",
-   "testo": "Nube compatta\nsul cotto del terrazzo\nun chiodo rugginoso",
-   "nota": "Un vecchio chiodo piantato nel pavimento di cotto, sotto la luce spenta."
   }
  ]
 }
