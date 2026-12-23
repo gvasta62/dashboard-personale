@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-22T23:22:35.382147+00:00",
+ "aggiornato": "2026-12-23T03:26:36.665182+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Clint Eastwood è morto a 96 anni",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/clint-eastwood-e-morto-a-96-anni_3e939515-7687-4efd-9e91-b847911c9da8.html",
+     "data": "2026-12-23T01:46:20+00:00"
+    },
+    {
+     "titolo": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_1f51edc9-70b2-486e-ae60-917d624c4b81.html",
+     "data": "2026-12-23T00:06:55+00:00"
+    },
+    {
+     "titolo": "Trump, 'nessun piano immediato per l'Iran'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-nessun-piano-immediato-per-liran_795aaabd-37cb-4d40-aff8-54d4250f3698.html",
+     "data": "2026-12-22T23:54:46+00:00"
+    },
     {
      "titolo": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_0a077eee-8910-47ca-b9c2-d88cd3ae32c0.html",
@@ -39,21 +54,6 @@
      "titolo": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_7f81862f-7471-4fa2-9947-94b1987baac2.html",
      "data": "2026-12-22T19:05:54+00:00"
-    },
-    {
-     "titolo": "Manovra, 22 deputati della Lega non partecipano al voto sull'odg per l'idroelettrico",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/manovra-22-deputati-della-lega-non-partecipano-al-voto-sullodg-per-lidroelettrico_f1f81e8d-09e9-4b73-a32e-27e08c473268.html",
-     "data": "2026-12-22T18:39:19+00:00"
-    },
-    {
-     "titolo": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_34d7ff1c-bd4b-4583-8216-397461eb486c.html",
-     "data": "2026-12-22T18:28:39+00:00"
-    },
-    {
-     "titolo": "Ifis cederà a Hoist Finance il 75% dei suoi Npl per 1 miliardo",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_fc96b28f-6272-433b-a02a-f8ae7099000c.html",
-     "data": "2026-12-22T18:22:20+00:00"
     }
    ]
   },
@@ -138,7 +138,7 @@
     {
      "titolo": "#AccadeOggi",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-     "data": "2026-12-22T17:37:29+00:00"
+     "data": "2026-12-22T23:48:09+00:00"
     },
     {
      "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
@@ -321,64 +321,64 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Colombia, De La Espriella rinuncia alla riunione dello Scudo delle Americhe",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/colombia-de-la-espriella-rinuncia-alla-riunione-dello-scudo-delle-americhe_0d73d3b1-ed66-4c7e-99fe-75d7bb582c02.html",
+     "data": "2026-12-23T02:18:05+00:00"
+    },
+    {
+     "titolo": "America Latina, nel 2026 rimesse ricevute salgono del 4,5% a 180,9 miliardi di dollari",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/america-latina-nel-2026-rimesse-ricevute-salgono-del-45-a-1809-miliardi_589ce34a-597f-40bf-b84f-788b260a1b5a.html",
+     "data": "2026-12-23T01:36:29+00:00"
+    },
+    {
+     "titolo": "Cile, inquirenti convocano il Ceo di Anglo American per gli sversamenti tossici",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/cile-inquirenti-convocano-il-ceo-di-anglo-american-per-gli-sversamenti-tossici_e119172c-7563-42dd-813c-67ab5f0b501e.html",
+     "data": "2026-12-23T01:36:12+00:00"
+    },
+    {
+     "titolo": "Milei, 'nel 2027 120 miliardi contro ogni tentativo destabilizzatore'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/milei-nel-2027-120-miliardi-contro-ogni-tentativo-destabilizzatore_4b529f4d-ed32-451b-bb12-763d3e6005fc.html",
+     "data": "2026-12-23T00:48:41+00:00"
+    },
+    {
+     "titolo": "Perù, Fujimori annuncia emergenza elettrica dal primo gennaio 2027",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/peru-fujimori-annuncia-emergenza-elettrica-dal-primo-gennaio-2027_cc1e4ffb-bbcc-4c40-8268-195b30e077dd.html",
+     "data": "2026-12-23T00:47:54+00:00"
+    },
+    {
+     "titolo": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_8113a040-5de3-401f-9dc5-c67be56a33cc.html",
+     "data": "2026-12-23T00:06:58+00:00"
+    },
+    {
+     "titolo": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_bdc04baa-8a25-4bcd-b7e4-06eabcfbf551.html",
+     "data": "2026-12-23T00:07:11+00:00"
+    },
+    {
+     "titolo": "Trump, 'nessun piano immediato per l'Iran'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/trump-nessun-piano-immediato-per-liran_c09841b1-43c4-4470-800b-ec12cddaa471.html",
+     "data": "2026-12-22T23:55:01+00:00"
+    },
+    {
+     "titolo": "Trump, 'nessun piano immediato per l'Iran'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/23/trump-nessun-piano-immediato-per-liran_8301934b-7474-4f34-adf1-7d593891bbc6.html",
+     "data": "2026-12-23T00:42:05+00:00"
+    },
+    {
+     "titolo": "Accordo diplomatico Brasile-USA, via libera all'ambasciatore di Trump",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/accordo-diplomatico-brasile-usa-via-libera-allambasciatore-di-trump_b9f1bf6a-de1a-4ae8-8295-e81f51c37a74.html",
+     "data": "2026-12-22T23:45:42+00:00"
+    },
+    {
+     "titolo": "Ucciso in Colombia alias 'Mario', capo della Segunda Marquetalia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/ucciso-in-colombia-alias-mario-capo-della-segunda-marquetalia_198af04c-abcf-4855-a65e-efeb80160cb0.html",
+     "data": "2026-12-22T23:23:08+00:00"
+    },
+    {
      "titolo": "Bolivia, sei morti per le alluvioni nel nord di La Paz e 35 minatori intrappolati",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/bolivia-sei-morti-per-le-alluvioni-nel-nord-di-la-paz-e-35-minatori-intrappolati_d897b311-a337-4749-856c-7dfa500cc0dc.html",
      "data": "2026-12-22T22:57:03+00:00"
-    },
-    {
-     "titolo": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_48b87611-5829-423f-9e23-66f3a428f94f.html",
-     "data": "2026-12-22T22:18:10+00:00"
-    },
-    {
-     "titolo": "Trump, 'credo che con Eisenkot andremo molto d'accordo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_3796e3fb-da14-4a4d-9721-08f794a8142a.html",
-     "data": "2026-12-22T22:12:30+00:00"
-    },
-    {
-     "titolo": "Sindaco di Kiev, 'la città sotto attacco di missili balistici russi'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/sindaco-di-kiev-la-citta-sotto-attacco-di-missili-balistici-russi_1aaa0a82-2add-4899-8924-6ee59af16e81.html",
-     "data": "2026-12-22T21:23:41+00:00"
-    },
-    {
-     "titolo": "Kiev, sei morti in attacchi russi su Zaporizhzhia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/kiev-sei-morti-in-attacchi-russi-su-zaporizhzhia_66572b5f-d7e7-4d1d-92bb-6b38ed23b0ab.html",
-     "data": "2026-12-22T20:59:11+00:00"
-    },
-    {
-     "titolo": "Ex ambasciatore Usa in Bolivia accetta revoca cittadinanza, ammette fu agente per Cuba",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/ex-ambasciatore-usa-in-bolivia-accetta-revoca-cittadinanza-ammette-fu-agente-per-cuba_52da6ae5-aa3a-42bb-b3ae-00a8417777da.html",
-     "data": "2026-12-22T20:17:52+00:00"
-    },
-    {
-     "titolo": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_d0b62811-61d1-4949-a848-0267e5979c9b.html",
-     "data": "2026-12-22T19:05:57+00:00"
-    },
-    {
-     "titolo": "Lula invita vicepresidente argentina e non Milei alla cerimonia di insediamento",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/lula-invita-vicepresidente-argentina-e-non-milei-alla-cerimonia-di-insediamento_10dcfd30-c322-4aec-b6c2-59ccbcc87a8d.html",
-     "data": "2026-12-22T18:34:02+00:00"
-    },
-    {
-     "titolo": "Attesi 5 milioni di persone per la notte di capodanno a Rio",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/attesi-5-milioni-di-persone-per-la-notte-di-capodanno-a-rio_6fdd2759-719f-4581-a7da-c5096e5105ab.html",
-     "data": "2026-12-22T17:21:16+00:00"
-    },
-    {
-     "titolo": "Eni in Mozambico programma nuovo impianto galleggiante di Gnl tra più grandi al mondo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/22/eni-in-mozambico-programma-nuovo-impianto-galleggiante-di-gnl-tra-piu-grandi_812beaec-77dd-451f-928c-55404fe65eee.html",
-     "data": "2026-12-22T15:57:11+00:00"
-    },
-    {
-     "titolo": "Processo Maradona, condanna a 10 anni per il neurochirurgo Luque",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/22/processo-maradona-condanna-a-10-anni-per-il-neurochirurgo-luque_b842678e-d83d-4da1-86c6-1381e6b9f9ce.html",
-     "data": "2026-12-22T15:52:28+00:00"
-    },
-    {
-     "titolo": "Hegseth convocato da Commissione difesa del Senato per testimoniare sull'Iran",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/22/hegseth-convocato-da-commissione-difesa-del-senato-per-testimoniare-sulliran_17495301-c9e3-4a6f-9acd-64a12c60d909.html",
-     "data": "2026-12-22T15:21:01+00:00"
     }
    ]
   },
@@ -451,6 +451,16 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Supercoppa: Lotito, 'la telecamera me l'ha data la Lega, sono stato al gioco'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/supercoppa-lotito-la-telecamera-me-lha-data-la-lega-sono-stato-al-gioco_df861454-faa4-4cd1-bd68-7b454713c572.html",
+     "data": "2026-12-22T23:35:43+00:00"
+    },
+    {
+     "titolo": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+     "data": "2026-12-22T23:30:24+00:00"
+    },
+    {
      "titolo": "Supercoppa: Chivu 'Lazio intensa, ora riposare e voltare pagina'",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/supercoppa-chivu-lazio-intensa-ora-riposare-e-voltare-pagina_1056d9ed-c32a-4868-bcc7-d6344549c901.html",
      "data": "2026-12-22T23:18:34+00:00"
@@ -459,11 +469,6 @@
      "titolo": "Nba: è ufficiale, Las Vegas avrà una nuova franchigia dal 2029",
      "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/23/nba-e-ufficiale-las-vegas-avra-una-nuova-franchigia-dal-2029_66b1812a-e898-49d8-bf14-28c342f9b3cb.html",
      "data": "2026-12-22T23:10:04+00:00"
-    },
-    {
-     "titolo": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
-     "data": "2026-12-22T23:17:00+00:00"
     },
     {
      "titolo": "Basket: super Virtus in Eurolega, battuto in casa anche il Real Madrid",
@@ -504,11 +509,6 @@
      "titolo": "Pallanuoto: Recco batte Brescia e vince la sua ventesima Coppa Italia",
      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/22/pallanuoto-recco-batte-brescia-e-vince-la-sua-ventesima-coppa-italia_47f3c393-8c55-442e-8e81-5555e8447a93.html",
      "data": "2026-12-22T19:44:07+00:00"
-    },
-    {
-     "titolo": "Primo consiglio Figc dell'era Galliani, la Serie A vuole tenere la vicepresidenza vicaria",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/22/primo-consiglio-figc-dellera-galliani-la-serie-a-vuole-tenere-la-vicepresidenza-vicaria_5f861c06-c119-4577-ba82-a207c010e58c.html",
-     "data": "2026-12-22T19:34:29+00:00"
     }
    ]
   }
