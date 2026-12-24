@@ -1,10 +1,20 @@
 {
- "aggiornato": "2026-12-23T22:19:05.456951+00:00",
+ "aggiornato": "2026-12-24T02:48:06.313520+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
+     "data": "2026-12-24T02:45:46+00:00"
+    },
+    {
+     "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_3403a826-6a4a-4440-9da5-eaa1d39dfc07.html",
+     "data": "2026-12-24T02:44:59+00:00"
+    },
     {
      "titolo": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_f04935aa-5159-4287-9e1a-50bbd1b6104b.html",
@@ -44,16 +54,6 @@
      "titolo": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/brasile-anche-la-corte-suprema-nel-mirino-della-rete-di-aspiranti-attentatori_a64ff00d-df24-4476-b80e-6d038602aa75.html",
      "data": "2026-12-23T18:41:04+00:00"
-    },
-    {
-     "titolo": "Zelensky, 'ho parlato col Papa, tregua di Natale sia base per de-escalation'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/zelensky-ho-parlato-col-papa-tregua-di-natale-sia-base-per-de-escalation_b89811da-fe23-44c7-8be7-11f06a27c7ce.html",
-     "data": "2026-12-23T18:30:17+00:00"
-    },
-    {
-     "titolo": "Sale a 54 morti il bilancio provvisorio delle vittime della colata di fango in Perù",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/sale-a-54-morti-il-bilancio-provvisorio-delle-vittime-della-colata-di-fango-in-peru_a0730cd0-5390-4a76-9ba4-5a98b78c44a0.html",
-     "data": "2026-12-23T18:23:43+00:00"
     }
    ]
   },
@@ -228,7 +228,7 @@
     {
      "titolo": "L'Italia ha la prima legge sui caregiver, opposizione vota contro",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/locatelli-legge-sui-caregiver-e-una-svolta-da-fondi-certi-e-risposte_cf32189d-d4f7-456e-a53d-edf2a570ea51.html",
-     "data": "2026-12-23T18:51:46+00:00"
+     "data": "2026-12-23T22:20:20+00:00"
     },
     {
      "titolo": "Sardegna azzera le tasse universitarie, dalla Regione 63 milioni agli atenei",
@@ -239,11 +239,6 @@
      "titolo": "Tajani: 'Azione deve dire se vuole entrare nel centrodestra'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/tajani-azione-deve-dire-se-vuole-entrare-nel-centrodestra_e2cb7d47-7372-4f2c-b0d7-9054cf2dd604.html",
      "data": "2026-12-23T11:20:15+00:00"
-    },
-    {
-     "titolo": "Il governo impugna la legge dell'Umbria sul fine vita",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_bee2b1e1-06a5-4115-9886-1381ab445e15.html",
-     "data": "2026-12-22T22:39:28+00:00"
     }
    ]
   },
@@ -316,6 +311,46 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_c110b985-6502-440e-ac01-d3179f5be03f.html",
+     "data": "2026-12-24T02:45:03+00:00"
+    },
+    {
+     "titolo": "Carlos Slim resta il più ricco in America Latina con 121 miliardi di dollari",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/carlos-slim-resta-il-piu-ricco-in-america-latina-con-121-miliardi_0fae3777-4808-4fc1-9301-98775eda2040.html",
+     "data": "2026-12-24T02:21:06+00:00"
+    },
+    {
+     "titolo": "Anche la presidente del Costa Rica salta la cena dello Scudo delle Americhe",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/anche-la-presidente-del-costa-rica-salta-la-cena-dello-scudo-delle_35b8bde3-b539-4e53-9692-89b51bb39093.html",
+     "data": "2026-12-24T02:10:51+00:00"
+    },
+    {
+     "titolo": "Esportazioni del Messico +44,3% annuo a novembre spinte dall'elettronica",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/esportazioni-del-messico-443-annuo-a-novembre-spinte-dallelettronica_4c98ae87-841d-41c1-a653-51cdc8e55bea.html",
+     "data": "2026-12-24T01:20:07+00:00"
+    },
+    {
+     "titolo": "Onu, America Latina e Caraibi rivendicano il prossimo segretario generale",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-america-latina-e-caraibi-rivendicano-il-prossimo-segretario-generale_efa4b782-3dc9-4640-9115-a034778fe866.html",
+     "data": "2026-12-24T01:04:56+00:00"
+    },
+    {
+     "titolo": "Bolivia, 17 minatori salvati dalla miniera allagata a Sorata",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/bolivia-17-minatori-salvati-dalla-miniera-allagata-a-sorata_de2c30b4-8253-46c4-a280-d9d26ed5fbbd.html",
+     "data": "2026-12-24T00:37:16+00:00"
+    },
+    {
+     "titolo": "Onu, a Haiti 340mila persone hanno bisogno di aiuti urgenti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/onu-a-haiti-340mila-persone-hanno-bisogno-di-aiuti-urgenti_2ce167c5-c8f2-4b55-9a82-431c9da81473.html",
+     "data": "2026-12-23T23:40:10+00:00"
+    },
+    {
+     "titolo": "Perù, la presidente Fujimori rinuncia all'incontro con Trump per l'emergenza El Niño",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/peru-la-presidente-fujimori-rinuncia-allincontro-con-trump-per-lemergenza-el-nino_2a8ec474-8766-4c41-90b0-2698b3c962ff.html",
+     "data": "2026-12-23T22:24:21+00:00"
+    },
+    {
      "titolo": "Brasile, Lula annuncia dieci ministri, Camilo Santana coordinerà il governo",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/brasile-lula-annuncia-dieci-ministri-camilo-santana-coordinera-il-governo_d0ee7a94-2fd1-4b1d-b951-5a9270a07c1d.html",
      "data": "2026-12-23T21:54:56+00:00"
@@ -334,46 +369,6 @@
      "titolo": "Operazione contro la tratta in America Latina, 155 arresti e 255 persone salvate",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/operazione-contro-la-tratta-in-america-latina-155-arresti-e-255-persone-salvate_c1a55e89-ca30-4c93-af19-1b2b8995898c.html",
      "data": "2026-12-23T20:57:07+00:00"
-    },
-    {
-     "titolo": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_dfa1128d-5977-4b6c-8c6e-fd4657633c3b.html",
-     "data": "2026-12-23T20:30:27+00:00"
-    },
-    {
-     "titolo": "Ancora 65 bambini dispersi a sei mesi dal sisma in Venezuela",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/ancora-65-bambini-dispersi-a-sei-mesi-dal-sisma-in-venezuela_7a252a69-b3ff-4b30-9977-d40e9bf56753.html",
-     "data": "2026-12-23T20:13:11+00:00"
-    },
-    {
-     "titolo": "I vescovi in Venezuela chiedono la liberazione di tutti i prigionieri politici",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/i-vescovi-in-venezuela-chiedono-la-liberazione-di-tutti-i-prigionieri-politici_24dd8a0e-7cdd-423a-8f48-d06d24f8385f.html",
-     "data": "2026-12-23T20:03:22+00:00"
-    },
-    {
-     "titolo": "Cile, il governo ordina la chiusura della miniera di Anglo-American",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/cile-il-governo-ordina-la-chiusura-della-miniera-di-anglo-american_8353ed0b-40b1-43ae-9106-11a0568b456a.html",
-     "data": "2026-12-23T19:48:31+00:00"
-    },
-    {
-     "titolo": "La valigetta in coccodrillo di Kennedy all'asta, valore stimato 2 milioni di dollari",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/23/la-valigetta-in-coccodrillo-di-kennedy-allasta-valore-stimato-2-milioni-di-dollari_73495cad-f9ae-40cf-97f5-8195b8b4210c.html",
-     "data": "2026-12-23T19:20:58+00:00"
-    },
-    {
-     "titolo": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/brasile-anche-la-corte-suprema-nel-mirino-della-rete-di-aspiranti-attentatori_f23f20a9-df8a-4d6f-a540-c9b39c1566b1.html",
-     "data": "2026-12-23T18:41:36+00:00"
-    },
-    {
-     "titolo": "Zelensky, 'ho parlato col Papa, tregua di Natale sia base per de-escalation'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/zelensky-ho-parlato-col-papa-tregua-di-natale-sia-base-per-de-escalation_a3e0353f-6364-463f-b047-7f1e35e68224.html",
-     "data": "2026-12-23T18:30:32+00:00"
-    },
-    {
-     "titolo": "Sale a 54 morti il bilancio provvisorio delle vittime della colata di fango in Perù",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/sale-a-54-morti-il-bilancio-provvisorio-delle-vittime-della-colata-di-fango-in-peru_5d451cbd-0f41-48e2-8930-44084422ab8e.html",
-     "data": "2026-12-23T18:23:59+00:00"
     }
    ]
   },
@@ -446,6 +441,11 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Festa Supercoppa, la Lazio: \"Ci aspetta una grande stagione\"",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/festa-supercoppa-la-lazio-ci-aspetta-una-grande-stagione_ee29b7cd-32c7-4a24-8669-32df91459e95.html",
+     "data": "2026-12-23T22:22:54+00:00"
+    },
+    {
      "titolo": "Tensione tra la Fiorentina ed un insoddisfatto Mastantuono",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/tensione-tra-la-fiorentina-ed-un-insoddisfatto-mastantuono_49baf676-c763-49dd-851e-0f2def9331d8.html",
      "data": "2026-12-23T21:54:04+00:00"
@@ -461,9 +461,19 @@
      "data": "2026-12-23T19:32:45+00:00"
     },
     {
+     "titolo": "Il Milan su Tiago Gabriel, quasi fatta per André al Napoli",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/il-milan-su-tiago-gabriel-quasi-fatta-per-andre-al-napoli_169189a5-1ef1-44bc-a68a-8c29cd1e8fce.html",
+     "data": "2026-12-23T22:27:47+00:00"
+    },
+    {
      "titolo": "Sci: due azzurri nella 2/a manche slalom Campiglio, sorpresa Pizio",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-due-azzurri-nella-2a-manche-slalom-campiglio-sorpresa-pizio_f3a44a54-95cd-4c9f-a633-a5e02d377bc8.html",
      "data": "2026-12-23T20:56:10+00:00"
+    },
+    {
+     "titolo": "Primo consiglio Figc di Galliani, è rinvio sui vice",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/primo-consiglio-figc-di-galliani-e-rinvio-sui-vice_cf8833ca-c7fa-47d8-a2ff-ae101fce43ba.html",
+     "data": "2026-12-23T22:32:28+00:00"
     },
     {
      "titolo": "Figc: Galliani 'io super partes, preferito rimandare nomine vicepresidenti'",
@@ -489,21 +499,6 @@
      "titolo": "Calcio: Lotito 'blocco mercato da commissione non ha presupposto giuridico'",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/calcio-lotito-blocco-mercato-da-commissione-non-ha-presupposto-giuridico_0b950ec6-a48c-4952-abb1-36048f3cdf97.html",
      "data": "2026-12-23T16:10:19+00:00"
-    },
-    {
-     "titolo": "Supercoppa: in Spagna dicono 'la Lazio ha un angelo', Real e Atletico puntano Mandas",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/supercoppa-in-spagna-dicono-la-lazio-ha-un-angelo-real-e-atletico-puntano-mandas_d0c7aa01-8e64-458e-892d-ec35ac4bd20f.html",
-     "data": "2026-12-23T16:01:32+00:00"
-    },
-    {
-     "titolo": "Sci: fenomeno Colturi, ora la sfida a Shiffrin per la Coppa del Mondo",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/23/sci-fenomeno-colturi-ora-la-sfida-a-shiffrin-per-la-coppa-del-mondo_3c0dab5f-26ec-4404-88ab-a41be60fb03e.html",
-     "data": "2026-12-23T20:54:53+00:00"
-    },
-    {
-     "titolo": "De Siervo, 'grazie Lazio, con telecamera Lotito calcio narrato come cinema'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/de-siervo-grazie-lazio-con-telecamera-lotito-calcio-narrato-come-cinema_54de81df-b360-490d-a536-631518f00a01.html",
-     "data": "2026-12-23T15:06:31+00:00"
     }
    ]
   }
