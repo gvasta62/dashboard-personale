@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-24T16:53:22.709958+00:00",
+ "aggiornato": "2026-12-24T21:41:49.019687+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_e5bba58a-aeba-4a1a-bbde-d9ac0dc0239f.html",
+     "data": "2026-12-24T19:04:54+00:00"
+    },
+    {
+     "titolo": "Maltempo negli Usa, centinaia di voli cancellati per il vento e la pioggia",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_80f29ccd-db60-4c8d-8977-55b03eb61fcb.html",
+     "data": "2026-12-24T18:52:09+00:00"
+    },
+    {
+     "titolo": "Lula conclude il terzo mandato con più disapprovazione che gradimento",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lula-conclude-il-terzo-mandato-con-piu-disapprovazione-che-gradimento_218cb660-e3fa-4209-bf8d-5a652e3ebd87.html",
+     "data": "2026-12-24T16:52:35+00:00"
+    },
     {
      "titolo": "Putin, 'nessuno ci ha chiesto di prolungare il cessate il fuoco'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/putin-nessuno-ci-ha-chiesto-di-prolungare-il-cessate-il-fuoco_15c5a324-d79f-44fe-b805-359c5248ae84.html",
@@ -39,27 +54,22 @@
      "titolo": "Meloni, la pace si difende anche con la forza e ha sempre un costo",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_60f89602-7084-45b2-9d59-62570a313d54.html",
      "data": "2026-12-24T13:24:18+00:00"
-    },
-    {
-     "titolo": "Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_c7e29ccd-c347-4382-8409-9f3d3c896ab3.html",
-     "data": "2026-12-24T12:34:25+00:00"
-    },
-    {
-     "titolo": "Meloni in Bosnia, in visita al contingente italiano",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_c0d6d9dc-26e1-4056-a7f4-1a50045b5b71.html",
-     "data": "2026-12-24T12:07:40+00:00"
-    },
-    {
-     "titolo": "Ft, gli Usa pronti a vendere 45 miliardi di dollari di Gnl all'Ue (2)",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/ft-gli-usa-pronti-a-vendere-45-miliardi-di-dollari-di-gnl-allue-2_dd3c091f-6b56-47fe-81bc-f61992f2b1bd.html",
-     "data": "2026-12-24T11:27:24+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Fioroni (Lega), per i caregiver un riconoscimento importante",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/24/fioroni-lega-per-i-caregiver-un-riconoscimento-importante_64d1f3e3-ada9-4696-a276-d7f9e28fee49.html",
+     "data": "2026-12-24T18:20:38+00:00"
+    },
+    {
+     "titolo": "A Foligno divieto e limitazioni dei botti in occasione dei festeggiamenti di fine anno",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/24/a-foligno-divieto-e-limitazioni-dei-botti-in-occasione-dei-festeggiamenti-di-fine-anno_7c842d01-2fe0-4530-821f-d2ec7e18886d.html",
+     "data": "2026-12-24T18:25:30+00:00"
+    },
     {
      "titolo": "Sisma 2023, firmato il primo decreto di ricostruzione privata per Umbertide",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/24/sisma-2023-firmato-il-primo-decreto-di-ricostruzione-privata-per-umbertide_6ae10875-9b39-4a05-a440-4a67ae6a5df6.html",
@@ -109,22 +119,37 @@
      "titolo": "Massa Martana on stage, Ulderico Pesce racconta la tragedia di Elisa Claps",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/23/massa-martana-on-stage-ulderico-pesce-racconta-la-tragedia-di-elisa-claps_2d818553-3780-42a9-98a4-9312a01309ff.html",
      "data": "2026-12-23T15:22:01+00:00"
-    },
-    {
-     "titolo": "Associazione Coscioni, impegnati a far rispettare legge umbra sul fine vita",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/associazione-coscioni-impegnati-a-far-rispettare-legge-umbra-sul-fine-vita_ed6421d2-34ca-4e3d-80c7-3fcb71e8cd63.html",
-     "data": "2026-12-23T15:20:56+00:00"
-    },
-    {
-     "titolo": "Amii Stewart, per me San Francesco è un punto di riferimento",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/amii-stewart-per-me-san-francesco-e-un-punto-di-riferimento_c46b26a3-3d2a-440a-8fde-0c6a912d224c.html",
-     "data": "2026-12-23T15:06:14+00:00"
     }
    ]
   },
   "cronaca": {
    "nome": "Cronaca",
    "voci": [
+    {
+     "titolo": "Ragazze morte in auto, Vallerotonda in lutto per Ornella e Arianna",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/ragazze-morte-in-auto-vallerotonda-in-lutto-per-ornella-e-arianna_bd8d1c6a-2ea4-48b8-9dcd-437da10f3c63.html",
+     "data": "2026-12-24T19:58:00+00:00"
+    },
+    {
+     "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html",
+     "data": "2026-12-24T19:19:03+00:00"
+    },
+    {
+     "titolo": "Duemila babbi Natale in bicicletta a Padova per raccolta fondi solidale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duemila-babbi-natale-in-bicicletta-a-padova-per-raccolta-fondi-solidale_bd8ffbcd-7bef-489c-b30c-6b4f415ef680.html",
+     "data": "2026-12-24T18:55:03+00:00"
+    },
+    {
+     "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html",
+     "data": "2026-12-24T18:16:17+00:00"
+    },
+    {
+     "titolo": "A Courmayeur tre giorni di sci e arrampicata per persone con disabilità",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/a-courmayeur-tre-giorni-di-sci-e-arrampicata-per-persone-con-disabilita_dadf8eb8-e272-403b-be76-3e45d9c1bba7.html",
+     "data": "2026-12-24T17:58:26+00:00"
+    },
     {
      "titolo": "Duplice femminicidio, la madre ha rivelato dove viveva la figlia",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-madre-ha-rivelato-dove-viveva-la-figlia_01f926d1-f7b8-4cd0-98f2-6f422c7bc0c2.html",
@@ -134,11 +159,6 @@
      "titolo": "Duplice femminicidio, madre ha rivelato dove viveva figlia",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_5a290f18-78ec-426b-845c-cc8437ffc6d4.html",
      "data": "2026-12-24T15:09:51+00:00"
-    },
-    {
-     "titolo": "Garlasco, il Riesame respinge i ricorsi degli ex legali di Andrea Sempio",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/garlasco-il-riesame-respinge-i-ricorsi-degli-ex-legali-di-andrea-sempio_4cca3d0f-19c8-4a55-bf35-af99bc71a8df.html",
-     "data": "2026-12-24T15:05:59+00:00"
     },
     {
      "titolo": "Umilia, isola per anni e sfregia la moglie, arrestato nel Modenese",
@@ -164,26 +184,6 @@
      "titolo": "Base jumper perde la vita subito dopo il lancio in Trentino",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/base-jumper-perde-la-vita-subito-dopo-il-lancio-in-trentino_4ba6c502-fa55-4e08-90c6-f3bf10c8d426.html",
      "data": "2026-12-24T13:27:47+00:00"
-    },
-    {
-     "titolo": "Duplice femminicidio, la figlia ripeteva 'voglio stare lontana da lui'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duplice-femminicidio-la-figlia-ripeteva-voglio-stare-lontana-da-lui_24a7cb80-9564-4e42-829d-4aca8bec8483.html",
-     "data": "2026-12-24T13:16:29+00:00"
-    },
-    {
-     "titolo": "Attentato a Ranucci, interrogatorio in carcere per Lavitola",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/attentato-a-ranucci-interrogatorio-in-carcere-per-lavitola_a5d8a202-70e4-4486-b4c1-4e5ce79b4e90.html",
-     "data": "2026-12-24T15:00:11+00:00"
-    },
-    {
-     "titolo": "Cerca lavoro online ma viene truffato, mantovano perde 10mila euro",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/cerca-lavoro-online-ma-viene-truffato-mantovano-perde-10mila-euro_5952c7af-3909-4bbe-a9fd-457e512cd82c.html",
-     "data": "2026-12-24T11:35:17+00:00"
-    },
-    {
-     "titolo": "Lunga scia di animali avvelenati nel Milanese, l'allarme del Wwf",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/lunga-scia-di-animali-avvelenati-nel-milanese-lallarme-del-wwf_eaeb18f7-831f-443c-a392-f2bcc0b92b1a.html",
-     "data": "2026-12-24T11:35:01+00:00"
     }
    ]
   },
@@ -203,7 +203,7 @@
     {
      "titolo": "Meloni in Bosnia dai militari italiani: 'La pace si difende anche con la forza'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_894160c6-6980-47aa-a4f8-ad8f0b42c060.html",
-     "data": "2026-12-24T16:12:37+00:00"
+     "data": "2026-12-24T20:29:53+00:00"
     },
     {
      "titolo": "Consiglio dei ministri convocato il 29 dicembre, atteso il decreto Ucraina",
@@ -214,26 +214,6 @@
      "titolo": "Meloni: \"Natale momento importante per nostra fede, tradizione, identità\"",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/24/meloni-natale-momento-importante-per-nostra-fede-tradizione-identita_b9556fcb-a318-418b-80e2-f415704b5771.html",
      "data": "2026-12-24T11:55:08+00:00"
-    },
-    {
-     "titolo": "Si apre partita delle primarie. Schlein: \"Pronta a vincere\", Conte punta su competitività",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/si-apre-partita-delle-primarie.-schlein-pronta-a-vincere-conte-punta-su-competitivita_2332a069-591e-484f-9e0e-16aa5329d647.html",
-     "data": "2026-12-23T21:49:50+00:00"
-    },
-    {
-     "titolo": "Più flessibilità sui contratti a tempo, un altro rinvio nel 2027",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/piu-flessibilita-sui-contratti-a-tempo-un-altro-rinvio-nel-2027_c5455377-9910-4de3-b787-91990346e60f.html",
-     "data": "2026-12-23T20:15:33+00:00"
-    },
-    {
-     "titolo": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_5ce58228-c62d-4cf4-b0ec-35ce7f5a6874.html",
-     "data": "2026-12-23T19:10:37+00:00"
-    },
-    {
-     "titolo": "La Stampa acquisisce da Manzoni (Gedi) la raccolta pubblicitaria locale in Piemonte",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/23/la-stampa-acquisisce-da-manzoni-gedi-la-raccolta-pubblicitaria-locale-in-piemonte_2e4b3715-00f8-44b4-8582-ea5b22821bc2.html",
-     "data": "2026-12-23T16:43:13+00:00"
     }
    ]
   },
@@ -266,6 +246,11 @@
      "data": "2026-12-24T10:45:21+00:00"
     },
     {
+     "titolo": "Esposto del Codacons all'Antitrust sul caso Gucci Marmont",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/esposto-del-codacons-allantitrust-sul-caso-gucci-marmont_83a479ff-0682-4aa6-a46b-b40ae909c00c.html",
+     "data": "2026-12-24T21:05:27+00:00"
+    },
+    {
      "titolo": "Mazzuca (Confindustria), 'sui risultati della Zes costruiamo una politica industriale'",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/mazzuca-confindustria-sui-risultati-della-zes-costruiamo-una-politica-industriale_0a5bacca-e394-4393-b4e8-2aa7f490f50c.html",
      "data": "2026-12-24T10:19:30+00:00"
@@ -294,17 +279,42 @@
      "titolo": "Borsa: l'Europa apre in lieve aumento, Londra +0,3%",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-apre-in-lieve-aumento-londra-03_227c186f-e1b8-41f7-8600-0855690ea2ad.html",
      "data": "2026-12-24T08:12:08+00:00"
-    },
-    {
-     "titolo": "Toyota-Nissan, contatti per un'intesa su motori e tecnologia ibrida",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/toyota-nissan-contatti-per-unintesa-su-motori-e-tecnologia-ibrida_43b6a495-eb14-496f-8983-a5b6566b5dd8.html",
-     "data": "2026-12-24T08:04:02+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Ecuador, Noboa rinuncia al vertice di Trump, 'priorità all'emergenza El Nino",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/ecuador-noboa-rinuncia-al-vertice-di-trump-priorita-allemergenza-el-nino_70c14d32-7c56-43d0-9f6c-c1225f3b616e.html",
+     "data": "2026-12-24T20:46:42+00:00"
+    },
+    {
+     "titolo": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_85712bca-8ca4-4ef0-9b74-ecf86d05b41b.html",
+     "data": "2026-12-24T19:04:57+00:00"
+    },
+    {
+     "titolo": "Maltempo negli Usa, centinaia di voli cancellati per il vento e la pioggia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_d9798702-1bc3-46a4-aab0-e050218bf92f.html",
+     "data": "2026-12-24T18:52:06+00:00"
+    },
+    {
+     "titolo": "Sisma in Venezuela, uno studio indipendente quintuplica il numero delle vittime",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/sisma-in-venezuela-uno-studio-indipendente-quintuplica-il-numero-delle-vittime_79bfd136-ac36-4dbf-895d-19374a4980b3.html",
+     "data": "2026-12-24T18:20:23+00:00"
+    },
+    {
+     "titolo": "Le inondazioni dilagano in Paraguay, già colpite 45 mila famiglie",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/le-inondazioni-dilagano-in-paraguay-gia-colpite-45-mila-famiglie_1c605523-c8fb-42fb-ace4-5ff45cd88ea5.html",
+     "data": "2026-12-24T17:55:35+00:00"
+    },
+    {
+     "titolo": "Lula conclude il terzo mandato con più disapprovazione che gradimento",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/lula-conclude-il-terzo-mandato-con-piu-disapprovazione-che-gradimento_8be48473-7d37-4f65-943a-a65bfb8b6875.html",
+     "data": "2026-12-24T16:52:49+00:00"
+    },
     {
      "titolo": "Morto all'età di 97 anni il pittore colombiano David Manzur",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/morto-alleta-di-97-anni-il-pittore-colombiano-david-manzur_f88ed5eb-636d-4283-851d-ebbaa1207498.html",
@@ -334,36 +344,6 @@
      "titolo": "Putin mette in dubbio la 'legittimità' di Zelensky per firmare la pace",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/putin-mette-in-dubbio-la-legittimita-di-zelensky-per-firmare-la-pace_c825b34d-b4de-4e3e-a657-358ed19a7a0b.html",
      "data": "2026-12-24T16:21:32+00:00"
-    },
-    {
-     "titolo": "L'Avana, 'media Usa complici della guerra psicologica di Washington su Cuba'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/lavana-media-usa-complici-della-guerra-psicologica-di-washington-su-cuba_1d2d09f9-5695-4f3b-87d7-0eb9878c73c2.html",
-     "data": "2026-12-24T15:22:09+00:00"
-    },
-    {
-     "titolo": "Macron sente Pezeshkian, 'basta atti ostili contro la Francia e riaprire Hormuz",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_a579b52b-2156-4d44-ad9a-a45a380b7fad.html",
-     "data": "2026-12-24T15:19:18+00:00"
-    },
-    {
-     "titolo": "Il Brasile denuncia le minacce Usa su Cuba, 'un intervento aggraverebbe la crisi'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/il-brasile-denuncia-le-minacce-usa-su-cuba-un-intervento-aggraverebbe-la-crisi_67098537-54a1-420e-9b9b-49a85df95bc5.html",
-     "data": "2026-12-24T13:55:32+00:00"
-    },
-    {
-     "titolo": "A San Salvador una 'Villa Navidena' per accogliere i visitatori con musica e attività",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/a-san-salvador-una-villa-navidena-per-accogliere-i-visitatori-con-musica_35c06949-44fe-4067-9781-1b07c0c8f928.html",
-     "data": "2026-12-24T13:54:25+00:00"
-    },
-    {
-     "titolo": "Turismo crollato del 67% a Cuba, è il peggior anno dal 1993",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/24/turismo-crollato-del-67-a-cuba-e-il-peggior-anno-dal-1993_abdf98d5-233f-4e82-81cc-afd55579e894.html",
-     "data": "2026-12-24T13:48:49+00:00"
-    },
-    {
-     "titolo": "Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_5962de86-86ef-471f-accb-dc700f669401.html",
-     "data": "2026-12-24T12:34:27+00:00"
     }
    ]
   },
@@ -436,9 +416,19 @@
    "nome": "Sport",
    "voci": [
     {
-     "titolo": "Napoli, De Laurentiis 'tifosi delusi? Non si può solo vincere'",
+     "titolo": "Atletica paralimpica, a Roma nuovo open day Fispes dedicato ai giovani con disabilità",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/atletica-paralimpica-a-roma-nuovo-open-day-fispes-dedicato-ai-giovani-con_0e27dc28-856c-4178-946c-1da0612249b1.html",
+     "data": "2026-12-24T16:59:52+00:00"
+    },
+    {
+     "titolo": "Napoli, De Laurentiis: 'Tifosi delusi? Non si può solo vincere'",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html",
-     "data": "2026-12-24T15:58:37+00:00"
+     "data": "2026-12-24T16:54:55+00:00"
+    },
+    {
+     "titolo": "Lecce, idea Bonucci per il dopo Di Francesco",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/24/lecce-idea-bonucci-per-il-dopo-di-francesco_7e5749ba-9047-4bdb-85cc-7a2bd69e6f65.html",
+     "data": "2026-12-24T16:56:57+00:00"
     },
     {
      "titolo": "Nuovo stadio di Cagliari, slitta di un mese e mezzo termine bando di gara",
@@ -484,16 +474,6 @@
      "titolo": "Snowboard: ecco \"Atypical Ian\", il documentario fuori dagli schemi su Ian Matteoli",
      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/snowboard-ecco-atypical-ian-il-documentario-fuori-dagli-schemi-su-ian-matteoli_3580d833-30db-4be0-9f36-046f53914e0e.html",
      "data": "2026-12-24T10:13:31+00:00"
-    },
-    {
-     "titolo": "Sci freestyle: Grissin Bon in pista con Miro e Flora Tabanelli",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/sci-freestyle-grissin-bon-in-pista-con-miro-e-flora-tabanelli_8744f0b1-e6d3-46b0-841f-3a5bde7299e1.html",
-     "data": "2026-12-24T10:02:10+00:00"
-    },
-    {
-     "titolo": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
-     "data": "2026-12-24T09:44:44+00:00"
     }
    ]
   }
