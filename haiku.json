@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-24T11:03:59.338488+00:00",
- "data": "2026-12-24",
- "testo": "Grigia vigilia\nsul filo del campanile\nferma una cornacchia",
- "nota": "Osservato un uccello immobile sul filo accanto al campanile nel cielo coperto della vigilia.",
+ "aggiornato": "2026-12-25T11:14:40.167223+00:00",
+ "data": "2026-12-25",
+ "testo": "Natale grigio\nsulla tovaglia stirata\navanza una briciola",
+ "nota": "Dopo il pranzo di festa, una briciola resta sola sulla tovaglia bianca.",
  "archivio": [
+  {
+   "data": "2026-12-25",
+   "testo": "Natale grigio\nsulla tovaglia stirata\navanza una briciola",
+   "nota": "Dopo il pranzo di festa, una briciola resta sola sulla tovaglia bianca."
+  },
   {
    "data": "2026-12-24",
    "testo": "Grigia vigilia\nsul filo del campanile\nferma una cornacchia",
@@ -448,11 +453,6 @@
    "data": "2026-09-25",
    "testo": "Rovescio esile\nsul fanale del vicolo\ngronda una rondine",
    "nota": "Una rondine tardiva ferma sotto la lampada, bagnata dalla pioggia leggera."
-  },
-  {
-   "data": "2026-09-24",
-   "testo": "Cielo di piombo\nsull'orlo del vaso crepa\nla terra secca",
-   "nota": "Un vaso di coccio screpolato sul balcone sotto la coltre nuvolosa."
   }
  ]
 }
