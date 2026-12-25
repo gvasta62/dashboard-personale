@@ -1,10 +1,35 @@
 {
- "aggiornato": "2026-12-25T15:51:05.041970+00:00",
+ "aggiornato": "2026-12-25T20:57:14.946305+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Nba, San Antonio sbanca New York con 41 punti Wembanyama",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_811c1962-35bd-40e2-ba85-7ead09ff2a32.html",
+     "data": "2026-12-25T20:36:40+00:00"
+    },
+    {
+     "titolo": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html",
+     "data": "2026-12-25T19:56:51+00:00"
+    },
+    {
+     "titolo": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_3ecd6a0e-3ecf-4f4b-a790-cca86ba89483.html",
+     "data": "2026-12-25T18:21:42+00:00"
+    },
+    {
+     "titolo": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_be47931e-aec2-49e9-9434-a6fbc1c9b457.html",
+     "data": "2026-12-25T17:20:32+00:00"
+    },
+    {
+     "titolo": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html",
+     "data": "2026-12-25T16:17:20+00:00"
+    },
     {
      "titolo": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_a365e657-3dcd-4e77-bcd3-2a3803445aaa.html",
@@ -29,37 +54,22 @@
      "titolo": "Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/costa-e-von-der-leyen-solidarieta-a-helsinki-proteggeremo-ogni-angolo-dellunione_415ab462-dc29-469c-a6ba-1500f86eebdd.html",
      "data": "2026-12-25T13:17:24+00:00"
-    },
-    {
-     "titolo": "Nato, drone russo abbattuto da Finlandia ennesimo pericoloso incidente",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html",
-     "data": "2026-12-25T12:13:33+00:00"
-    },
-    {
-     "titolo": "Il Papa, bambini Ucraina e Gaza ancora avvolti da buio e freddo",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-bambini-ucraina-e-gaza-ancora-avvolti-da-buio-e-freddo_483b0f0c-635e-4c6e-bd5e-c2aae0817500.html",
-     "data": "2026-12-25T11:15:05+00:00"
-    },
-    {
-     "titolo": "Il Papa, guerre, ingiustizie e tecnologie, disprezzano il volto umano",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano_7a8f070d-aec4-4595-875a-239a5460121c.html",
-     "data": "2026-12-25T10:59:51+00:00"
-    },
-    {
-     "titolo": "Mosca, 'oltre 3.000 violazioni del cessate il fuoco da parte ucraina'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/mosca-oltre-3.000-violazioni-del-cessate-il-fuoco-da-parte-ucraina_8b869ccc-7439-49a6-92ae-3211543cffaa.html",
-     "data": "2026-12-25T09:37:31+00:00"
-    },
-    {
-     "titolo": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_2bd3f901-cabc-47f3-aa1a-90f0ff5abc16.html",
-     "data": "2026-12-25T09:02:58+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Presidente Ceu, Natale non per dimenticare l'Ucraina e i morti a Lampedusa",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/25/presidente-ceu-natale-non-per-dimenticare-lucraina-e-i-morti-a-lampedusa_6c09d4c0-2af0-4bbb-b24d-7c621b96c550.html",
+     "data": "2026-12-25T20:12:29+00:00"
+    },
+    {
+     "titolo": "In oltre 200 ai pranzi di Natale organizzati a Perugia e Terni dalla Caritas",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/25/in-oltre-200-ai-pranzi-di-natale-organizzati-a-perugia-e-terni-dalla-caritas_e274cc86-00d9-4676-b085-015f3441fc06.html",
+     "data": "2026-12-25T19:31:56+00:00"
+    },
     {
      "titolo": "Natale con i carabinieri per i piccoli della pediatria di Città di Castello",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/25/natale-con-i-carabinieri-per-i-piccoli-della-pediatria-di-citta-di-castello_e2012af7-9f1a-40f7-9c7d-c89739321383.html",
@@ -89,36 +99,6 @@
      "titolo": "Gli auguri di Natale della presidente della Regione Umbria Stefania Proietti",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/24/gli-auguri-di-natale-della-presidente-della-regione-umbria-stefania-proietti_e7b17f6a-07ed-4f0c-b2f4-e34aa6efa9a6.html",
      "data": "2026-12-24T11:49:47+00:00"
-    },
-    {
-     "titolo": "Teneva in soffitta una notevole quantità di materiale pirotecnico, arrestato",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/teneva-in-soffitta-una-notevole-quantita-di-materiale-pirotecnico-arrestato_5051e6ab-3fa0-4da4-ae6f-ccd34149a0a0.html",
-     "data": "2026-12-23T20:31:55+00:00"
-    },
-    {
-     "titolo": "Concerto di Natale nella basilica di San Pietro con gli studenti della San Paolo",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/concerto-di-natale-nella-basilica-di-san-pietro-con-gli-studenti-della_3f17f542-ec48-4d5c-80d0-a5ff0dc60fd4.html",
-     "data": "2026-12-23T16:58:30+00:00"
-    },
-    {
-     "titolo": "Prisco in Umbria per portare il suo saluto nei Comandi del territorio",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/prisco-in-umbria-per-portare-il-suo-saluto-nei-comandi-del-territorio_1cbafa42-8fd0-494a-8817-b21c35c6215f.html",
-     "data": "2026-12-23T16:46:35+00:00"
-    },
-    {
-     "titolo": "Sei project manager a disposizione della Provincia di Perugia",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/sei-project-manager-a-disposizione-della-provincia-di-perugia_6ce95271-083c-4bca-b485-50f4f5648384.html",
-     "data": "2026-12-23T16:34:15+00:00"
-    },
-    {
-     "titolo": "Festa di Natale all'insegna della solidarietà ai centri Alzheimer dell'Usl 1",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/festa-di-natale-allinsegna-della-solidarieta-ai-centri-alzheimer-dellusl-1_a9537f64-8374-4957-b7c0-a8f5853601eb.html",
-     "data": "2026-12-23T15:52:00+00:00"
-    },
-    {
-     "titolo": "Sicurezza stradale, il prefetto rinnova l'appello alla prudenza per le festività",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/23/sicurezza-stradale-il-prefetto-rinnova-lappello-alla-prudenza-per-le-festivita_a9f071a2-3143-4dc5-ab8b-31da0431d8d7.html",
-     "data": "2026-12-23T15:39:31+00:00"
     }
    ]
   },
@@ -126,9 +106,24 @@
    "nome": "Cronaca",
    "voci": [
     {
+     "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_d3cafb77-85cc-4c9d-8218-a037a0c11bfd.html",
+     "data": "2026-12-25T17:20:47+00:00"
+    },
+    {
+     "titolo": "Il vescovo di Padova Cipolla celebra la messa di Natale per i detenuti",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/il-vescovo-di-padova-cipolla-celebra-la-messa-di-natale-per-i-detenuti_414409b8-f9b9-4478-9b5a-bdfe41f04d48.html",
+     "data": "2026-12-25T16:48:50+00:00"
+    },
+    {
+     "titolo": "Donna completamente nuda gettata fuori da un'auto davanti all'Ospedale di Parma",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/donna-completamente-nuda-gettata-fuori-da-unauto-davanti-allospedale-di-parma_e19e227d-8183-415e-98af-7f6b05612991.html",
+     "data": "2026-12-25T16:39:26+00:00"
+    },
+    {
      "titolo": "Valanga sul passo Fedaia sommerge auto, incolumi gli occupanti",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/valanga-sul-passo-fedaia-sommerge-auto-incolumi-gli-occupanti_8d135f92-720e-46c6-82fc-5a5f852f0cf7.html",
-     "data": "2026-12-25T13:37:41+00:00"
+     "data": "2026-12-25T16:32:19+00:00"
     },
     {
      "titolo": "Venezia, a Natale Venturini visita anziani e Control Room Polizia locale",
@@ -138,12 +133,12 @@
     {
      "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_3db81a23-5e27-455f-a1ac-50130164f292.html",
-     "data": "2026-12-25T12:47:32+00:00"
+     "data": "2026-12-25T19:26:17+00:00"
     },
     {
      "titolo": "Incendio nel centro storico di Como, 22 persone sfollate",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/incendio-nel-centro-storico-di-como-22-persone-sfollate_072eb5a7-022c-4ce9-932f-22232597f7fe.html",
-     "data": "2026-12-25T10:53:25+00:00"
+     "data": "2026-12-25T16:35:10+00:00"
     },
     {
      "titolo": "Duplice femminicidio, il 30 autopsia su Fatima Lmouden",
@@ -169,21 +164,6 @@
      "titolo": "Scontro frontale tra due automobili nel Trevigiano, due morti e due feriti",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/scontro-tra-due-automobili-nel-trevigiano-due-morti-e-due-feriti_18ebcef1-b53e-45a4-874a-1a9e334c3d78.html",
      "data": "2026-12-25T08:47:26+00:00"
-    },
-    {
-     "titolo": "Ragazze morte in auto, Vallerotonda in lutto per Ornella e Arianna",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/ragazze-morte-in-auto-vallerotonda-in-lutto-per-ornella-e-arianna_bd8d1c6a-2ea4-48b8-9dcd-437da10f3c63.html",
-     "data": "2026-12-24T19:58:00+00:00"
-    },
-    {
-     "titolo": "Vigili del fuoco intervengono per un incendio e salvano due gattini",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/vigili-del-fuoco-intervengono-per-un-incendio-e-salvano-due-gattini_afcf8fc3-2789-4265-8619-b7b0f0cb4872.html",
-     "data": "2026-12-24T19:19:03+00:00"
-    },
-    {
-     "titolo": "Duemila babbi Natale in bicicletta a Padova per raccolta fondi solidale",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/duemila-babbi-natale-in-bicicletta-a-padova-per-raccolta-fondi-solidale_bd8ffbcd-7bef-489c-b30c-6b4f415ef680.html",
-     "data": "2026-12-24T18:55:03+00:00"
     }
    ]
   },
@@ -206,25 +186,35 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
+     "data": "2026-12-25T17:20:45+00:00"
+    },
+    {
      "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html",
      "data": "2026-12-25T12:47:29+00:00"
-    },
-    {
-     "titolo": "Urso incontra Cappellano, impegno per ricollocare i precari di Mirafiori",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
-     "data": "2026-12-24T14:37:13+00:00"
-    },
-    {
-     "titolo": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_6be6dfe9-173e-485d-9ea9-fb20248571e5.html",
-     "data": "2026-12-24T13:30:31+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "'Israele ha fissato al 15 aprile la scadenza per smantellare Hamas'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/israele-ha-fissato-al-15-aprile-la-scadenza-per-smantellare-hamas_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+     "data": "2026-12-25T20:25:48+00:00"
+    },
+    {
+     "titolo": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_6f7e46e1-b654-4f39-805a-2d7fef5fb577.html",
+     "data": "2026-12-25T17:20:28+00:00"
+    },
+    {
+     "titolo": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_4db3e3ca-0864-4881-910e-0480b67e3ffd.html",
+     "data": "2026-12-25T16:17:20+00:00"
+    },
     {
      "titolo": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_e1f0a749-6c80-4609-9653-d35d88235468.html",
@@ -263,27 +253,12 @@
     {
      "titolo": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-     "data": "2026-12-25T14:06:43+00:00"
+     "data": "2026-12-25T19:25:27+00:00"
     },
     {
      "titolo": "La regina Camilla assente alla funzione natalizia, 'ha l'influenza'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/la-regina-camilla-assente-alla-funzione-natalizia-ha-linfluenza_2e61ba31-bb23-4269-9dc5-a9b808843352.html",
      "data": "2026-12-25T10:37:41+00:00"
-    },
-    {
-     "titolo": "Kiev, oltre 2.000 abitazioni nella capitale senza riscaldamento",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/kiev-oltre-2.000-abitazioni-nella-capitale-senza-riscaldamento_c707048b-a0b3-48f9-9c05-c70dee762585.html",
-     "data": "2026-12-25T10:19:31+00:00"
-    },
-    {
-     "titolo": "Mosca, 'oltre 3.000 violazioni del cessate il fuoco da parte ucraina'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/mosca-oltre-3.000-violazioni-del-cessate-il-fuoco-da-parte-ucraina_747bb279-c68a-4d4e-a3b9-aa4f865f2ded.html",
-     "data": "2026-12-25T09:38:02+00:00"
-    },
-    {
-     "titolo": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_39069bc8-57f3-453e-bfb5-fab12f1fd08b.html",
-     "data": "2026-12-25T09:03:14+00:00"
     }
    ]
   },
@@ -356,9 +331,44 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Nba, San Antonio sbanca New York con 41 punti Wembanyama",
+     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_d324ddb8-7b46-4b95-9b8d-572e7edbecd6.html",
+     "data": "2026-12-25T20:36:40+00:00"
+    },
+    {
+     "titolo": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_f8bae0e8-eb44-4146-a53d-5f1f0ee5e8b7.html",
+     "data": "2026-12-25T19:56:53+00:00"
+    },
+    {
+     "titolo": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_683a4c83-36b8-44df-b6cd-b0b20ae5f2b7.html",
+     "data": "2026-12-25T18:21:40+00:00"
+    },
+    {
+     "titolo": "Atletica: morto a 28 anni il velocista sudafricano Clarence Munyai",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/atletica-morto-a-28-anni-il-velocista-sudafricano-clarence-munyai_31e90d2a-37ce-4542-9d73-784736b4f4a8.html",
+     "data": "2026-12-25T17:46:17+00:00"
+    },
+    {
+     "titolo": "Pugilato:terribile ko per Jake Paul, pugile youtuber steso da Doumbé al sesto round",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/pugilatoterribile-ko-per-jake-paul-pugile-youtuber-steso-da-doumbe-al-sesto-round_7737ade7-0ed5-4c70-b223-4abac473ffbc.html",
+     "data": "2026-12-25T17:34:53+00:00"
+    },
+    {
+     "titolo": "La nuova vita di Jurgen Klopp: 'Perso 20 kg e mi sono rifatto denti e capelli'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-la-nuova-vita-di-jurgen-klopp-perso-20-kg-e-mi-sono-rifatto-denti-e-capelli_fa3a2652-f18d-4dce-816e-e1cc6df1b356.html",
+     "data": "2026-12-25T16:49:49+00:00"
+    },
+    {
+     "titolo": "Tennis: beffa Natale Zhang, niente Australian Open perché agente si scorda iscriverlo",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/25/tennisbeffa-natale-zhang-niente-australian-open-perche-agente-si-scorda-iscriverlo_6c641eac-f47b-46a9-80dd-a8b53dc1030a.html",
+     "data": "2026-12-25T16:50:44+00:00"
+    },
+    {
      "titolo": "Sci: le azzurre per l'inedita tappa di Coppa del mondo a Gosau",
      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/25/sci-le-azzurre-per-linedita-tappa-di-coppa-del-mondo-a-gosau_7eb0c057-875b-4bad-8f6c-720184d4f293.html",
-     "data": "2026-12-25T14:50:38+00:00"
+     "data": "2026-12-25T16:52:25+00:00"
     },
     {
      "titolo": "'Stessa Fermata', auguri di Natale della Serie B Femminile diventano un cortometraggio",
@@ -366,9 +376,9 @@
      "data": "2026-12-25T14:44:21+00:00"
     },
     {
-     "titolo": "Inter, Marotta sul rinnovo di Calhanoglu: 'Vogliamo proseguire con lui'",
+     "titolo": "Inter, Marotta: 'Non possiamo subire così tanti gol'",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_4ba018b2-2b71-42b9-b917-1d0b1e656fa6.html",
-     "data": "2026-12-25T14:21:25+00:00"
+     "data": "2026-12-25T17:09:03+00:00"
     },
     {
      "titolo": "Tennis, The Six: Paolini cede a Swiatek in due set",
@@ -379,26 +389,6 @@
      "titolo": "Tennis: Djokovic è il top 10 più longevo di sempre, superato Federer",
      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/25/tennis-djokovic-e-il-top-10-piu-longevo-di-sempre-superato-federer_6558cff3-7c1d-49d3-bc7a-0e5256a84cf5.html",
      "data": "2026-12-25T12:06:19+00:00"
-    },
-    {
-     "titolo": "Atletica paralimpica, a Roma nuovo open day Fispes dedicato ai giovani con disabilità",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/24/atletica-paralimpica-a-roma-nuovo-open-day-fispes-dedicato-ai-giovani-con_0e27dc28-856c-4178-946c-1da0612249b1.html",
-     "data": "2026-12-24T16:59:52+00:00"
-    },
-    {
-     "titolo": "Napoli, De Laurentiis: 'Tifosi delusi? Non si può solo vincere'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/napoli-de-laurentiis-tifosi-delusi-non-si-puo-solo-vincere_364d2147-6b01-417f-9a2e-ee11f91d5101.html",
-     "data": "2026-12-24T16:54:55+00:00"
-    },
-    {
-     "titolo": "Lecce, idea Bonucci per il dopo Di Francesco",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/24/lecce-idea-bonucci-per-il-dopo-di-francesco_7e5749ba-9047-4bdb-85cc-7a2bd69e6f65.html",
-     "data": "2026-12-24T16:56:57+00:00"
-    },
-    {
-     "titolo": "Nuovo stadio di Cagliari, slitta di un mese e mezzo termine bando di gara",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/24/nuovo-stadio-di-cagliari-slitta-di-un-mese-e-mezzo-termine-bando-di-gara_32332a2b-aaba-4058-8903-7b97a4cd0667.html",
-     "data": "2026-12-24T15:36:43+00:00"
     }
    ]
   }
