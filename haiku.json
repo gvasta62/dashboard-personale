@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-25T11:14:40.167223+00:00",
- "data": "2026-12-25",
- "testo": "Natale grigio\nsulla tovaglia stirata\navanza una briciola",
- "nota": "Dopo il pranzo di festa, una briciola resta sola sulla tovaglia bianca.",
+ "aggiornato": "2026-12-26T10:43:52.628987+00:00",
+ "data": "2026-12-26",
+ "testo": "Tetti coperti\nsul panno della panca\nresta una noce",
+ "nota": "Il giorno dopo Natale, una noce dimenticata sulla panca di legno.",
  "archivio": [
+  {
+   "data": "2026-12-26",
+   "testo": "Tetti coperti\nsul panno della panca\nresta una noce",
+   "nota": "Il giorno dopo Natale, una noce dimenticata sulla panca di legno."
+  },
   {
    "data": "2026-12-25",
    "testo": "Natale grigio\nsulla tovaglia stirata\navanza una briciola",
@@ -448,11 +453,6 @@
    "data": "2026-09-26",
    "testo": "Cielo schiarito\nsul davanzale freddo\ntremano i semi",
    "nota": "Semi di zucca lasciati ad asciugare sul davanzale nella luce chiara del mattino."
-  },
-  {
-   "data": "2026-09-25",
-   "testo": "Rovescio esile\nsul fanale del vicolo\ngronda una rondine",
-   "nota": "Una rondine tardiva ferma sotto la lampada, bagnata dalla pioggia leggera."
   }
  ]
 }
