@@ -1,10 +1,35 @@
 {
- "aggiornato": "2026-12-27T19:14:55.662566+00:00",
+ "aggiornato": "2026-12-27T23:00:13.603158+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
+     "data": "2026-12-27T21:48:28+00:00"
+    },
+    {
+     "titolo": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_7c11d7eb-3885-4dd2-8309-22edb05b0d55.html",
+     "data": "2026-12-27T20:51:17+00:00"
+    },
+    {
+     "titolo": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_9c035802-97dc-4345-9000-0d620356774c.html",
+     "data": "2026-12-27T20:10:20+00:00"
+    },
+    {
+     "titolo": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_b10f4381-e22f-4d65-be83-426e1d8ffbec.html",
+     "data": "2026-12-27T19:59:34+00:00"
+    },
+    {
+     "titolo": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_ae1769fd-c42c-41a1-af90-a4631274c877.html",
+     "data": "2026-12-27T19:16:52+00:00"
+    },
     {
      "titolo": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_f175daef-2d98-4ca0-b17c-de089383afd9.html",
@@ -29,31 +54,6 @@
      "titolo": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html",
      "data": "2026-12-27T12:51:20+00:00"
-    },
-    {
-     "titolo": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
-     "data": "2026-12-27T12:35:29+00:00"
-    },
-    {
-     "titolo": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_e5f97cd4-3b08-4a45-adc7-d083768a263f.html",
-     "data": "2026-12-27T10:23:52+00:00"
-    },
-    {
-     "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html",
-     "data": "2026-12-27T01:56:02+00:00"
-    },
-    {
-     "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
-     "data": "2026-12-26T23:21:20+00:00"
-    },
-    {
-     "titolo": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_a39d5645-2930-4015-bedb-cedcdd6bb1e4.html",
-     "data": "2026-12-26T22:20:03+00:00"
     }
    ]
   },
@@ -116,6 +116,21 @@
    "nome": "Cronaca",
    "voci": [
     {
+     "titolo": "Raggiunti i cinque escursionisti nel Reggiano, due in lieve ipotermia",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/raggiunti-i-cinque-escursionisti-nel-reggiano-due-in-lieve-ipotermia_032a363e-2d5e-4abf-9b15-26593008e661.html",
+     "data": "2026-12-27T22:01:25+00:00"
+    },
+    {
+     "titolo": "Donna trovata morta in casa a Torino, indagine per sospetto femminicidio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/donna-trovata-morta-in-casa-a-torino-indagine-per-sospetto-femminicidio_d25a4b1c-1da4-4f63-8961-b4d211d7aab3.html",
+     "data": "2026-12-27T20:49:17+00:00"
+    },
+    {
+     "titolo": "Padre Pio 'truffatore', è rivolta contro la consigliera di Latina e Fedez",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/padre-pio-truffatore-e-rivolta-contro-la-consigliera-di-latina-e-fedez_5fe9eceb-8ff9-4935-9d64-629e76a25493.html",
+     "data": "2026-12-27T20:37:27+00:00"
+    },
+    {
      "titolo": "Corteo a Milano a un anno dall'arresto di Hannoun, c'è anche Siher",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/corteo-a-milano-a-un-anno-dallarresto-di-hannoun-ce-anche-siher_b33b75b0-4f51-4f72-a909-2c1c887b0797.html",
      "data": "2026-12-27T19:10:25+00:00"
@@ -159,21 +174,6 @@
      "titolo": "Rapinano un 19enne, quattro ragazzini arrestati per rapina nel Comasco",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/rapinano-un-19enne-quattro-ragazzini-arrestati-per-rapina-nel-comasco_d1e02970-5b68-458a-a03b-afecc3162e02.html",
      "data": "2026-12-27T15:34:48+00:00"
-    },
-    {
-     "titolo": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
-     "data": "2026-12-27T17:36:28+00:00"
-    },
-    {
-     "titolo": "Malore sul motoscafo, 30enne muore in laguna a Venezia",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html",
-     "data": "2026-12-27T16:15:00+00:00"
-    },
-    {
-     "titolo": "Maxirissa in un locale a Roma, undici studenti denunciati",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/maxirissa-in-un-locale-a-roma-undici-studenti-denunciati_18e79621-c19c-4068-b6f4-0b6c13b5b6e9.html",
-     "data": "2026-12-27T14:07:07+00:00"
     }
    ]
   },
@@ -186,9 +186,9 @@
      "data": "2026-12-27T19:02:23+00:00"
     },
     {
-     "titolo": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
+     "titolo": "Election day off limits per i fuorisede, correzione in arrivo",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
-     "data": "2026-12-27T12:53:21+00:00"
+     "data": "2026-12-27T19:36:00+00:00"
     }
    ]
   },
@@ -196,9 +196,9 @@
    "nome": "Economia",
    "voci": [
     {
-     "titolo": "La manovra blindata all'esame della commissione Bilancio, al via i lavori",
+     "titolo": "La manovra approda al Senato, voto finale entro martedì In commissione",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
-     "data": "2026-12-27T17:44:46+00:00"
+     "data": "2026-12-27T20:15:40+00:00"
     },
     {
      "titolo": "Fondazione Fincantieri pubblica secondo volume della Storia della navalmeccanica",
@@ -231,6 +231,36 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_785eeba0-67d3-42e4-a0b8-42585c3cd799.html",
+     "data": "2026-12-27T21:48:25+00:00"
+    },
+    {
+     "titolo": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_04a5e3dc-fb69-47a1-a78a-d0be45cffb14.html",
+     "data": "2026-12-27T20:51:32+00:00"
+    },
+    {
+     "titolo": "Saicic della Lista Studentesca eletto trionfalmente presidente della Serbia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-della-lista-studenti-eletto-presidente-della-serbia_efc03cf3-a479-485f-94a2-f02ca0d136f9.html",
+     "data": "2026-12-27T20:39:45+00:00"
+    },
+    {
+     "titolo": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_714fcd0e-ea76-450c-9b86-c0420e45e30c.html",
+     "data": "2026-12-27T20:10:23+00:00"
+    },
+    {
+     "titolo": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_3212125e-075d-4b05-97e1-b55666d9688f.html",
+     "data": "2026-12-27T19:59:50+00:00"
+    },
+    {
+     "titolo": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_e3b16e78-dfb2-42f1-a392-19d2767443e2.html",
+     "data": "2026-12-27T19:16:53+00:00"
+    },
+    {
      "titolo": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
      "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_97f7b8ba-ca84-44cc-95dd-058fb2339cad.html",
      "data": "2026-12-27T18:48:42+00:00"
@@ -238,12 +268,12 @@
     {
      "titolo": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-     "data": "2026-12-27T18:38:17+00:00"
+     "data": "2026-12-27T19:41:39+00:00"
     },
     {
      "titolo": "Il Congresso mette in guardia Trump, 'Cuba non è una minaccia imminente'",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/il-congresso-mette-in-guardia-trump-cuba-non-e-una-minaccia-imminente_86946c23-2558-4265-93bf-5d09b39f887d.html",
-     "data": "2026-12-27T18:32:12+00:00"
+     "data": "2026-12-27T19:43:02+00:00"
     },
     {
      "titolo": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
@@ -259,36 +289,6 @@
      "titolo": "Aereo del governo slovacco atterrato a Mosca",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/aereo-del-governo-slovacco-atterrato-a-mosca_5ab35b06-9848-4ad5-9067-071ef3cf2dc7.html",
      "data": "2026-12-27T17:08:10+00:00"
-    },
-    {
-     "titolo": "Lieberman, 'continueremo a colpire i nostri nemici senza pietà'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/lieberman-continueremo-a-colpire-i-nostri-nemici-senza-pieta_62cd5dcd-1171-4ff8-8377-51a6d5b54c05.html",
-     "data": "2026-12-27T11:28:12+00:00"
-    },
-    {
-     "titolo": "Forti nevicate e valanghe, 10 i morti nel Kashmir indiano",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/forti-nevicate-e-valanghe-10-i-morti-nel-kashmir-indiano_173e83bf-7037-44d7-9510-098002841da4.html",
-     "data": "2026-12-27T11:26:38+00:00"
-    },
-    {
-     "titolo": "Roger Waters all'insediamento di Lula, ong fa causa al governo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/roger-waters-allinsediamento-di-lula-ong-fa-causa-al-governo_b2bb4b33-b10b-4fbf-8ff4-8d67396aa915.html",
-     "data": "2026-12-27T10:58:38+00:00"
-    },
-    {
-     "titolo": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_ec7bfc2f-6637-43de-b0db-0b80d76eddfe.html",
-     "data": "2026-12-27T10:23:52+00:00"
-    },
-    {
-     "titolo": "La piazza di Netanyahu infiamma Tel Aviv, scontri e feriti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_c24d74a9-c90b-48c3-bd76-483ca3b30b23.html",
-     "data": "2026-12-27T18:37:30+00:00"
-    },
-    {
-     "titolo": "Urne aperte per le elezioni presidenziali in Serbia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
-     "data": "2026-12-27T09:54:21+00:00"
     }
    ]
   },
@@ -361,19 +361,29 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
+     "data": "2026-12-27T21:57:31+00:00"
+    },
+    {
+     "titolo": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/in-premier-league-manchester-city-e-brighton-avvicinano-larsenal_4fd6e739-e813-4e7a-8102-916c692e9561.html",
+     "data": "2026-12-27T21:28:40+00:00"
+    },
+    {
+     "titolo": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
+     "data": "2026-12-27T21:32:29+00:00"
+    },
+    {
      "titolo": "Calciomercato: da Dorgu a Varela, da domani tutti a caccia del colpo",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/calciomercato-da-dorgu-a-varela-da-domani-tutti-a-caccia-del-colpo_f8574ff0-531d-4e61-b1dd-129203990bf4.html",
-     "data": "2026-12-27T19:10:02+00:00"
+     "data": "2026-12-27T19:13:49+00:00"
     },
     {
-     "titolo": "Tennis: Six Kings Slam, Musetti batte Medvedev e va in semifinale con Alcaraz",
+     "titolo": "Tennis: Musetti é tornato, batte Medvedev a Riad e ora c'é Alcaraz",
      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-six-kings-slam-musetti-batte-medvedev-e-va-in-semifinale-con-alcaraz_160daab4-73d8-443d-8607-385b828ba633.html",
-     "data": "2026-12-27T19:06:09+00:00"
-    },
-    {
-     "titolo": "Premier League: il Manchester United vince ed esce dalla zona retrocessione",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
-     "data": "2026-12-27T19:08:03+00:00"
+     "data": "2026-12-27T19:33:06+00:00"
     },
     {
      "titolo": "Calcio, Galliani: 'Mancini? scintilla non ancora scattata, scatterà'",
@@ -409,16 +419,6 @@
      "titolo": "Serie A, Tour de force a gennaio: Lazio sei impegni, Roma e Milan nove",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/serie-a-tour-de-force-a-gennaio-lazio-sei-impegni-roma-e-milan-nove_fb801714-0905-4aee-8bac-4f5b1c7a1c06.html",
      "data": "2026-12-27T17:15:19+00:00"
-    },
-    {
-     "titolo": "Serie A: Gattuso sulle orme di Maestrelli, Lazio vede scudetto d'inverno",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/serie-a-gattuso-sulle-orme-di-maestrelli-lazio-vede-scudetto-dinverno_6fae77f3-9f16-40cc-ac2c-76f1d8658ae4.html",
-     "data": "2026-12-27T17:15:34+00:00"
-    },
-    {
-     "titolo": "Scaroni: 'Stimo Marotta, ora spazio a nuova generazione dirigenti'",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/scaroni-stimo-marotta-ora-spazio-a-nuova-generazione-dirigenti_eb47e8be-bbfc-4664-a531-84f6ffef4e80.html",
-     "data": "2026-12-27T17:20:26+00:00"
     }
    ]
   }
