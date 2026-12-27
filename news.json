@@ -1,10 +1,20 @@
 {
- "aggiornato": "2026-12-26T22:14:39.911040+00:00",
+ "aggiornato": "2026-12-27T01:43:12.900891+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
+     "data": "2026-12-26T23:21:20+00:00"
+    },
+    {
+     "titolo": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_a39d5645-2930-4015-bedb-cedcdd6bb1e4.html",
+     "data": "2026-12-26T22:20:03+00:00"
+    },
     {
      "titolo": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_bb4dc41e-884e-43d9-9497-b53ed0b15895.html",
@@ -44,16 +54,6 @@
      "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_78621afd-28e7-41f4-bcef-b8a12c9db352.html",
      "data": "2026-12-26T16:13:35+00:00"
-    },
-    {
-     "titolo": "Il Papa, 'troppe volte si chiede la pace ma si vuole la guerra'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_fe9d0a05-5bf0-4d1b-9e59-b7e83d99354c.html",
-     "data": "2026-12-26T15:57:09+00:00"
-    },
-    {
-     "titolo": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_5e078224-7374-4df2-8d33-944474c21fd7.html",
-     "data": "2026-12-26T14:44:59+00:00"
     }
    ]
   },
@@ -246,6 +246,21 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+     "data": "2026-12-26T23:27:31+00:00"
+    },
+    {
+     "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
+     "data": "2026-12-26T23:21:31+00:00"
+    },
+    {
+     "titolo": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
+     "data": "2026-12-26T22:20:19+00:00"
+    },
+    {
      "titolo": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
      "data": "2026-12-26T21:50:19+00:00"
@@ -289,21 +304,6 @@
      "titolo": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_227671bb-6fe7-4e7c-9fbf-cebb1878c5dd.html",
      "data": "2026-12-26T16:27:39+00:00"
-    },
-    {
-     "titolo": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_35d30c8e-d3e5-4bde-9f7e-43184a61daa8.html",
-     "data": "2026-12-26T15:09:16+00:00"
-    },
-    {
-     "titolo": "Brasile, il legale del figlio di Lula sarà ministro della Giustizia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/brasile-il-legale-del-figlio-di-lula-sara-ministro-della-giustizia_cc482972-1150-4235-bbbc-bcbfaa9a46f5.html",
-     "data": "2026-12-26T14:54:00+00:00"
-    },
-    {
-     "titolo": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_ef419d7a-72cb-4c9a-a18a-c61aae5562c9.html",
-     "data": "2026-12-26T14:44:59+00:00"
     }
    ]
   },
@@ -376,9 +376,34 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Moglie Inzaghi \"solo un'appendicite per Simone, tra 4 giorni torna in Arabia\"",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/moglie-inzaghi-solo-unappendicite-per-simone-tra-4-giorni-torna-in-arabia_33a81b3f-4234-4684-a273-cd635b1b2afc.html",
+     "data": "2026-12-26T22:40:40+00:00"
+    },
+    {
+     "titolo": "Morto a 94 anni Ernesto Colnago, il geniale sarto delle biciclette",
+     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html",
+     "data": "2026-12-26T22:34:22+00:00"
+    },
+    {
+     "titolo": "Simone Inzaghi operato d'urgenza",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html",
+     "data": "2026-12-26T22:30:24+00:00"
+    },
+    {
+     "titolo": "Addio a Colnago, con le sue bici hanno vinto i più grandi",
+     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclismo-morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_946af898-edfc-47fb-a1f3-65a9be08d255.html",
+     "data": "2026-12-26T23:05:52+00:00"
+    },
+    {
      "titolo": "Premier: altra papera di Donnarumma ma il Manchester City vince di nuovo",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-altra-papera-di-donnarumma-ma-il-manchester-city-vince-di-nuovo_0554b8e0-c0c8-4c33-b5d1-8c83de3c33e6.html",
      "data": "2026-12-26T22:12:35+00:00"
+    },
+    {
+     "titolo": "Premier: altra papera di Donnarumma ma il Manchester City vince di nuovo",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-altra-papera-di-donnarumma-ma-il-manchester-city-vince-di-nuovo_162a0877-c8cc-4e04-9719-1eb65667b7ef.html",
+     "data": "2026-12-26T22:19:42+00:00"
     },
     {
      "titolo": "Calcio: al Hilal, Simone Inzaghi operato d'urgenza (2)",
@@ -398,7 +423,7 @@
     {
      "titolo": "In Premier League il classico Boxing Day, bene Brighton e City",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/26/in-premier-league-il-classico-boxing-day-e-il-brighton-vince-ancora_0291eab2-a629-4628-83bd-214827ab0d71.html",
-     "data": "2026-12-26T22:08:52+00:00"
+     "data": "2026-12-26T22:22:09+00:00"
     },
     {
      "titolo": "Sinner a Sesto senza stampelle per i 50 anni del Palatennis",
@@ -409,31 +434,6 @@
      "titolo": "Calciomercato: prestiti, cessioni e qualche colpo, la serie A guarda al 2027",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/26/calciomercato-prestiti-cessioni-e-qualche-colpo-la-serie-a-guarda-al-2027_df42fc2b-46c8-4738-b3de-28d76972c561.html",
      "data": "2026-12-26T19:12:28+00:00"
-    },
-    {
-     "titolo": "Calciomercato: da Sancho a Icardi, gli svincolati in cerca di una maglia",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/ansa-focus-da-sancho-a-icardi-gli-svincolati-in-cerca-di-una-maglia_219b868d-a5aa-4e81-bf7d-b04fef841fd5.html",
-     "data": "2026-12-26T17:55:13+00:00"
-    },
-    {
-     "titolo": "Premier League: il Tottenham di De Zerbi torna a vincere dopo quasi un mese",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-il-tottenham-di-de-zerbi-torna-a-vincere-dopo-quasi-un-mese_ac5819af-c8df-442b-954f-c8429ffa07bb.html",
-     "data": "2026-12-26T17:44:19+00:00"
-    },
-    {
-     "titolo": "Lecce: ufficiale l'arrivo in panchina di Calabro",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/lecce-ufficiale-larrivo-in-panchina-di-calabro_c65efbd4-ac50-4797-9505-0fbb8dbc97d6.html",
-     "data": "2026-12-26T17:25:15+00:00"
-    },
-    {
-     "titolo": "Pranzi di Natale una trappola per i colossi Nfl, multa per ogni chilo di troppo",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/pranzi-di-natale-una-trappola-per-i-colossi-nfl-multa-per-ogni_80055097-454b-4e75-83e5-1ca6ad58e9bc.html",
-     "data": "2026-12-26T17:19:21+00:00"
-    },
-    {
-     "titolo": "Ciclocross: Casasola non si ferma più, a Gavere la 5/a vittoria di fila in cdm",
-     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclocross-casasola-non-si-ferma-piu-a-gavere-la-5a-vittoria-di-fila-in-cdm_5fcc2dce-4ccb-48c7-a101-0c2e18c5f4f8.html",
-     "data": "2026-12-26T16:10:13+00:00"
     }
    ]
   }
