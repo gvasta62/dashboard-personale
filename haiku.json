@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-26T10:43:52.628987+00:00",
- "data": "2026-12-26",
- "testo": "Tetti coperti\nsul panno della panca\nresta una noce",
- "nota": "Il giorno dopo Natale, una noce dimenticata sulla panca di legno.",
+ "aggiornato": "2026-12-27T10:50:02.625138+00:00",
+ "data": "2026-12-27",
+ "testo": "Domenica spenta\nsul davanzale freddo\ncadono i semi",
+ "nota": "Un passero becca i semi lasciati sul davanzale, in una mattina senza sole.",
  "archivio": [
+  {
+   "data": "2026-12-27",
+   "testo": "Domenica spenta\nsul davanzale freddo\ncadono i semi",
+   "nota": "Un passero becca i semi lasciati sul davanzale, in una mattina senza sole."
+  },
   {
    "data": "2026-12-26",
    "testo": "Tetti coperti\nsul panno della panca\nresta una noce",
@@ -448,11 +453,6 @@
    "data": "2026-09-27",
    "testo": "Sole leggero\nsul carro di castagne\nfuma la brace",
    "nota": "Il primo venditore di caldarroste in una piazza tiepida di settembre."
-  },
-  {
-   "data": "2026-09-26",
-   "testo": "Cielo schiarito\nsul davanzale freddo\ntremano i semi",
-   "nota": "Semi di zucca lasciati ad asciugare sul davanzale nella luce chiara del mattino."
   }
  ]
 }
