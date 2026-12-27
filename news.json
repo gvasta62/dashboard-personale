@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-27T07:52:51.995742+00:00",
+ "aggiornato": "2026-12-27T14:53:41.779766+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html",
+     "data": "2026-12-27T12:51:20+00:00"
+    },
+    {
+     "titolo": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
+     "data": "2026-12-27T12:35:29+00:00"
+    },
+    {
+     "titolo": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_e5f97cd4-3b08-4a45-adc7-d083768a263f.html",
+     "data": "2026-12-27T10:23:52+00:00"
+    },
     {
      "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html",
@@ -39,27 +54,27 @@
      "titolo": "Idf, 'colpito un alto esponente di Hezbollah in attacco nel centro del Libano'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/idf-colpito-un-alto-esponente-di-hezbollah-in-attacco-nel-centro-del-libano_f60021bd-23d7-452e-9a6b-2866f9033b5f.html",
      "data": "2026-12-26T19:50:42+00:00"
-    },
-    {
-     "titolo": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_7fdbd603-382e-41ba-bae7-55a4317f6bf0.html",
-     "data": "2026-12-26T19:21:06+00:00"
-    },
-    {
-     "titolo": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_25a43669-6cdb-40a6-a046-fdbab84618de.html",
-     "data": "2026-12-26T18:44:38+00:00"
-    },
-    {
-     "titolo": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_9e594cf7-8b62-495e-a491-588a6b0cf0ee.html",
-     "data": "2026-12-26T17:31:19+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Torna il Capodanno in piazza anche a Città di Castello",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/27/torna-il-capodanno-in-piazza-anche-a-citta-di-castello_d4e3fe3a-28bf-4a80-8329-4a45dad6522e.html",
+     "data": "2026-12-27T11:51:04+00:00"
+    },
+    {
+     "titolo": "Una donna sale in auto con un uomo e lo deruba",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/27/una-donna-sale-in-auto-con-un-uomo-e-lo-deruba_bfae7f42-e159-4fcf-bc24-d543c2876b33.html",
+     "data": "2026-12-27T11:29:45+00:00"
+    },
+    {
+     "titolo": "Anziana scopre una truffa e fa arrestare il presunto responsabile",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/27/anziana-scopre-una-truffa-e-fa-arrestare-il-presunto-responsabile_957f6f51-7a3d-46a3-800b-28aa372bc43d.html",
+     "data": "2026-12-27T11:12:50+00:00"
+    },
     {
      "titolo": "Muore investito da uno spazzaneve in manovra a Campo Felice",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/26/muore-investito-da-uno-spazzaneve-in-manovra-a-campo-felice_0251b889-7c23-4a0b-91f0-e131b8724719.html",
@@ -79,21 +94,6 @@
      "titolo": "In oltre 200 ai pranzi di Natale organizzati a Perugia e Terni dalla Caritas",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/25/in-oltre-200-ai-pranzi-di-natale-organizzati-a-perugia-e-terni-dalla-caritas_e274cc86-00d9-4676-b085-015f3441fc06.html",
      "data": "2026-12-25T19:31:56+00:00"
-    },
-    {
-     "titolo": "Natale con i carabinieri per i piccoli della pediatria di Città di Castello",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/25/natale-con-i-carabinieri-per-i-piccoli-della-pediatria-di-citta-di-castello_e2012af7-9f1a-40f7-9c7d-c89739321383.html",
-     "data": "2026-12-25T11:23:28+00:00"
-    },
-    {
-     "titolo": "Fioroni (Lega), per i caregiver un riconoscimento importante",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/24/fioroni-lega-per-i-caregiver-un-riconoscimento-importante_64d1f3e3-ada9-4696-a276-d7f9e28fee49.html",
-     "data": "2026-12-24T18:20:38+00:00"
-    },
-    {
-     "titolo": "A Foligno divieto e limitazioni dei botti in occasione dei festeggiamenti di fine anno",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/24/a-foligno-divieto-e-limitazioni-dei-botti-in-occasione-dei-festeggiamenti-di-fine-anno_7c842d01-2fe0-4530-821f-d2ec7e18886d.html",
-     "data": "2026-12-24T18:25:30+00:00"
     }
    ]
   },
@@ -101,70 +101,75 @@
    "nome": "Cronaca",
    "voci": [
     {
+     "titolo": "Dopo quattro anni e mezzo lo yacht A lascia il golfo di Trieste",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/dopo-quattro-anni-e-mezzo-lo-yacht-a-lascia-il-golfo-di-trieste_7da86092-b507-4b39-9c5c-3e583d9af638.html",
+     "data": "2026-12-27T14:35:00+00:00"
+    },
+    {
+     "titolo": "Lite finisce a coltellate a Forlì, 15enne ferito, non è grave",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-finisce-a-coltellate-a-forli-15enne-ferito-non-e-grave_e39ed91f-fcc0-4f5f-9cfa-26deae74a353.html",
+     "data": "2026-12-27T14:09:08+00:00"
+    },
+    {
+     "titolo": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
+     "data": "2026-12-27T14:14:15+00:00"
+    },
+    {
+     "titolo": "Incidente mortale nella laguna di Venezia, barca sequestrata",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/incidente-mortale-nella-laguna-di-venezia-barca-sequestrata_6585c6ab-e333-4d3b-bf4c-e37e443532d5.html",
+     "data": "2026-12-27T12:30:28+00:00"
+    },
+    {
+     "titolo": "Maxirissa in un locale a Roma, undici studenti denunciati",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/maxirissa-in-un-locale-a-roma-undici-studenti-denunciati_18e79621-c19c-4068-b6f4-0b6c13b5b6e9.html",
+     "data": "2026-12-27T14:07:07+00:00"
+    },
+    {
+     "titolo": "Lunedì il funerale di Riccardo Argint, ucciso con una coltellata",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lunedi-il-funerale-di-riccardo-argint-ucciso-con-una-coltellata_cc5614a1-a72c-4876-9131-1b7b7a45cc4d.html",
+     "data": "2026-12-27T10:52:10+00:00"
+    },
+    {
+     "titolo": "Studente 19enne accoltellato a Termini, fermato anche un 21enne",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/studente-19enne-accoltellato-a-termini-fermato-anche-un-21enne_c181321e-9de5-4837-90dc-55482e2a8ef0.html",
+     "data": "2026-12-27T10:47:57+00:00"
+    },
+    {
+     "titolo": "Morte avvelenate: Pietracatella ricorda le vittime ad un anno dalla scomparsa",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morte-avvelenate-pietracatella-ricorda-le-vittime-a-un-anno-dalla-scomparsa_d8ef85a2-2dde-46d0-9c58-3c0573dc9a52.html",
+     "data": "2026-12-27T10:44:24+00:00"
+    },
+    {
+     "titolo": "Nasconde zaino con la droga davanti alla caserma dei carabinieri, denunciato",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/nasconde-zaino-con-la-droga-davanti-alla-caserma-dei-carabinieri-denunciato_b65b591e-30c2-4af1-82a3-913f548de93b.html",
+     "data": "2026-12-27T09:49:42+00:00"
+    },
+    {
+     "titolo": "Il parroco in crociera da Natale a Pasqua, viaggio per i suoi 70 anni",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/il-parroco-in-crociera-da-natale-a-pasqua-viaggio-per-i-suoi-70-anni_dbecaa37-bb44-4459-92af-5268b238147b.html",
+     "data": "2026-12-27T11:11:05+00:00"
+    },
+    {
+     "titolo": "Morto uno scialpinista travolto da una valanga in val d'Ultimo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/morto-uno-scialpinista-travolto-da-una-valanga-in-val-dultimo_01060c9c-dd7b-48b4-965b-65e8ed5ed259.html",
+     "data": "2026-12-27T12:57:59+00:00"
+    },
+    {
      "titolo": "#AccadeOggi",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
      "data": "2026-12-27T07:14:22+00:00"
-    },
-    {
-     "titolo": "Incidente nautico in laguna Venezia, muore un trentenne",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/incidente-nautico-in-laguna-venezia-muore-un-trentenne_8e99a7dd-f755-4c5f-a7ef-813f77de7e5d.html",
-     "data": "2026-12-26T21:51:32+00:00"
-    },
-    {
-     "titolo": "Morte avvelenate, la sorella al Tg1: 'Il 23 ho cucinato io, alla vigilia da zio'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/morte-avvelenate-la-sorella-al-tg1-il-23-ho-cucinato-io-alla-vigilia-da-zio_018d5e03-b434-49df-b754-e3381d2bf365.html",
-     "data": "2026-12-26T20:09:12+00:00"
-    },
-    {
-     "titolo": "Studente 19enne accoltellato dal branco alla stazione Termini, fermate due persone dai carabinieri",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-accoltellato-dal-branco-alla-stazione-termini-fermate-due_766687a2-cc42-4194-9115-2901e1d70590.html",
-     "data": "2026-12-26T20:24:07+00:00"
-    },
-    {
-     "titolo": "Nevicate record e caldo, sulle Alpi è allarme valanghe",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/nevicate-record-e-caldo-sulle-alpi-e-allarme-valanghe-_df7278f0-b9f8-452d-8762-4d6b9af6f4e0.html",
-     "data": "2026-12-26T17:41:35+00:00"
-    },
-    {
-     "titolo": "Rissa in corso Como a Milano, un ragazzo di 22 anni è grave in ospedale",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/rissa-in-corso-como-a-milano-un-ragazzo-di-22-anni-e-grave-in-ospedale_0a2f306b-0adb-4f23-a2f0-b000ca76a7e9.html",
-     "data": "2026-12-26T17:33:51+00:00"
-    },
-    {
-     "titolo": "'Le ho uccise con lo stesso coltello', la confessione del femminicida",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/le-ho-uccise-con-lo-stesso-coltello-la-confessione-del-femminicida_51f8fca0-6236-4e57-8a74-4de2e3179c59.html",
-     "data": "2026-12-26T17:46:29+00:00"
-    },
-    {
-     "titolo": "La piccola Concetta morta a Natale, la famiglia accusa i medici",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/la-piccola-concetta-morta-a-natale-la-famiglia-accusa-i-medici_762bad19-078e-4400-8b30-570179eb64d6.html",
-     "data": "2026-12-26T17:09:43+00:00"
-    },
-    {
-     "titolo": "Duplice femminicidio, il medico legale: 'Fatiha è stata colpita con accanimento', resta in carcere il femminicida",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-i-medici-fatiha-e-stata-colpita-con-accanimento_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
-     "data": "2026-12-26T19:23:09+00:00"
-    },
-    {
-     "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_d3e1d2ae-328c-4e88-9147-e1e32b76cd92.html",
-     "data": "2026-12-26T16:13:40+00:00"
-    },
-    {
-     "titolo": "Una mandibola al titanio su misura, 18enne può riaprire la bocca",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/una-mandibola-al-titanio-su-misura-18enne-puo-riaprire-la-bocca_c4f10bbd-ffc3-4a63-8508-ad1f0a4099f4.html",
-     "data": "2026-12-26T16:50:54+00:00"
-    },
-    {
-     "titolo": "Gualtieri istituisce una commissione su sicurezza monopattini",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/gualtieri-istituisce-una-commissione-su-sicurezza-monopattini_4515750c-557e-463d-a79e-4e651833c536.html",
-     "data": "2026-12-26T15:36:36+00:00"
     }
    ]
   },
   "politica": {
    "nome": "Politica",
    "voci": [
+    {
+     "titolo": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_a6552c2d-f1a5-44ef-9260-6452d90830b8.html",
+     "data": "2026-12-27T12:53:21+00:00"
+    },
     {
      "titolo": "Attesa per il decreto sugli aiuti Ucraina, altolà della Lega sulle armi",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/attesa-per-il-decreto-sugli-aiuti-ucraina-altola-della-lega-sulle_847b08c9-457e-4acc-9d46-4cdee5792478.html",
@@ -184,11 +189,6 @@
      "titolo": "Il nunzio a Kiev: 'Milioni di persone senza luce e riscaldamento da diversi giorni'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/il-nunzio-a-kiev-milioni-di-persone-senza-luce-e-riscaldamento-da-diversi-giorni_ee010236-2b2c-4db7-8bb7-326f866f7238.html",
      "data": "2026-12-26T16:54:04+00:00"
-    },
-    {
-     "titolo": "Gli ottanta anni del Movimento sociale e 'l'orgoglio' della destra",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html",
-     "data": "2026-12-26T19:07:46+00:00"
     }
    ]
   },
@@ -196,49 +196,24 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Codacons: \"I saldi invernali rischiano il flop, pesano inflazione e vendite online\"",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/codacons-i-saldi-invernali-rischiano-il-flop-pesano-inflazione-e-vendite-online_5efe6b5a-d666-493b-b60c-c1df5aa7119e.html",
+     "data": "2026-12-27T12:41:42+00:00"
+    },
+    {
+     "titolo": "Tot, da costituzione società a conto aziendale in un unico percorso",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/tot-da-costituzione-societa-a-conto-aziendale-in-un-unico-percorso_28ab0d30-4708-4018-b5cd-7386f8385353.html",
+     "data": "2026-12-27T12:26:09+00:00"
+    },
+    {
+     "titolo": "Fismo-Confesercenti, caos pre-saldi, online e sui social si aggirano i divieti",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/fismo-confesercenti-caos-pre-saldi-online-e-sui-social-si-aggirano-i-divieti_23df6eb2-1a52-418a-874f-1f1b4353bf9a.html",
+     "data": "2026-12-27T10:39:16+00:00"
+    },
+    {
      "titolo": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
      "data": "2026-12-26T15:19:15+00:00"
-    },
-    {
-     "titolo": "Dal 1 gennaio obbligo telelettura per riscaldamento centralizzato condomini",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/dal-1-gennaio-obbligo-telelettura-per-riscaldamento-centralizzato-condomini_ed943286-de6f-4818-a8c3-234b316e9bed.html",
-     "data": "2026-12-26T11:09:54+00:00"
-    },
-    {
-     "titolo": "Italiani sempre più proprietari di casa, ai massimi dal 2004",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/in-italia-771-cittadini-vive-in-casa-di-proprieta-quasi-5-punti-in-piu-dal_63e9de15-d19e-4ab9-bca0-be2543591033.html",
-     "data": "2026-12-26T17:02:18+00:00"
-    },
-    {
-     "titolo": "Da gennaio nuove norme per banche extra Ue in Italia, dovranno aprire una succursale",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/da-gennaio-nuove-norme-per-banche-extra-ue-in-italia-dovranno-aprire-una_d51dbbf9-e349-412a-8afe-5645bf148609.html",
-     "data": "2026-12-26T10:06:31+00:00"
-    },
-    {
-     "titolo": "Cia, sos agrumi, dal campo alla tavola i prezzi salgono di cinque volte",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cia-sos-agrumi-dal-campo-alla-tavola-i-prezzi-salgono-di-cinque_ed8a1dff-0906-4d58-aa0d-81e27e4441e0.html",
-     "data": "2026-12-26T09:58:28+00:00"
-    },
-    {
-     "titolo": "Cgia, meno imprese in sofferenza ma il problema usura non è superato",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html",
-     "data": "2026-12-26T09:31:05+00:00"
-    },
-    {
-     "titolo": "A S. Stefano domina il risparmio, 8 su 10 riciclano gli avanzi",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/a-s.-stefano-domina-il-risparmio-8-su-10-riciclano-gli-avanzi_bdaac3b7-bf01-491c-a14a-b1cb7923106f.html",
-     "data": "2026-12-26T09:53:33+00:00"
-    },
-    {
-     "titolo": "Confcooperative, cibo o vestiti, quasi un italiano su due ricicla i regali",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/26/confcooperative-cibo-o-vestiti-quasi-un-italiano-su-due-ricicla-i-regali_342262c5-cc85-4c1e-ac10-9ea3a2b8a5fe.html",
-     "data": "2026-12-26T08:41:45+00:00"
-    },
-    {
-     "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
-     "data": "2026-12-25T17:20:45+00:00"
     }
    ]
   },
@@ -246,64 +221,64 @@
    "nome": "Mondo",
    "voci": [
     {
-     "titolo": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio_eee85136-eaa4-452f-8b9a-86ae8942b7b8.html",
-     "data": "2026-12-27T07:27:46+00:00"
+     "titolo": "Lieberman, 'continueremo a colpire i nostri nemici senza pietà'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/lieberman-continueremo-a-colpire-i-nostri-nemici-senza-pieta_62cd5dcd-1171-4ff8-8377-51a6d5b54c05.html",
+     "data": "2026-12-27T11:28:12+00:00"
     },
     {
-     "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html",
-     "data": "2026-12-27T01:56:17+00:00"
+     "titolo": "Forti nevicate e valanghe, 10 i morti nel Kashmir indiano",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/27/forti-nevicate-e-valanghe-10-i-morti-nel-kashmir-indiano_173e83bf-7037-44d7-9510-098002841da4.html",
+     "data": "2026-12-27T11:26:38+00:00"
     },
     {
-     "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-     "data": "2026-12-27T07:40:51+00:00"
+     "titolo": "Roger Waters all'insediamento di Lula, ong fa causa al governo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/roger-waters-allinsediamento-di-lula-ong-fa-causa-al-governo_b2bb4b33-b10b-4fbf-8ff4-8d67396aa915.html",
+     "data": "2026-12-27T10:58:38+00:00"
     },
     {
-     "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_de584ef8-290d-4afc-b58c-7fe1e4436a7b.html",
-     "data": "2026-12-26T23:21:31+00:00"
+     "titolo": "Polizia Israele, 100 arrestati e 31 poliziotti feriti nelle rivolte antigovernative",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/polizia-israele-100-arrestati-e-31-poliziotti-feriti-nelle-rivolte-antigovernative_ec7bfc2f-6637-43de-b0db-0b80d76eddfe.html",
+     "data": "2026-12-27T10:23:52+00:00"
     },
     {
-     "titolo": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_9ac2be87-b0bb-4565-b8f5-be6acc86d43a.html",
-     "data": "2026-12-26T22:20:19+00:00"
+     "titolo": "Urne aperte per le elezioni presidenziali in Serbia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/urne-aperte-per-le-elezioni-presidenziali-in-serbia_da886ee1-8c8f-4054-82cb-1537f782d1b3.html",
+     "data": "2026-12-27T09:54:21+00:00"
     },
     {
-     "titolo": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_9f18afe6-c0cd-4bd4-bb2d-67426be0a074.html",
-     "data": "2026-12-26T21:50:19+00:00"
+     "titolo": "Kiev, 'blackout nella capitale e in altre 6 regioni a causa degli attacchi russi'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/27/kiev-blackout-nella-capitale-e-in-altre-6-regioni-a-causa-degli-attacchi-russi_a83b3c0a-0b01-4ceb-bfe0-b795cee13c9f.html",
+     "data": "2026-12-27T09:53:37+00:00"
     },
     {
-     "titolo": "Tusk, 'violato il nostro spazio aereo da un drone probabilmente russo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_80b99bd7-1807-4bb7-90f6-8e0be0294845.html",
-     "data": "2026-12-26T20:21:29+00:00"
+     "titolo": "Libano, 3 morti nel raid che ieri ha ucciso il comandante di Hezbollah Abu Issa",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/libano-3-morti-nel-raid-che-ieri-ha-ucciso-il-comandante-di-hezbollah-abu_b33a539a-d4d6-4b27-a463-fec06716203b.html",
+     "data": "2026-12-27T09:51:31+00:00"
     },
     {
-     "titolo": "Wsj, 'Raul Castro, i generali e Gaesa, chi guida Cuba'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/wsj-raul-castro-i-generali-e-gaesa-chi-guida-cuba_40292a86-e65b-4f87-ab78-830b719cd567.html",
-     "data": "2026-12-26T19:52:15+00:00"
+     "titolo": "Wafa, due palestinesi, tra cui un bambino, uccisi in raid israeliani a Gaza",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/wafa-due-palestinesi-tra-cui-un-bambino-uccisi-in-raid-israeliani-a-gaza_88e7f87c-e485-445d-b352-6a01cf80c455.html",
+     "data": "2026-12-27T09:50:30+00:00"
     },
     {
-     "titolo": "Idf, 'colpito un alto esponente di Hezbollah in attacco nel centro del Libano'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/idf-colpito-un-alto-esponente-di-hezbollah-in-attacco-nel-centro-del-libano_f05da891-3a68-46d5-9318-2a1d45d85956.html",
-     "data": "2026-12-26T19:50:57+00:00"
+     "titolo": "Riprende il traffico aereo a Beirut dopo la fine della protesta di Hezbollah",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/riprende-il-traffico-aereo-a-beirut-dopo-la-fine-della-protesta-di-hezbollah_9a021026-c5e0-4b1f-bf6a-416f0dadce9d.html",
+     "data": "2026-12-27T09:49:13+00:00"
     },
     {
-     "titolo": "Netanyahu, 'il governo Eisenkot si sta muovendo verso una dittatura come in Iran'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/netanyahu-il-governo-eisenkot-si-sta-muovendo-verso-una-dittatura-come-in-iran_b2845252-53a6-4ef8-a243-5df075073ae1.html",
-     "data": "2026-12-26T19:21:21+00:00"
+     "titolo": "Almeno 13 morti per un'ondata di caldo nel sud della Bolivia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/almeno-13-morti-per-unondata-di-caldo-nel-sud-della-bolivia_caee7128-4abb-4cb7-b69d-593499bf9219.html",
+     "data": "2026-12-27T09:48:07+00:00"
     },
     {
-     "titolo": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_6ab73d88-7a4c-4e8a-8242-da18e4db6d5a.html",
-     "data": "2026-12-26T18:44:54+00:00"
+     "titolo": "Teheran, 'due petroliere a fuoco dopo aver urtato mine nello Stretto di Hormuz'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/teheran-due-petroliere-a-fuoco-dopo-aver-urtato-mine-nello-stretto_6e310854-76a2-46fe-9546-8f4036e3e6eb.html",
+     "data": "2026-12-27T09:47:36+00:00"
     },
     {
-     "titolo": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_6389d066-2954-4fb5-a782-6f470fea49f6.html",
-     "data": "2026-12-26T17:31:35+00:00"
+     "titolo": "Eisenkot e Lieberman plaudono all'uccisione del capo militare di Hezbollah",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-e-lieberman-plaudono-alluccisione-del-capo-militare-di-hezbollah_380f6d00-afbd-4b38-9280-9c7414afb052.html",
+     "data": "2026-12-27T09:46:04+00:00"
     }
    ]
   },
@@ -376,6 +351,51 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Atletica: muore al fronte campione ostacoli ucraino Viktor Solianov",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/27/atletica-muore-al-fronte-campione-ostacoli-ucraino-viktor-solianov_0d9f493a-c294-4cc2-9815-392732f6ba1d.html",
+     "data": "2026-12-27T14:31:15+00:00"
+    },
+    {
+     "titolo": "Modena-Palermo 1-1, distanze invariate in vetta alla Serie B",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/modena-palermo-1-1-distanze-invariate-in-vetta-alla-serie-b_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
+     "data": "2026-12-27T13:52:57+00:00"
+    },
+    {
+     "titolo": "Calcio: Modena-Palermo 1-1, distanze inviariate in vetta alla B",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/calcio-modena-palermo-1-1-distanze-inviarieta-in-vetta-alla-b_e7781692-ff13-4b29-90ae-48697c1259e4.html",
+     "data": "2026-12-27T14:12:50+00:00"
+    },
+    {
+     "titolo": "Tennis: Andreeva batte Sabalenka, è suo il torneo esibizione 'The Six'",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/tennis-andreeva-batte-sabalenka-e-suo-il-torneo-esibizione-the-six_5f1f193b-ec8b-42ef-8af3-72b8647dae15.html",
+     "data": "2026-12-27T12:51:33+00:00"
+    },
+    {
+     "titolo": "Addio ai New York Cosmos, dal 2027 la squadra di Pelè non esisterà più",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/addio-ai-new-york-cosmos-dal-2027-la-squadra-di-pele-non-esistera_41fdd173-71c2-48af-80ef-6917aca08da8.html",
+     "data": "2026-12-27T12:47:53+00:00"
+    },
+    {
+     "titolo": "Torino: Abate ritrova i suoi, al Filadelfia riprendono i lavori",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/torino-abate-ritrova-i-suoi-al-filadelfia-riprendono-i-lavori_f4af360e-4feb-4ebe-b387-ffb06e2993a8.html",
+     "data": "2026-12-27T11:00:27+00:00"
+    },
+    {
+     "titolo": "Saronni: 'Colnago la persona più importante per me, i funerali domani a Cambiago'",
+     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/saronni-colnago-la-persona-piu-importante-per-me-i-funerali-domani-a-cambiago_c6934c8d-b8dc-4266-ad8e-499f1593c623.html",
+     "data": "2026-12-27T12:46:39+00:00"
+    },
+    {
+     "titolo": "Premier League: Donnarumma ci ricasca nel Boxing Day, i media inglesi: 'Errori ridicoli'",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/premier-league-donnarumma-ci-ricasca-nel-boxing-day-i-media-inglesi-errori_c29a7d3e-baf6-43c5-ac07-3ff2b522fb89.html",
+     "data": "2026-12-27T10:50:06+00:00"
+    },
+    {
+     "titolo": "Nba: Flagg ancora trascinatore, Dallas vince la quarta di fila",
+     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/27/nba-flagg-ancora-trascinatore-dallas-vince-la-quarta-di-fila_e1c8858d-621e-435d-8dc0-22f7e3703004.html",
+     "data": "2026-12-27T09:35:37+00:00"
+    },
+    {
      "titolo": "Moglie Inzaghi \"solo un'appendicite per Simone, tra 4 giorni torna in Arabia\"",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/moglie-inzaghi-solo-unappendicite-per-simone-tra-4-giorni-torna-in-arabia_33a81b3f-4234-4684-a273-cd635b1b2afc.html",
      "data": "2026-12-26T22:40:40+00:00"
@@ -388,52 +408,7 @@
     {
      "titolo": "Simone Inzaghi operato d'urgenza",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/simone-inzaghi-operato-durgenza_88805412-601d-463b-a164-f114a0901e4a.html",
-     "data": "2026-12-26T22:30:24+00:00"
-    },
-    {
-     "titolo": "Addio a Colnago, con le sue bici hanno vinto i più grandi",
-     "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclismo-morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_946af898-edfc-47fb-a1f3-65a9be08d255.html",
-     "data": "2026-12-26T23:05:52+00:00"
-    },
-    {
-     "titolo": "Premier: altra papera di Donnarumma ma il Manchester City vince di nuovo",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-altra-papera-di-donnarumma-ma-il-manchester-city-vince-di-nuovo_0554b8e0-c0c8-4c33-b5d1-8c83de3c33e6.html",
-     "data": "2026-12-26T22:12:35+00:00"
-    },
-    {
-     "titolo": "Premier: altra papera di Donnarumma ma il Manchester City vince di nuovo",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/premier-altra-papera-di-donnarumma-ma-il-manchester-city-vince-di-nuovo_162a0877-c8cc-4e04-9719-1eb65667b7ef.html",
-     "data": "2026-12-26T22:19:42+00:00"
-    },
-    {
-     "titolo": "Calcio: al Hilal, Simone Inzaghi operato d'urgenza (2)",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/calcio-al-hilal-simone-inzaghi-operato-durgenza-2_ca4a886a-522e-4fb2-a2d6-a8d4bc7e13bd.html",
-     "data": "2026-12-26T21:43:10+00:00"
-    },
-    {
-     "titolo": "Al Hilal, Simone Inzaghi operato d'urgenza",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/al-hilal-simone-inzaghi-operato-durgenza_2a76c9c6-dab3-4c59-9adc-6997d3ae9ac9.html",
-     "data": "2026-12-26T21:14:58+00:00"
-    },
-    {
-     "titolo": "L' \"anno fantastico\" di Andy Diaz, \"ora punto al record del mondo\"",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/26/l-anno-fantastico-di-andy-diaz-ora-punto-al-record-del-mondo_9dfcc370-d8d9-4070-9b2e-d28b3a4dbb3b.html",
-     "data": "2026-12-26T20:56:13+00:00"
-    },
-    {
-     "titolo": "In Premier League il classico Boxing Day, bene Brighton e City",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/26/in-premier-league-il-classico-boxing-day-e-il-brighton-vince-ancora_0291eab2-a629-4628-83bd-214827ab0d71.html",
-     "data": "2026-12-26T22:22:09+00:00"
-    },
-    {
-     "titolo": "Sinner a Sesto senza stampelle per i 50 anni del Palatennis",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/26/sinner-a-sesto-senza-stampelle-per-i-50-anni-del-palatennis_4668b74f-b517-4f9a-bf52-b2a6e6ec820a.html",
-     "data": "2026-12-26T19:10:43+00:00"
-    },
-    {
-     "titolo": "Calciomercato: prestiti, cessioni e qualche colpo, la serie A guarda al 2027",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/26/calciomercato-prestiti-cessioni-e-qualche-colpo-la-serie-a-guarda-al-2027_df42fc2b-46c8-4738-b3de-28d76972c561.html",
-     "data": "2026-12-26T19:12:28+00:00"
+     "data": "2026-12-27T08:36:40+00:00"
     }
    ]
   }
