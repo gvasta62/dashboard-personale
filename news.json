@@ -1,10 +1,15 @@
 {
- "aggiornato": "2026-12-27T01:43:12.900891+00:00",
+ "aggiornato": "2026-12-27T07:52:51.995742+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html",
+     "data": "2026-12-27T01:56:02+00:00"
+    },
     {
      "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
@@ -49,11 +54,6 @@
      "titolo": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_9e594cf7-8b62-495e-a491-588a6b0cf0ee.html",
      "data": "2026-12-26T17:31:19+00:00"
-    },
-    {
-     "titolo": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_78621afd-28e7-41f4-bcef-b8a12c9db352.html",
-     "data": "2026-12-26T16:13:35+00:00"
     }
    ]
   },
@@ -100,6 +100,11 @@
   "cronaca": {
    "nome": "Cronaca",
    "voci": [
+    {
+     "titolo": "#AccadeOggi",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
+     "data": "2026-12-27T07:14:22+00:00"
+    },
     {
      "titolo": "Incidente nautico in laguna Venezia, muore un trentenne",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/incidente-nautico-in-laguna-venezia-muore-un-trentenne_8e99a7dd-f755-4c5f-a7ef-813f77de7e5d.html",
@@ -154,11 +159,6 @@
      "titolo": "Gualtieri istituisce una commissione su sicurezza monopattini",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/gualtieri-istituisce-una-commissione-su-sicurezza-monopattini_4515750c-557e-463d-a79e-4e651833c536.html",
      "data": "2026-12-26T15:36:36+00:00"
-    },
-    {
-     "titolo": "Aumentano i casi di Covid, i ricoveri ospedalieri in crescita del 10%",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/ricoveri-ospedalieri-per-il-covid-in-aumento-toccano-il-10_92d4b01a-47f3-4f23-ab03-25be0cc437ab.html",
-     "data": "2026-12-26T15:59:40+00:00"
     }
    ]
   },
@@ -246,9 +246,19 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/imminente-attacco-in-libano-lidf-ordina-levacuazione-di-un-villaggio_eee85136-eaa4-452f-8b9a-86ae8942b7b8.html",
+     "data": "2026-12-27T07:27:46+00:00"
+    },
+    {
+     "titolo": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_8b683dc7-4d5e-41be-93e0-963471ac8491.html",
+     "data": "2026-12-27T01:56:17+00:00"
+    },
+    {
      "titolo": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
      "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
-     "data": "2026-12-26T23:27:31+00:00"
+     "data": "2026-12-27T07:40:51+00:00"
     },
     {
      "titolo": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
@@ -294,16 +304,6 @@
      "titolo": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
      "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_6389d066-2954-4fb5-a782-6f470fea49f6.html",
      "data": "2026-12-26T17:31:35+00:00"
-    },
-    {
-     "titolo": "Lula annuncia che tornerà al Wef di Davos dopo 20 anni di assenza",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/lula-annuncia-che-tornera-al-wef-di-davos-dopo-20-anni-di-assenza_11ad220c-9dbe-4f78-a586-074a5ca1dae5.html",
-     "data": "2026-12-26T16:36:12+00:00"
-    },
-    {
-     "titolo": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_227671bb-6fe7-4e7c-9fbf-cebb1878c5dd.html",
-     "data": "2026-12-26T16:27:39+00:00"
     }
    ]
   },
