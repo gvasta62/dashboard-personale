@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-27T23:00:13.603158+00:00",
+ "aggiornato": "2026-12-28T02:41:06.821638+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_38f47dba-a8ef-4751-ba71-8333093274c2.html",
+     "data": "2026-12-28T00:59:50+00:00"
+    },
+    {
+     "titolo": "Borsa: Tokyo, apertura in calo (-0,41%)",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-tokyo-apertura-in-calo-041_7a85dead-a7b2-4cf9-82e4-aede317ecfdc.html",
+     "data": "2026-12-28T00:37:24+00:00"
+    },
+    {
+     "titolo": "Femminicidio a Torino, il marito si consegna alla polizia",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html",
+     "data": "2026-12-27T23:23:43+00:00"
+    },
     {
      "titolo": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
@@ -39,21 +54,6 @@
      "titolo": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_c0780a7b-39a6-4bf8-8512-8efa8a3056d2.html",
      "data": "2026-12-27T18:21:22+00:00"
-    },
-    {
-     "titolo": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_8e40457a-50f3-461b-a824-01e282259e1b.html",
-     "data": "2026-12-27T18:12:21+00:00"
-    },
-    {
-     "titolo": "Il Papa, adulti offrano ai giovani modelli di vita solidi e affidabili",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/il-papa-adulti-offrano-ai-giovani-modelli-di-vita-solidi-e-affidabili_11a587f3-fcd7-4e73-a5ea-4b5c08590bc8.html",
-     "data": "2026-12-27T16:24:41+00:00"
-    },
-    {
-     "titolo": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html",
-     "data": "2026-12-27T12:51:20+00:00"
     }
    ]
   },
@@ -116,14 +116,19 @@
    "nome": "Cronaca",
    "voci": [
     {
+     "titolo": "Femminicidio a Torino, il marito si consegna alla polizia",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_c9ca5743-69f0-4832-85fc-2fbcfa2349d5.html",
+     "data": "2026-12-27T23:23:45+00:00"
+    },
+    {
      "titolo": "Raggiunti i cinque escursionisti nel Reggiano, due in lieve ipotermia",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/raggiunti-i-cinque-escursionisti-nel-reggiano-due-in-lieve-ipotermia_032a363e-2d5e-4abf-9b15-26593008e661.html",
      "data": "2026-12-27T22:01:25+00:00"
     },
     {
-     "titolo": "Donna trovata morta in casa a Torino, indagine per sospetto femminicidio",
+     "titolo": "Femminicidio a Torino, il marito si consegna alla polizia",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/donna-trovata-morta-in-casa-a-torino-indagine-per-sospetto-femminicidio_d25a4b1c-1da4-4f63-8961-b4d211d7aab3.html",
-     "data": "2026-12-27T20:49:17+00:00"
+     "data": "2026-12-27T23:18:29+00:00"
     },
     {
      "titolo": "Padre Pio 'truffatore', è rivolta contro la consigliera di Latina e Fedez",
@@ -169,11 +174,6 @@
      "titolo": "Lite finisce a coltellate a Forlì, 15enne ferito, non è grave",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-finisce-a-coltellate-a-forli-15enne-ferito-non-e-grave_e39ed91f-fcc0-4f5f-9cfa-26deae74a353.html",
      "data": "2026-12-27T14:09:08+00:00"
-    },
-    {
-     "titolo": "Rapinano un 19enne, quattro ragazzini arrestati per rapina nel Comasco",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/rapinano-un-19enne-quattro-ragazzini-arrestati-per-rapina-nel-comasco_d1e02970-5b68-458a-a03b-afecc3162e02.html",
-     "data": "2026-12-27T15:34:48+00:00"
     }
    ]
   },
@@ -195,6 +195,16 @@
   "economia": {
    "nome": "Economia",
    "voci": [
+    {
+     "titolo": "Borsa: Tokyo, apertura in calo (-0,41%)",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-tokyo-apertura-in-calo-041_1f36b065-b062-4f28-9ee1-78bbc346c5d5.html",
+     "data": "2026-12-28T00:37:09+00:00"
+    },
+    {
+     "titolo": "E' morto Alessandro Falciai, l'ex presidente di Mps si è tolto la vita a Roma",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/e-morto-alessandro-falciai-lex-presidente-di-mps-si-e-tolto-la-vita-a-roma_e487069a-0392-48e0-af11-ed324b1d5847.html",
+     "data": "2026-12-27T23:16:56+00:00"
+    },
     {
      "titolo": "La manovra approda al Senato, voto finale entro martedì In commissione",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
@@ -361,6 +371,11 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_210e8e16-0186-4f9e-be43-197788023e24.html",
+     "data": "2026-12-28T01:00:06+00:00"
+    },
+    {
      "titolo": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
      "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
      "data": "2026-12-27T21:57:31+00:00"
@@ -414,11 +429,6 @@
      "titolo": "Pogacar: 'Colnago una leggenda, con lui parlavo la lingua del ciclismo'",
      "link": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/27/pogacar-colnago-una-leggenda-con-lui-parlavo-la-lingua-del-ciclismo_2ac0de6b-aa70-4bc3-a84e-14c136da95e5.html",
      "data": "2026-12-27T17:21:21+00:00"
-    },
-    {
-     "titolo": "Serie A, Tour de force a gennaio: Lazio sei impegni, Roma e Milan nove",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/27/serie-a-tour-de-force-a-gennaio-lazio-sei-impegni-roma-e-milan-nove_fb801714-0905-4aee-8bac-4f5b1c7a1c06.html",
-     "data": "2026-12-27T17:15:19+00:00"
     }
    ]
   }
