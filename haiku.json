@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-27T10:50:02.625138+00:00",
- "data": "2026-12-27",
- "testo": "Domenica spenta\nsul davanzale freddo\ncadono i semi",
- "nota": "Un passero becca i semi lasciati sul davanzale, in una mattina senza sole.",
+ "aggiornato": "2026-12-28T12:40:04.278295+00:00",
+ "data": "2026-12-28",
+ "testo": "Lunedì chiuso\nsul cestino dell'orto\ngela una zucca",
+ "nota": "Nell'orto spoglio di dicembre una zucca dimenticata irrigidita dal freddo umido.",
  "archivio": [
+  {
+   "data": "2026-12-28",
+   "testo": "Lunedì chiuso\nsul cestino dell'orto\ngela una zucca",
+   "nota": "Nell'orto spoglio di dicembre una zucca dimenticata irrigidita dal freddo umido."
+  },
   {
    "data": "2026-12-27",
    "testo": "Domenica spenta\nsul davanzale freddo\ncadono i semi",
@@ -448,11 +453,6 @@
    "data": "2026-09-28",
    "testo": "Sole a mezz'aria\nsul banco del mercato\nbrilla una mela",
    "nota": "Osservato il riflesso del sole sopra la frutta esposta in piazza."
-  },
-  {
-   "data": "2026-09-27",
-   "testo": "Sole leggero\nsul carro di castagne\nfuma la brace",
-   "nota": "Il primo venditore di caldarroste in una piazza tiepida di settembre."
   }
  ]
 }
