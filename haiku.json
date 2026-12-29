@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-28T12:40:04.278295+00:00",
- "data": "2026-12-28",
- "testo": "Lunedì chiuso\nsul cestino dell'orto\ngela una zucca",
- "nota": "Nell'orto spoglio di dicembre una zucca dimenticata irrigidita dal freddo umido.",
+ "aggiornato": "2026-12-29T11:50:29.379366+00:00",
+ "data": "2026-12-29",
+ "testo": "Nebbia sul Corso\ntra i ferri dell'inferriata\nappesa una bruma",
+ "nota": "La brina imbianca le ringhiere lungo la via, immobile nel freddo del mattino.",
  "archivio": [
+  {
+   "data": "2026-12-29",
+   "testo": "Nebbia sul Corso\ntra i ferri dell'inferriata\nappesa una bruma",
+   "nota": "La brina imbianca le ringhiere lungo la via, immobile nel freddo del mattino."
+  },
   {
    "data": "2026-12-28",
    "testo": "Lunedì chiuso\nsul cestino dell'orto\ngela una zucca",
@@ -448,11 +453,6 @@
    "data": "2026-09-29",
    "testo": "Mattino terso\nsul ramo del melograno\nsi apre una crepa",
    "nota": "Il frutto maturo del melograno che comincia a spaccarsi nell'aria fresca."
-  },
-  {
-   "data": "2026-09-28",
-   "testo": "Sole a mezz'aria\nsul banco del mercato\nbrilla una mela",
-   "nota": "Osservato il riflesso del sole sopra la frutta esposta in piazza."
   }
  ]
 }
