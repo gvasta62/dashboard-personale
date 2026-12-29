@@ -1,10 +1,20 @@
 {
- "aggiornato": "2026-12-28T20:58:15.702638+00:00",
+ "aggiornato": "2026-12-29T03:25:03.437526+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Sheinbaum esclude segnali di un intervento Usa in Messico",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/sheinbaum-esclude-segnali-di-un-intervento-usa-in-messico_30d6b115-8f53-4e29-9a3e-cc3ff15fdb0d.html",
+     "data": "2026-12-29T00:54:46+00:00"
+    },
+    {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+0,77%)",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_6a4d389c-00bc-4aef-85ea-aa1812c49f3a.html",
+     "data": "2026-12-29T00:33:15+00:00"
+    },
     {
      "titolo": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html",
@@ -44,16 +54,6 @@
      "titolo": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_ed637928-0b98-4817-8b06-0f61d1840763.html",
      "data": "2026-12-28T17:40:28+00:00"
-    },
-    {
-     "titolo": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_5c9bd7bd-4916-4249-a09d-e107e4a10736.html",
-     "data": "2026-12-28T17:39:08+00:00"
-    },
-    {
-     "titolo": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_882523fc-7709-4ae6-9d19-5f4e43e45609.html",
-     "data": "2026-12-28T17:26:24+00:00"
     }
    ]
   },
@@ -251,6 +251,11 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Borsa: Tokyo, apertura in rialzo (+0,77%)",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html",
+     "data": "2026-12-29T00:33:30+00:00"
+    },
+    {
      "titolo": "L'attacco a Cuba non spaventa i mercati, sale il gas con il rischio droni",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-a-cuba-non-spaventa-i-mercati-sale-il-gas-con-il-rischio-droni_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html",
      "data": "2026-12-28T18:55:37+00:00"
@@ -304,17 +309,32 @@
      "titolo": "Il turismo a Cuba crollato del 90%, 20mila l'anno dall'Italia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_4d921a09-cc20-4d52-8081-eaf5c5e742bf.html",
      "data": "2026-12-28T15:26:38+00:00"
-    },
-    {
-     "titolo": "Borsa: l'Europa prosegue cauta, cala il petrolio",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-leuropa-prosegue-cauta-cala-il-petrolio_5d4d5b55-fccf-4f26-9dd8-dc7501983539.html",
-     "data": "2026-12-28T14:59:30+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Honduras, il presidente Asfura non andrà all'incontro con Trump a Mar-a-Lago",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/honduras-il-presidente-asfura-non-andra-allincontro-con-trump-a-mar-a-lago_2c21337c-ed1a-4fb6-bdd8-bab6f95f605f.html",
+     "data": "2026-12-29T02:53:17+00:00"
+    },
+    {
+     "titolo": "Sheinbaum esclude segnali di un intervento Usa in Messico",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/sheinbaum-esclude-segnali-di-un-intervento-usa-in-messico_7a91c5d3-bf64-4893-b82b-7a549c1e5ec0.html",
+     "data": "2026-12-29T00:55:01+00:00"
+    },
+    {
+     "titolo": "Cuba, il presidente brasiliano Lula condanna il raid 'inaccettabile' degli Stati Uniti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cuba-il-presidente-brasiliano-lula-condanna-il-raid-inaccettabile-degli-stati-uniti_120ff85e-9dfe-4e3e-9281-65f7ce0f324e.html",
+     "data": "2026-12-29T00:12:47+00:00"
+    },
+    {
+     "titolo": "Díaz-Canel, 'ogni aggressione ci unisce, difenderemo la patria'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-ogni-aggressione-ci-unisce-difenderemo-la-patria_c153e7e7-2350-425b-8466-64865ae0ba82.html",
+     "data": "2026-12-28T22:00:53+00:00"
+    },
     {
      "titolo": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6a923425-eab2-403f-8514-6ae846f59bd4.html",
@@ -354,26 +374,6 @@
      "titolo": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_f102a34f-88f8-4edd-ae0a-4228d943ef91.html",
      "data": "2026-12-28T17:26:39+00:00"
-    },
-    {
-     "titolo": "Vescovi Usa, esortiamo Trump e i leader cubani al dialogo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-usa-esortiamo-trump-e-i-leader-cubani-al-dialogo_947c36aa-f59b-4971-afeb-3876599c7b01.html",
-     "data": "2026-12-28T16:58:19+00:00"
-    },
-    {
-     "titolo": "Domani alle 9 informativa del ministro Tajani al Senato su Cuba",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/domani-alle-9-informativa-del-ministro-tajani-al-senato-su-cuba_754de9a7-c6a6-4fec-b07a-103fb60d2304.html",
-     "data": "2026-12-28T16:57:16+00:00"
-    },
-    {
-     "titolo": "Crisi climatica in Perù, dichiarata l'emergenza del sistema elettrico nazionale",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/crisi-climatica-in-peru-dichiarata-lemergenza-del-sistema-elettrico-nazionale_a94f87c4-0916-495f-ac26-e27d403e5648.html",
-     "data": "2026-12-28T15:55:17+00:00"
-    },
-    {
-     "titolo": "Trump, 'Rubio terrà colloqui con i leader cubani oggi e domani'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/28/trump-rubio-terra-colloqui-con-i-leader-cubani-oggi-e-domani_bbea40b4-d6a3-4890-9395-9f25bfb44528.html",
-     "data": "2026-12-28T15:46:38+00:00"
     }
    ]
   },
