@@ -1,65 +1,110 @@
 {
- "aggiornato": "2026-12-29T11:22:42.518217+00:00",
+ "aggiornato": "2026-12-29T18:57:32.716595+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
     {
-     "titolo": "Borsa: Milano riduce il rialzo (+0,1%), frenano Tim ed Enel",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-milano-riduce-il-rialzo-01-frenano-tim-ed-enel_0d8e3ce2-1847-4fa4-bacf-830287248ba4.html",
-     "data": "2026-12-29T11:02:46+00:00"
+     "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_b5fdf8f9-68f7-4a4b-8c15-387f64e9d51c.html",
+     "data": "2026-12-29T18:54:22+00:00"
     },
     {
-     "titolo": "Garavaglia si dimette da senatore, l'ok dell'Aula di Palazzo Madama",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/garavaglia-si-dimette-da-senatore-lok-dellaula-di-palazzo-madama_ab7e8d9f-2530-493d-a7aa-ff1885e7d9e2.html",
-     "data": "2026-12-29T10:03:14+00:00"
+     "titolo": "Prefetto Roma 'omicidio molto grave, droga piaga per la città'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/prefetto-roma-omicidio-molto-grave-droga-piaga-per-la-citta_3420125e-7f88-488b-9b6d-a53a57bc1932.html",
+     "data": "2026-12-29T18:23:47+00:00"
     },
     {
-     "titolo": "Borsa: Europa in cauto rialzo, future Usa in rosso, Milano +0,2%",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-europa-in-cauto-rialzo-future-usa-in-rosso-milano-02_9ddc2dab-c7f5-4723-8554-adf4ea51fef6.html",
-     "data": "2026-12-29T10:04:34+00:00"
+     "titolo": "Il gas in calo (-4%) a 64 euro al Megawattora",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_b5a9fdb5-aeb7-4c84-8903-82be5b428ac0.html",
+     "data": "2026-12-29T17:35:24+00:00"
     },
     {
-     "titolo": "Spari in periferia a Roma, un morto e un ferito",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_b5995f0f-2aa3-4cde-9e0d-e8d4ad4949ee.html",
-     "data": "2026-12-29T09:49:13+00:00"
+     "titolo": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a57dca99-bf11-496a-b6f9-d6a2d2d48994.html",
+     "data": "2026-12-29T17:09:42+00:00"
     },
     {
-     "titolo": "Cremlino, 'manteniamo il dialogo con gli Usa anche dopo l'attacco a Cuba'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/cremlino-manteniamo-il-dialogo-con-gli-usa-anche-dopo-lattacco-a-cuba_0fb1a40b-d77f-442e-ab65-eaee081c659f.html",
-     "data": "2026-12-29T09:36:01+00:00"
+     "titolo": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_d4f90a9b-4d4d-4e9e-b9b4-1dd85d3451a7.html",
+     "data": "2026-12-29T16:45:37+00:00"
     },
     {
-     "titolo": "La Cina esorta aziende a rafforzare cybersecurity dopo attacchi hacker con IA",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/la-cina-esorta-aziende-a-rafforzare-cybersecurity-dopo-attacchi-hacker-con-ia_0008b986-b003-4fdd-b9b3-9a07b1fe83e9.html",
-     "data": "2026-12-29T09:07:34+00:00"
+     "titolo": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_351e99e0-739d-4e2e-ab86-6cf9a5f776c8.html",
+     "data": "2026-12-29T16:45:58+00:00"
     },
     {
-     "titolo": "Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_ef395274-cd87-4d9e-8f80-99dc823b59c3.html",
-     "data": "2026-12-29T08:54:16+00:00"
+     "titolo": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_54eb5816-3e42-437e-b04b-b2cabacff53b.html",
+     "data": "2026-12-29T16:29:25+00:00"
     },
     {
-     "titolo": "Tajani, a Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_141fa731-180a-4560-b33c-1f0b57d8b8f2.html",
-     "data": "2026-12-29T08:50:26+00:00"
+     "titolo": "Ranucci ai pm, 'sondaggio su di me? Mai dato il via libera a Lavitola'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-sondaggio-su-di-me-mai-dato-il-via-libera-a-lavitola_fd5fcb1d-db5e-4ddd-90db-901f0341d8c7.html",
+     "data": "2026-12-29T15:58:46+00:00"
     },
     {
-     "titolo": "Miliband, Gb non può sostenere l'attacco degli Usa a Cuba",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_8ca26b1b-8827-4bda-ae17-fe6fbc6f1d8d.html",
-     "data": "2026-12-29T08:48:06+00:00"
+     "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_08db6a6e-15b3-4ab3-921e-de18eb766579.html",
+     "data": "2026-12-29T15:46:26+00:00"
     },
     {
-     "titolo": "Tajani, preoccupazioni Usa su Cuba trovino risposta nel rispetto del diritto",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c91b019d-1051-4c87-97a7-85f853de086c.html",
-     "data": "2026-12-29T08:47:11+00:00"
+     "titolo": "Guterres in Consiglio Onu, la forza del diritto prevalga sul diritto della forza",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/guterres-in-consiglio-onu-la-forza-del-diritto-prevalga-sul-diritto-della_e02e9aa7-b575-4bde-b192-71e3149d4939.html",
+     "data": "2026-12-29T15:25:42+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Befana Running a Sant'Eraclio di Foligno",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/befana-running-a-santeraclio-di-foligno_d95794d0-2f42-4f7c-948c-fe01cfd0659b.html",
+     "data": "2026-12-29T17:52:22+00:00"
+    },
+    {
+     "titolo": "Aggredisce i sanitari all'ospedale di Terni, arrestato",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/aggredisce-i-sanitari-allospedale-di-terni-arrestato_c2be9168-4018-4aff-9265-a50a749e9abe.html",
+     "data": "2026-12-29T16:13:21+00:00"
+    },
+    {
+     "titolo": "A Gualdo Tadino archeologia, ceramica, storia dell'emigrazione e arte contemporanea",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/a-gualdo-tadino-archeologia-ceramica-storia-dellemigrazione-e-arte-contemporanea_51bf0bd0-b2ec-4717-8889-ae8e04c80c17.html",
+     "data": "2026-12-29T16:13:18+00:00"
+    },
+    {
+     "titolo": "Lutto nella sanità orvietana, è morto il dottor Piunno",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/lutto-nella-sanita-orvietana-e-morto-il-dottor-piunno_99cb0516-28ee-499c-8e56-71b16b974872.html",
+     "data": "2026-12-29T14:04:21+00:00"
+    },
+    {
+     "titolo": "Nel 2026 attività in crescita e performance migliorate all'ospedale di Perugia",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/attivita-in-crescita-allospedale-di-perugia-il-bilancio-del-2026_4fd4e98a-09ea-49e0-8a8d-8282b43a67bc.html",
+     "data": "2026-12-29T17:26:01+00:00"
+    },
+    {
+     "titolo": "Lite tra vicini per musica ad alto volume, denunciate otto persone per rissa",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/lite-tra-vicini-per-musica-ad-alto-volume-denunciate-otto-persone_d4c64f52-595b-4a42-80d6-8cebf5497a9b.html",
+     "data": "2026-12-29T14:41:06+00:00"
+    },
+    {
+     "titolo": "Il videomapping dedicato a San Francesco illumina il Natale di Assisi",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/il-videomapping-dedicato-a-san-francesco-illumina-il-natale-di-assisi_5a6b4a44-9364-476d-8b57-868236ce377c.html",
+     "data": "2026-12-29T12:50:02+00:00"
+    },
+    {
+     "titolo": "Confcommercio, sui chironomidi al Trasimeno 'un passo importante per il territorio'",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/confcommercio-sui-chironomidi-al-trasimeno-un-passo-importante-per-il-territorio_d07c99af-6a5f-4ef1-b1b0-f705d3009078.html",
+     "data": "2026-12-29T12:23:32+00:00"
+    },
+    {
+     "titolo": "Gli auguri dei frati di Assisi fanno il pieno di visualizzazioni sul web",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/gli-auguri-dei-frati-di-assisi-fanno-il-pieno-di-visualizzazioni-sul-web_aa87d11e-0974-49ca-b8fa-9fa161acb3c6.html",
+     "data": "2026-12-29T13:06:43+00:00"
+    },
     {
      "titolo": "Anziana e badante morte, si fa strada l'ipotesi del duplice omicidio",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/29/anziana-e-badante-morte-si-fa-strada-lipotesi-del-duplice-omicidio_9143e671-33a5-4875-a14a-4a5caf09353c.html",
@@ -74,51 +119,6 @@
      "titolo": "Anziana morta con badante, aveva cuscino sul volto",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_52c18fcd-eae3-4e08-b1cd-dd7b1861eb26.html",
      "data": "2026-12-28T20:08:08+00:00"
-    },
-    {
-     "titolo": "In indagini su donne morte in Umbria elementi rafforzano omicidio-suicidio",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/in-indagini-su-donne-morte-in-umbria-elementi-rafforzano-omicidio-suicidio_6bee95f3-54a7-4ee7-8895-441c30d28fa0.html",
-     "data": "2026-12-28T18:39:55+00:00"
-    },
-    {
-     "titolo": "Anziana e badante trovate morte in casa, tra ipotesi omicidio-suicidio",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/anziana-e-badante-trovate-morte-in-casa-tra-ipotesi-omicidio-suicidio_50bc0da6-8b3b-48d1-ac91-89fbb35584c1.html",
-     "data": "2026-12-28T18:37:43+00:00"
-    },
-    {
-     "titolo": "Bilancio 'complessivamente positivo' per il commercio umbro a Natale",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/bilancio-complessivamente-positivo-per-il-commercio-umbro-a-natale_50ad697a-9b8f-4844-bc49-378ef28d8e96.html",
-     "data": "2026-12-28T16:58:35+00:00"
-    },
-    {
-     "titolo": "A Orvieto stop ai fuochi d'artificio in piazza Duomo la notte di capodanno",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/a-orvieto-stop-ai-fuochi-dartificio-in-piazza-duomo-la-notte-di-capodanno_a95c4dbe-3aaf-40fe-b125-9da0cb116dc8.html",
-     "data": "2026-12-28T15:41:08+00:00"
-    },
-    {
-     "titolo": "Capogruppo M5s Umbria, 'Cuba è una superpotenza dell'umanità'",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/capogruppo-m5s-umbria-cuba-e-una-superpotenza-dellumanita_5243948f-ca7f-41ba-9c6c-aa2d90ecd60e.html",
-     "data": "2026-12-28T15:41:40+00:00"
-    },
-    {
-     "titolo": "Avs, i Comuni dell'Umbria si attivino per l'obiezione di coscienza",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/avs-i-comuni-dellumbria-si-attivino-per-lobiezione-di-coscienza_8768c56d-d674-4861-a20c-7df41ad16d55.html",
-     "data": "2026-12-28T15:08:57+00:00"
-    },
-    {
-     "titolo": "A Massa Martana in scena 'I sandali di Elisa Claps'",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/a-massa-martana-in-scena-i-sandali-di-elisa-claps_ae491f92-f0ac-4b60-a953-57e8cdd7db93.html",
-     "data": "2026-12-28T14:49:49+00:00"
-    },
-    {
-     "titolo": "Digitalizzati gli archivi della Provincia di Terni",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/digitalizzati-gli-archivi-della-provincia-di-terni_fdf8460d-7a86-4904-8c6d-284c1c87cf5e.html",
-     "data": "2026-12-28T14:40:31+00:00"
-    },
-    {
-     "titolo": "Scuole e strade al centro dell'attività della Provincia di Perugia nel 2026",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/scuole-e-strade-al-centro-dellattivita-della-provincia-di-perugia-nel-2026_4c567a54-3f34-4513-9322-5bfef6fe695b.html",
-     "data": "2026-12-28T12:26:14+00:00"
     }
    ]
   },
@@ -126,70 +126,100 @@
    "nome": "Cronaca",
    "voci": [
     {
-     "titolo": "Anziana e badante morte, si fa strada l'ipotesi del duplice omicidio",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/anziana-e-badante-morte-si-fa-strada-lipotesi-del-duplice-omicidio_633d6497-c402-41c6-8f6a-00f4269c5827.html",
-     "data": "2026-12-29T11:05:37+00:00"
+     "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_5d53d73a-18b6-456e-9276-3ddaf70a6a3f.html",
+     "data": "2026-12-29T18:54:22+00:00"
     },
     {
-     "titolo": "Morte avvelenate, polemiche per lo spettacolo nel giorno dell'anniversario",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/morte-avvelenate-polemiche-per-spettacolo-nel-giorno-dellanniversario_b1ba75c0-5faa-406c-a63c-3ac340d396af.html",
-     "data": "2026-12-29T10:24:37+00:00"
+     "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_3a636a45-87ad-4597-8825-d85278fdbe6e.html",
+     "data": "2026-12-29T18:51:10+00:00"
     },
     {
-     "titolo": "Spari in periferia a Roma, un morto e un ferito",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_3aa7775d-89b4-4734-977b-7bed40330323.html",
-     "data": "2026-12-29T09:49:13+00:00"
+     "titolo": "Prefetto Roma 'omicidio molto grave, droga piaga per la città'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/prefetto-roma-omicidio-molto-grave-droga-piaga-per-la-citta_b864f718-5176-4359-b35f-0a03a2803c9b.html",
+     "data": "2026-12-29T18:23:45+00:00"
     },
     {
-     "titolo": "Spari in periferia a Roma, un morto e un ferito",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_4a3f4384-22d5-41c8-854f-d400fbb46e65.html",
-     "data": "2026-12-29T11:03:24+00:00"
+     "titolo": "Cicciobello contro Bimbobello, guerra dei bambolotti in tribunale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/cicciobello-contro-bimbobello-guerra-dei-bambolotti-in-tribunale_cbee3c09-d6be-4503-a800-cf0afda786f1.html",
+     "data": "2026-12-29T17:53:26+00:00"
     },
     {
-     "titolo": "Incidente tra più veicoli nel Padovano, una donna morta e tre feriti",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/incidente-tra-piu-veicoli-nel-padovano-una-donna-morta-e-tre_4c71a251-0806-4d6a-b86d-277c1a189fb0.html",
-     "data": "2026-12-29T09:06:37+00:00"
+     "titolo": "Carabinieri nelle campagne del Milanese, esche avvelenate uccidevano fauna",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/carabinieri-nelle-campagne-del-milanese-esche-avvelenate-uccidevano-fauna_8c360d7a-2330-4ec7-aab6-091c8f4186f5.html",
+     "data": "2026-12-29T17:32:37+00:00"
     },
     {
-     "titolo": "Donna muore forse per sospetto guasto in sala operatoria, 5 indagati a Venezia",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/donna-muore-forse-per-sospetto-guasto-in-sala-operatoria-5-indagati-a-venezia_1d4c0143-b432-4753-ab30-63473b8fc12b.html",
-     "data": "2026-12-29T08:42:14+00:00"
+     "titolo": "Cicciobello contro Bimbobello, la guerra dei bambolotti finisce in tribunale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/cicciobello-contro-bimbobello-la-guerra-dei-bambolotti-finidce-in-tribunale_1a364edf-9689-4586-8c2f-da17a9450688.html",
+     "data": "2026-12-29T18:20:59+00:00"
     },
     {
-     "titolo": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_b08d2bbf-bb7a-489c-b88c-d00e97323d0d.html",
-     "data": "2026-12-29T05:46:30+00:00"
+     "titolo": "Escursionista precipita in un canalone e muore nel Bresciano",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/escursionista-precipita-in-un-canalone-e-muore-nel-bresciano_802c17fb-b0a8-4a19-b9c9-7194ae67adf9.html",
+     "data": "2026-12-29T16:58:40+00:00"
     },
     {
-     "titolo": "Un'anziana e la badante morte in casa, la 90enne aveva cuscino sul volto",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/unanziana-e-la-badante-trovate-morte-in-casa-tra-le-ipotesi-lomicidio-suicidio_d95ae3cb-c193-4dce-ab3e-6490cfa4a5b3.html",
-     "data": "2026-12-28T20:31:03+00:00"
+     "titolo": "Definì Padre Pio 'truffatore', dopo le polemiche la consigliera Pd si scusa",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/defini-padre-pio-truffatore-dopo-le-polemiche-la-consigliera-pd-si-scusa_4d38c3ac-2975-4ad6-b222-ef9c8a674331.html",
+     "data": "2026-12-29T17:12:53+00:00"
     },
     {
-     "titolo": "Anziana morta con badante, aveva cuscino sul volto",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_53fe0f75-9467-43b4-9244-8a8ec7910e68.html",
-     "data": "2026-12-28T19:40:00+00:00"
+     "titolo": "Escursionista scivola sul sentiero davanti alla moglie e muore",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/escursionista-scivola-sul-sentiero-davanti-alla-moglie-e-muore_6e669b39-1851-4aa4-af35-ffb8a840ca18.html",
+     "data": "2026-12-29T16:41:31+00:00"
     },
     {
-     "titolo": "Attirò il marito in Italia e lo torturò, arrestata ed estradata in Germania",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/attiro-il-marito-in-italia-e-lo-torturo-arrestata-ed-estradata-in-germania_aa8fad56-c6e2-4541-8570-a00090cd8bf4.html",
-     "data": "2026-12-28T18:00:50+00:00"
+     "titolo": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_0f3cbf8f-1b26-4525-8bd1-662eefa968f2.html",
+     "data": "2026-12-29T16:29:23+00:00"
     },
     {
-     "titolo": "Mobilitazioni in tutta Italia per Cuba. 'Yankee go home'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/le-piazze-italiane-si-mobilitano-per-cuba.-tensioni-a-firenze-contestata-la-delegazione-pd_21be016d-9556-4165-a012-729748968bf2.html",
-     "data": "2026-12-28T19:50:37+00:00"
+     "titolo": "Ranucci ai pm: 'Lavitola mi disse che Salvini mi faceva spiare'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
+     "data": "2026-12-29T16:24:37+00:00"
     },
     {
-     "titolo": "#AccadeOggi",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html",
-     "data": "2026-12-28T17:47:55+00:00"
+     "titolo": "Si lancia con mini-paracadute dalla Torre di Pisa e atterra incolume",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/si-lancia-con-mini-paracadute-dalla-torre-di-pisa-e-atterra-incolume_7cfff16b-be35-40cd-ad5e-7e402532dfec.html",
+     "data": "2026-12-29T16:20:37+00:00"
     }
    ]
   },
   "politica": {
    "nome": "Politica",
    "voci": [
+    {
+     "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
+     "data": "2026-12-29T17:55:26+00:00"
+    },
+    {
+     "titolo": "Valditara: 'Gli studenti segnalino i prof che fanno propaganda'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/valditara-gli-studenti-segnalino-i-prof-che-fanno-propaganda_53f2cb4f-9a72-456c-8f37-7a74c85047f3.html",
+     "data": "2026-12-29T18:14:15+00:00"
+    },
+    {
+     "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_fd610836-e818-407e-ae46-c53c88acbf99.html",
+     "data": "2026-12-29T15:46:34+00:00"
+    },
+    {
+     "titolo": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_510d2be0-2ea7-472b-b170-2b99baaf8c04.html",
+     "data": "2026-12-29T14:24:47+00:00"
+    },
+    {
+     "titolo": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+     "data": "2026-12-29T17:50:50+00:00"
+    },
+    {
+     "titolo": "Cuba, Salvini: 'Le armi non siano la soluzione, l'attacco resti un caso isolato'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/cuba-salvini-le-armi-non-siano-la-soluzione-lattacco-resti-un-caso-isolato_3094071e-00eb-4e3a-8d28-c65777b036cf.html",
+     "data": "2026-12-29T14:44:32+00:00"
+    },
     {
      "titolo": "In aula al Senato il dibattito sulla manovra, oggi la fiducia",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/in-aula-al-senato-il-dibattito-sulla-manovra-oggi-la-fiducia_cd7eed74-3db6-4304-8962-b8f11412c5f0.html",
@@ -203,12 +233,12 @@
     {
      "titolo": "L'Aula del Senato approva le dimissioni di Garavaglia e Giusy Versace",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/laula-del-senato-approva-le-dimissioni-di-garavaglia-e-giusy-versace_781fc392-9a9b-4f35-84a0-ce3980c3fe00.html",
-     "data": "2026-12-29T10:00:11+00:00"
+     "data": "2026-12-29T15:39:05+00:00"
     },
     {
-     "titolo": "Tajani: 'A Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza'",
+     "titolo": "Il governo non strappa con Trump, l'opposizione insorge. Tajani: 'Nessuna criticità per gli italiani a Cuba'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html",
-     "data": "2026-12-29T09:14:04+00:00"
+     "data": "2026-12-29T18:02:46+00:00"
     },
     {
      "titolo": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
@@ -219,36 +249,6 @@
      "titolo": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
      "data": "2026-12-28T20:51:47+00:00"
-    },
-    {
-     "titolo": "Palazzo Chigi: 'Evitare l'escalation a Cuba'. Seicento gli italiani sull'isola, 'la loro sicurezza priorità assoluta'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-evitare-lescalation-a-cuba.-seicento-gli-italiani-sullisola-la-loro_c7652dba-7837-4c32-802e-f72513026926.html",
-     "data": "2026-12-29T08:45:18+00:00"
-    },
-    {
-     "titolo": "Oltre mille persone in piazza a Padova per il presidio di solidarietà a Cuba",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/oltre-mille-persone-in-piazza-a-padova-per-il-presidio-di-solidarieta-a-cuba_eab83bb7-9027-4daf-afaa-6b2591a309ff.html",
-     "data": "2026-12-28T19:26:48+00:00"
-    },
-    {
-     "titolo": "Al presidio per Cuba a Firenze contestata la delegazione del Pd",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/al-presidio-per-cuba-a-firenze-contestata-la-delegazione-del-pd_c26d07f7-d346-4070-8bdf-fc147e7eff54.html",
-     "data": "2026-12-28T18:58:28+00:00"
-    },
-    {
-     "titolo": "Il campo largo chiede una condanna chiara su Cuba ma resta il nodo di Kiev",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/il-campo-largo-chiede-una-condanna-chiara-su-cuba-ma-resta-il-nodo-di-kiev_b6a822a9-c296-44e1-a302-5b6f51b63a40.html",
-     "data": "2026-12-28T19:07:49+00:00"
-    },
-    {
-     "titolo": "P. Chigi, Meloni in contatto con Tajani, sicurezza italiani a Cuba priorità assoluta",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-meloni-in-contatto-con-tajani-sicurezza-italiani-a-cuba-priorita-assoluta_9ebb9dc5-0998-47eb-8075-a2c1b82df8ae.html",
-     "data": "2026-12-28T14:40:32+00:00"
-    },
-    {
-     "titolo": "P. Chigi, per Cuba si rispetti il diritto internazionale, evitare l'escalation",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/p.-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_fc136838-97e1-41fc-b984-8dc78e6e9d58.html",
-     "data": "2026-12-28T14:33:09+00:00"
     }
    ]
   },
@@ -256,70 +256,115 @@
    "nome": "Economia",
    "voci": [
     {
-     "titolo": "La holding di Alwaleed vende partecipazioni globali per 2 miliardi dollari",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/la-holding-di-alwaleed-vende-partecipazioni-globali-per-2-miliardi-dollari_98c14860-5745-4fc3-8619-9de133e991b6.html",
-     "data": "2026-12-29T11:21:51+00:00"
+     "titolo": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html",
+     "data": "2026-12-29T17:53:08+00:00"
     },
     {
-     "titolo": "Borsa: Milano riduce il rialzo (+0,1%), frenano Tim ed Enel",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-riduce-il-rialzo-01-frenano-tim-ed-enel_07ea2d17-67da-48ac-bf1c-484e753376be.html",
-     "data": "2026-12-29T11:02:46+00:00"
+     "titolo": "Borsa: Milano tiene con l'Europa in attesa dei verbali della Fed",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-tiene-con-leuropa-in-attesa-dei-verbali-della-fed_fd8d2b86-9b14-4d05-bc95-e4d81bb17914.html",
+     "data": "2026-12-29T17:51:33+00:00"
     },
     {
-     "titolo": "Inps, da 4 gennaio domande assegno ordinario invalidità precompilate",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/inps-da-4-gennaio-domande-assegno-ordinario-invalidita-precompilate_72555701-dc88-47c6-88e1-c28746427417.html",
-     "data": "2026-12-29T10:49:21+00:00"
+     "titolo": "Il gas in calo (-4%) a 64 euro al Megawattora",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_7b632ed8-4527-473e-b8a2-978275248074.html",
+     "data": "2026-12-29T17:35:24+00:00"
     },
     {
-     "titolo": "Borsa: Europa in cauto rialzo, future Usa in rosso, Milano +0,2%",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-europa-in-cauto-rialzo-future-usa-in-rosso-milano-02_f7f1f29a-c952-43b7-805a-24d20d6e6600.html",
-     "data": "2026-12-29T10:04:31+00:00"
+     "titolo": "Mazzi esulta per il turismo, 'investimenti e gestione flussi'",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mazzi-esulta-per-il-turismo-investimenti-e-gestione-flussi_13d086e9-2c1e-4b3c-888c-67c7eeb35892.html",
+     "data": "2026-12-29T17:26:42+00:00"
     },
     {
-     "titolo": "Confcooperative, spesa cenoni vale 2,75 miliardi",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/confcooperative-spesa-cenoni-vale-275-miliardi_8719de64-faa6-449c-97ac-78f64988e654.html",
-     "data": "2026-12-29T09:58:35+00:00"
+     "titolo": "Lo spread tra Btp e Bund chiude in marginale crescita a 107 punti base",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html",
+     "data": "2026-12-29T17:09:42+00:00"
     },
     {
-     "titolo": "Per il cenone di Capodanno la spesa media a famiglia è di 93 euro",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/per-il-cenone-di-capodanno-la-spesa-media-a-famiglia-e-di-93-euro_6f14d800-2fc1-4cef-96c2-c245c777ea43.html",
-     "data": "2026-12-29T10:21:52+00:00"
+     "titolo": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html",
+     "data": "2026-12-29T17:12:42+00:00"
     },
     {
-     "titolo": "Mimit, da inizio legislatura 50 accordi e oltre 18.900 posti di lavoro tutelati",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-da-inizio-legislatura-50-accordi-e-oltre-18.900-posti-di-lavoro-tutelati_2f902623-be87-4b8a-94fb-080192b1c040.html",
-     "data": "2026-12-29T08:42:27+00:00"
+     "titolo": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html",
+     "data": "2026-12-29T16:45:37+00:00"
     },
     {
-     "titolo": "Mimit, prezzi carburanti in lieve calo, benzina self a 1,864 euro",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/mimit-prezzi-carburanti-in-lieve-calo-benzina-self-a-1864-euro_f31e7ef9-7cda-4fcf-a878-7aba92c71b23.html",
-     "data": "2026-12-29T08:34:40+00:00"
+     "titolo": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html",
+     "data": "2026-12-29T16:45:58+00:00"
     },
     {
-     "titolo": "Borsa: Milano consolida il rialzo (+0,4%) con Technoprobe e Fincantieri",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-consolida-il-rialzo-04-con-technoprobe-e-fincantieri_81d42fa4-ef88-4b76-817a-9478567b1369.html",
-     "data": "2026-12-29T08:54:18+00:00"
+     "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_68bb8fcd-b329-4e50-8b59-4cfd018d22e8.html",
+     "data": "2026-12-29T15:46:45+00:00"
     },
     {
-     "titolo": "Antitrust, multa da 218 milioni a produttori di cavi in rame e Anie-Aice",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/antitrust-multa-da-218-milioni-a-produttori-di-cavi-in-rame-e-anie-aice_2594e358-f579-4ebc-a2cf-6cac5b2fa508.html",
-     "data": "2026-12-29T08:52:27+00:00"
+     "titolo": "Borsa: Milano piatta con l'Europa dopo l'avvio di Wall street",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-piatta-con-leuropa-dopo-lavvio-di-wall-street_2456ebcd-781f-465a-bd2d-18e9dba8c479.html",
+     "data": "2026-12-29T14:59:13+00:00"
     },
     {
-     "titolo": "Antitrust, multa da 218 milioni a produttori di cavi in rame e Anie-Aice",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/antitrust-multa-da-218-milioni-a-produttori-di-cavi-in-rame-e-anie-aice_4f0e8a0f-92fd-4d79-8733-6a10db6d5540.html",
-     "data": "2026-12-29T08:13:07+00:00"
+     "titolo": "Salvini, c'è l'impegno di Meloni a non inviare armi a Kiev entro fine legislatura",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/salvini-ce-limpegno-di-meloni-a-non-inviare-armi-a-kiev-entro-fine-legislatura_ca250218-84e1-4b1c-89fc-eb93178a4365.html",
+     "data": "2026-12-29T14:28:57+00:00"
     },
     {
-     "titolo": "Borsa: Europa cauta in apertura, Parigi +0,02%, Londra +0,29%",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-europa-cauta-in-apertura-parigi-002-londra-029_4616609f-6f28-43e0-a191-41e91e4dd222.html",
-     "data": "2026-12-29T08:12:01+00:00"
+     "titolo": "Giorgetti scherza al bancomat del Senato, 'meglio tenere del contante'",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/giorgetti-scherza-al-bancomat-del-senato-meglio-tenere-del-contante_796e5602-0eb5-401d-b484-6c23bfcebe71.html",
+     "data": "2026-12-29T14:24:54+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/milei-vende-la-cittadinanza-argentina-per-500-mila-dollari-o-un-milione-in-bond_fb466add-1697-4dec-bcf3-61a0e3bc243f.html",
+     "data": "2026-12-29T17:13:02+00:00"
+    },
+    {
+     "titolo": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html",
+     "data": "2026-12-29T16:41:47+00:00"
+    },
+    {
+     "titolo": "Fissato per il 12 e 13 gennaio il voto di fiducia per Feijoo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/fissato-per-il-12-e-13-gennaio-il-voto-di-fiducia-per-feijoo_13306735-5fe1-41bc-8bf2-9bd48c3993e1.html",
+     "data": "2026-12-29T16:14:58+00:00"
+    },
+    {
+     "titolo": "Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html",
+     "data": "2026-12-29T15:26:31+00:00"
+    },
+    {
+     "titolo": "Feijoo, 'ho accettato dal re l'incarico di formare il nuovo governo",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_9e1f99d4-c505-48cb-a636-789533b66d0a.html",
+     "data": "2026-12-29T14:28:56+00:00"
+    },
+    {
+     "titolo": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
+     "data": "2026-12-29T15:26:41+00:00"
+    },
+    {
+     "titolo": "Il Venezuela vara la riforma fiscale, eliminati cinque contributi",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/il-venezuela-vara-la-riforma-fiscale-eliminati-cinque-contributi_802f9ad2-6ebe-4052-83b1-289a34e90bbe.html",
+     "data": "2026-12-29T14:13:47+00:00"
+    },
+    {
+     "titolo": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_7db70247-b5d2-4ea4-8831-b539304ce22a.html",
+     "data": "2026-12-29T12:04:59+00:00"
+    },
+    {
+     "titolo": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_f8af6840-4b23-4e79-a428-655720407d1a.html",
+     "data": "2026-12-29T12:05:00+00:00"
+    },
     {
      "titolo": "L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html",
@@ -334,51 +379,6 @@
      "titolo": "Saddam Haftar promette di lavorare per la riunificazione della Libia",
      "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/saddam-haftar-promette-di-lavorare-per-la-riunificazione-della-libia_3e7e951c-161c-43fd-aac4-a4f1c618d38f.html",
      "data": "2026-12-29T10:05:49+00:00"
-    },
-    {
-     "titolo": "Cremlino, 'manteniamo il dialogo con gli Usa anche dopo l'attacco a Cuba'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/cremlino-manteniamo-il-dialogo-con-gli-usa-anche-dopo-lattacco-a-cuba_7b2b0747-9adb-4dd6-8c6a-647731e8607d.html",
-     "data": "2026-12-29T09:36:16+00:00"
-    },
-    {
-     "titolo": "Residenti cubani, 'costretti a partecipare alla protesta anti-Usa'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/residenti-cubani-costretti-a-partecipare-alla-protesta-anti-usa_f3043a6e-846e-44cc-8b18-9f95c52e7ba4.html",
-     "data": "2026-12-29T09:29:27+00:00"
-    },
-    {
-     "titolo": "Tajani, 'popolo cubano vive repressione, colpito da chi sorvola su colpe del regime'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-popolo-cubano-vive-repressione-colpito-da-chi-sorvola-su-colpe-del_3a22439b-9db6-4646-bf90-ec8ceae5ea3f.html",
-     "data": "2026-12-29T09:36:55+00:00"
-    },
-    {
-     "titolo": "Tajani, a Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_a3f9e81d-6b38-466f-b316-5f18efe2decc.html",
-     "data": "2026-12-29T09:37:01+00:00"
-    },
-    {
-     "titolo": "Miliband, Gb non può sostenere l'attacco degli Usa a Cuba",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/miliband-gb-non-puo-sostenere-lattacco-degli-usa-a-cuba_b198079c-3a83-487d-9cf0-207860c05ac0.html",
-     "data": "2026-12-29T09:36:41+00:00"
-    },
-    {
-     "titolo": "Tajani, preoccupazioni Usa su Cuba trovino risposta nel rispetto del diritto",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/tajani-preoccupazioni-usa-su-cuba-trovino-risposta-nel-rispetto-del-diritto_c69e40d9-50cc-4d09-b94e-9f791b223ab3.html",
-     "data": "2026-12-29T09:37:09+00:00"
-    },
-    {
-     "titolo": "Cina, 'l'attacco a Cuba mette a rischio pace nei Caraibi e in tutta America Latina'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/cina-lattacco-a-cuba-mette-a-rischio-pace-nei-caraibi-e-in-tutta-america_a3ec2e39-eeed-475b-a802-7ebaa8b65018.html",
-     "data": "2026-12-29T08:07:39+00:00"
-    },
-    {
-     "titolo": "Australia, 'non sosteniamo l'escalation a Cuba e non vogliamo un'altra guerra'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/australia-non-sosteniamo-lescalation-a-cuba-e-non-vogliamo-unaltra-guerra_8d0ccce2-a684-4e67-b164-8494a0825349.html",
-     "data": "2026-12-29T06:58:44+00:00"
-    },
-    {
-     "titolo": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html",
-     "data": "2026-12-29T04:55:04+00:00"
     }
    ]
   },
@@ -451,64 +451,64 @@
    "nome": "Sport",
    "voci": [
     {
-     "titolo": "13 anni fa l'incidente a Schumacher, Corinna: 'Ci manca ogni giorno ma ora proteggiamo noi lui'",
-     "link": "https://www.ansa.it/sito/notizie/sport/f1/2026/12/29/13-anni-fa-lincidente-a-schumacher-corinna-ci-manca-ogni-giorno-ma-ora-proteggiamo-noi_5c07d431-e960-458c-8b29-1ca025139e1d.html",
-     "data": "2026-12-29T11:01:04+00:00"
+     "titolo": "Capodanno: al via la 15/a edizione della Atleticom We Run Rome",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/capodanno-al-via-la-15a-edizione-della-atleticom-we-run-rome_d0cd504b-cf6b-4442-b43a-956102563254.html",
+     "data": "2026-12-29T18:38:09+00:00"
     },
     {
-     "titolo": "Nba: Allen abbandona le sue Converse, ma Boston batte Cleveland e fa 12 di seguito",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/nba-allen-abbandona-le-sue-converse-ma-boston-batte-cleveland-e-fa-12-di-seguito_6b4d2115-1680-499d-b0f7-fc3ad1569170.html",
-     "data": "2026-12-29T09:03:54+00:00"
+     "titolo": "Serie A: Messias si ferma per un problema al polpaccio, salta Cagliari",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-messias-si-ferma-per-un-problema-al-polpaccio-salta-cagliari_3381c44b-c416-41dc-890b-fe66e28986d6.html",
+     "data": "2026-12-29T18:37:48+00:00"
     },
     {
-     "titolo": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
-     "data": "2026-12-28T20:30:10+00:00"
+     "titolo": "Tennis: sfida a Djokovic, Musetti a Riad insegue la rivincita e una racchetta d'oro",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/tennis-sfida-a-djokovic-musetti-a-riad-insegue-la-rivincita-e-una-racchetta-doro_6552af35-d99c-445b-84f1-eb6926efca53.html",
+     "data": "2026-12-29T18:20:07+00:00"
     },
     {
-     "titolo": ">>>ANSA/ A Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/ansa-a-mbappe-il-globe-soccer-award-2026-cr7-il-migliore-di-sempre_5584ea24-e88d-472b-8d1c-0aaa9c1f7a2f.html",
-     "data": "2026-12-28T19:43:51+00:00"
+     "titolo": "Calcio, De La Fuente e la fede nella vittoria: 'Mai creduto nella parola fortuna'",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/calcio-de-la-fuente-e-la-fede-nella-vittoria-mai-creduto-nella-parola-fortuna_2faf2535-deaa-4c63-ad3b-fa6ddcaaad76.html",
+     "data": "2026-12-29T16:47:22+00:00"
     },
     {
-     "titolo": "Mercato: il Napoli su Mastantuono. Il Psg tenta la Juve, 100 milioni per Yildiz",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/28/mercato-il-napoli-su-mastantuono.-il-psg-tenta-la-juve-100-milioni-per-yildiz_45bed1d4-9f45-4ae1-8d59-bfe585e8ce60.html",
-     "data": "2026-12-29T08:26:53+00:00"
+     "titolo": "Pogba denuncia il razzismo in Italia, 'mi hanno detto di tornare in Africa'",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/pogba-denuncia-il-razzismo-in-italia-mi-hanno-detto-di-tornare-in-africa_f8178d03-f095-4726-ad29-312485d606ac.html",
+     "data": "2026-12-29T16:05:23+00:00"
     },
     {
-     "titolo": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
-     "data": "2026-12-28T20:33:58+00:00"
+     "titolo": "Sci: rivelazione Anna Trocker, figlia d'arte che scia con le streghe di Sciliar",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/sci-rivelazione-anna-trocker-figlia-darte-che-scia-con-streghe_4b68fb09-09f3-444a-8ac5-b2d7301bd8c7.html",
+     "data": "2026-12-29T16:17:03+00:00"
     },
     {
-     "titolo": "Tennis: Six Kings Slam, Musetti batte Alcaraz ed é in finale",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-musetti-batte-alcaraz-ed-e-in-finale_dc489a91-51a9-407d-ac96-38c1ed0dc62a.html",
-     "data": "2026-12-28T18:29:08+00:00"
+     "titolo": "Kimi, Sara e gli altri, la gioventù dorata del 2026",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/kimi-sara-e-gli-altri-la-gioventu-dorata-del-2026_cab978b6-92a4-442f-9298-2c1164f558b6.html",
+     "data": "2026-12-29T16:02:49+00:00"
     },
     {
-     "titolo": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
-     "data": "2026-12-28T19:48:32+00:00"
+     "titolo": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone_ac2710f5-e53e-4e7a-9109-0ec5bfdc46cd.html",
+     "data": "2026-12-29T14:23:05+00:00"
     },
     {
-     "titolo": "Serie A: la Lazio si rituffa nel campionato, dopo la festa tifosi alla finestra",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/28/serie-a-la-lazio-si-rituffa-nel-campionato-dopo-la-festa-tifosi-alla-finestra_bb5dd90f-3e0a-401c-95e8-5ed8becb4c4c.html",
-     "data": "2026-12-29T08:25:54+00:00"
+     "titolo": "Serie B: Fabio Liverani nuovo tecnico del Vicenza",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-fabio-liverani-nuovo-tecnico-del-vicenza_7d491830-bc96-40c1-9cd7-619b4cf098fe.html",
+     "data": "2026-12-29T14:00:09+00:00"
     },
     {
-     "titolo": "La Juventus recupera Yildiz, si è allenato con i compagni",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/la-juventus-recupera-yildiz-si-e-allenato-con-i-compagni_66d18767-ed59-4262-b0c8-8deadec05960.html",
-     "data": "2026-12-28T18:08:58+00:00"
+     "titolo": "Non solo campioni, i dieci oggetti da ricordare del 2026",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/non-solo-campioni-i-dieci-oggetti-da-ricordare-del-2026_1f0855f5-ae94-4325-ba2e-bc8ee83496da.html",
+     "data": "2026-12-29T16:01:52+00:00"
     },
     {
-     "titolo": "Mondiale freccette: fenomeno Greaves, la 22enne punta a un 'incredibile' quarto di finale",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/28/mondiale-freccette-fenomeno-greaves-la-22enne-punta-a-incredibile-quarto-di-finale_2b02b08c-3834-4165-afe2-a3fd093fd1f2.html",
-     "data": "2026-12-28T18:10:29+00:00"
+     "titolo": "Ghiaccio al Colosseo, oltre 35mila presenze tra pattinaggio e curling",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/ghiaccio-al-colosseo-oltre-35mila-presenze-tra-pattinaggio-e-curling_bae2a667-5299-4ba4-b66d-3542255d29f4.html",
+     "data": "2026-12-29T13:39:18+00:00"
     },
     {
-     "titolo": "Calcio: il Cagliari in cerca di una punta, in pole Vitinha e Bonazzoli",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-il-cagliari-in-cerca-di-una-punta-in-pole-vitinha-e-bonazzoli_df3cdb89-7af4-483e-b9db-9261dcd78532.html",
-     "data": "2026-12-28T15:45:09+00:00"
+     "titolo": "Calcio: offese a Inzaghi e Palermo, procura Figc apre indagine su Izzo",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-offese-a-inzaghi-e-palermo-procura-fic-apre-indagine-su-izzo_489a8459-9a18-4089-9a58-e121616cedd2.html",
+     "data": "2026-12-29T13:26:00+00:00"
     }
    ]
   }
