@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-30T00:01:29.111626+00:00",
+ "aggiornato": "2026-12-30T06:54:22.693897+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_a4649a70-e309-434c-9a09-90e9e6d6ce2a.html",
+     "data": "2026-12-30T04:01:16+00:00"
+    },
+    {
+     "titolo": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_febff148-379b-49c1-9501-61071b8cd369.html",
+     "data": "2026-12-30T02:26:32+00:00"
+    },
+    {
+     "titolo": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_9e6b3eba-299f-4bb0-8438-04b78163086d.html",
+     "data": "2026-12-30T00:45:40+00:00"
+    },
     {
      "titolo": "Gli Usa riaprono alle compagnie americane lo spazio aereo su Cuba",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html",
@@ -39,21 +54,6 @@
      "titolo": "Borsa: l'Europa conclude cauta, Francoforte +0,2%",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_351e99e0-739d-4e2e-ab86-6cf9a5f776c8.html",
      "data": "2026-12-29T16:45:58+00:00"
-    },
-    {
-     "titolo": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_54eb5816-3e42-437e-b04b-b2cabacff53b.html",
-     "data": "2026-12-29T16:29:25+00:00"
-    },
-    {
-     "titolo": "Ranucci ai pm, 'sondaggio su di me? Mai dato il via libera a Lavitola'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-sondaggio-su-di-me-mai-dato-il-via-libera-a-lavitola_fd5fcb1d-db5e-4ddd-90db-901f0341d8c7.html",
-     "data": "2026-12-29T15:58:46+00:00"
-    },
-    {
-     "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_08db6a6e-15b3-4ab3-921e-de18eb766579.html",
-     "data": "2026-12-29T15:46:26+00:00"
     }
    ]
   },
@@ -138,7 +138,7 @@
     {
      "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html",
-     "data": "2026-12-29T22:56:11+00:00"
+     "data": "2026-12-30T06:49:27+00:00"
     },
     {
      "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
@@ -251,6 +251,11 @@
    "nome": "Economia",
    "voci": [
     {
+     "titolo": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_0189de46-0c10-4368-98b4-729beab2fe95.html",
+     "data": "2026-12-30T00:45:40+00:00"
+    },
+    {
      "titolo": "Nuovo assetto azionario del Polo strategico nazionale per innovazione digitale Pa",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/nuovo-assetto-azionario-del-polo-strategico-nazionale-per-innovazione-digitale_f16dd31f-a32a-4db8-bd78-05577cd6ea41.html",
      "data": "2026-12-29T17:53:08+00:00"
@@ -304,17 +309,42 @@
      "titolo": "Salvini, c'è l'impegno di Meloni a non inviare armi a Kiev entro fine legislatura",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/salvini-ce-limpegno-di-meloni-a-non-inviare-armi-a-kiev-entro-fine-legislatura_ca250218-84e1-4b1c-89fc-eb93178a4365.html",
      "data": "2026-12-29T14:28:57+00:00"
-    },
-    {
-     "titolo": "Giorgetti scherza al bancomat del Senato, 'meglio tenere del contante'",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/giorgetti-scherza-al-bancomat-del-senato-meglio-tenere-del-contante_796e5602-0eb5-401d-b484-6c23bfcebe71.html",
-     "data": "2026-12-29T14:24:54+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
+     "data": "2026-12-30T04:01:18+00:00"
+    },
+    {
+     "titolo": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_a8832a39-650e-4827-b72c-1d7962fc6273.html",
+     "data": "2026-12-30T02:26:48+00:00"
+    },
+    {
+     "titolo": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_fe9e8f55-64b1-4c77-bca4-71d3451e49fe.html",
+     "data": "2026-12-30T02:26:48+00:00"
+    },
+    {
+     "titolo": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/lula-telefona-a-diaz-canel-ed-esprime-solidarieta-a-cuba-dopo-lattacco-usa_59cf65c0-64ae-4fe2-ae5f-17c158469d89.html",
+     "data": "2026-12-30T01:32:02+00:00"
+    },
+    {
+     "titolo": "Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/sheinbaum-non-andra-allinsediamento-di-lula-ma-lo-invitera-in-messico_05ce6659-0df4-459c-8f10-8e834088b209.html",
+     "data": "2026-12-30T00:54:33+00:00"
+    },
+    {
+     "titolo": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_d7001c9d-316e-4e8a-ad49-311f9daf0cd7.html",
+     "data": "2026-12-30T00:45:37+00:00"
+    },
     {
      "titolo": "Nicaragua, espulso giocatore di baseball per scritta 'Viva Cuba libre' su Instagram",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/nicaragua-espulso-giocatore-di-baseball-per-scritta-viva-cuba-libre-su-instagram_1168bfb9-4ba4-4c62-9302-fe22e057f0e7.html",
@@ -344,36 +374,6 @@
      "titolo": "Díaz-Canel su conversazione con Putin, 'dalla Russia sostegno e solidarietà con Cuba'",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/diaz-canel-su-conversazione-con-putin-dalla-russia-sostegno-e-solidarieta-con_90f2e26e-4367-48d5-a55d-222f7cc55a32.html",
      "data": "2026-12-29T16:41:47+00:00"
-    },
-    {
-     "titolo": "Fissato per il 12 e 13 gennaio il voto di fiducia per Feijoo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/fissato-per-il-12-e-13-gennaio-il-voto-di-fiducia-per-feijoo_13306735-5fe1-41bc-8bf2-9bd48c3993e1.html",
-     "data": "2026-12-29T16:14:58+00:00"
-    },
-    {
-     "titolo": "Putin parla con Diaz-Canel, 'dagli Usa violazione del diritto internazionale'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/putin-parla-con-diaz-canel-dagli-usa-violazione-del-diritto_0304a75f-ce8a-48ff-a2f7-363a622cba6c.html",
-     "data": "2026-12-29T15:26:31+00:00"
-    },
-    {
-     "titolo": "Feijoo, 'ho accettato dal re l'incarico di formare il nuovo governo",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_9e1f99d4-c505-48cb-a636-789533b66d0a.html",
-     "data": "2026-12-29T14:28:56+00:00"
-    },
-    {
-     "titolo": "Spagna, 'Re Felipe VI incarica Feijoo di formare il nuovo governo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/spagna-re-felipe-vi-incarica-feijoo-di-formare-il-nuovo-governo_54cca1d8-c54c-4563-a43b-c2f5d79718e1.html",
-     "data": "2026-12-29T15:26:41+00:00"
-    },
-    {
-     "titolo": "Il Venezuela vara la riforma fiscale, eliminati cinque contributi",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/il-venezuela-vara-la-riforma-fiscale-eliminati-cinque-contributi_802f9ad2-6ebe-4052-83b1-289a34e90bbe.html",
-     "data": "2026-12-29T14:13:47+00:00"
-    },
-    {
-     "titolo": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_7db70247-b5d2-4ea4-8831-b539304ce22a.html",
-     "data": "2026-12-29T12:04:59+00:00"
     }
    ]
   },
