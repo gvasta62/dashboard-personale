@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-29T11:50:29.379366+00:00",
- "data": "2026-12-29",
- "testo": "Nebbia sul Corso\ntra i ferri dell'inferriata\nappesa una bruma",
- "nota": "La brina imbianca le ringhiere lungo la via, immobile nel freddo del mattino.",
+ "aggiornato": "2026-12-30T11:26:37.991515+00:00",
+ "data": "2026-12-30",
+ "testo": "Pioggia dicembre\nsul manubrio arrugginito\npende uno straccio",
+ "nota": "Un manubrio abbandonato sotto la pioggia, con uno straccio dimenticato.",
  "archivio": [
+  {
+   "data": "2026-12-30",
+   "testo": "Pioggia dicembre\nsul manubrio arrugginito\npende uno straccio",
+   "nota": "Un manubrio abbandonato sotto la pioggia, con uno straccio dimenticato."
+  },
   {
    "data": "2026-12-29",
    "testo": "Nebbia sul Corso\ntra i ferri dell'inferriata\nappesa una bruma",
@@ -448,11 +453,6 @@
    "data": "2026-09-30",
    "testo": "Sole d'ottobre\nsul manico del rastrello\nposa una vespa",
    "nota": "Un rastrello appoggiato al muro dell'orto, con una vespa ferma sul legno."
-  },
-  {
-   "data": "2026-09-29",
-   "testo": "Mattino terso\nsul ramo del melograno\nsi apre una crepa",
-   "nota": "Il frutto maturo del melograno che comincia a spaccarsi nell'aria fresca."
   }
  ]
 }
