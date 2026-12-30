@@ -1,10 +1,15 @@
 {
- "aggiornato": "2026-12-29T18:57:32.716595+00:00",
+ "aggiornato": "2026-12-30T00:01:29.111626+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Gli Usa riaprono alle compagnie americane lo spazio aereo su Cuba",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html",
+     "data": "2026-12-29T22:14:04+00:00"
+    },
     {
      "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_b5fdf8f9-68f7-4a4b-8c15-387f64e9d51c.html",
@@ -49,17 +54,22 @@
      "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_08db6a6e-15b3-4ab3-921e-de18eb766579.html",
      "data": "2026-12-29T15:46:26+00:00"
-    },
-    {
-     "titolo": "Guterres in Consiglio Onu, la forza del diritto prevalga sul diritto della forza",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/guterres-in-consiglio-onu-la-forza-del-diritto-prevalga-sul-diritto-della_e02e9aa7-b575-4bde-b192-71e3149d4939.html",
-     "data": "2026-12-29T15:25:42+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "Tg1, indagato per omicidio il figlio della badante trovata morta in Umbria",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/tg1-indagato-per-omicidio-il-figlio-della-badante-trovata-morta-in-umbria_fc34704f-c54a-498b-954b-c191f6753baa.html",
+     "data": "2026-12-29T19:42:19+00:00"
+    },
+    {
+     "titolo": "Donna trovata morta in un fosso a Foligno",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/donna-trovata-morta-in-un-fosso-a-foligno_712f1c35-1c9b-492e-8e8d-1f34051af8b3.html",
+     "data": "2026-12-29T19:26:21+00:00"
+    },
     {
      "titolo": "Befana Running a Sant'Eraclio di Foligno",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/29/befana-running-a-santeraclio-di-foligno_d95794d0-2f42-4f7c-948c-fe01cfd0659b.html",
@@ -108,17 +118,7 @@
     {
      "titolo": "Anziana e badante morte, si fa strada l'ipotesi del duplice omicidio",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/29/anziana-e-badante-morte-si-fa-strada-lipotesi-del-duplice-omicidio_9143e671-33a5-4875-a14a-4a5caf09353c.html",
-     "data": "2026-12-29T11:09:13+00:00"
-    },
-    {
-     "titolo": "Tramonta ipotesi omicidio-suicidio per le due donne trovate morte in casa",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/29/tramonta-ipotesi-omicidio-suicidio-per-le-due-donne-trovate-morte-in-casa_1ebb0597-7902-4c08-b395-7f6a4b541f00.html",
-     "data": "2026-12-29T07:54:39+00:00"
-    },
-    {
-     "titolo": "Anziana morta con badante, aveva cuscino sul volto",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/28/anziana-morta-con-badante-aveva-cuscino-sul-volto_52c18fcd-eae3-4e08-b1cd-dd7b1861eb26.html",
-     "data": "2026-12-28T20:08:08+00:00"
+     "data": "2026-12-29T20:50:47+00:00"
     }
    ]
   },
@@ -126,19 +126,34 @@
    "nome": "Cronaca",
    "voci": [
     {
+     "titolo": "Tg1, indagato per omicidio il figlio della badante trovata morta in Umbria",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/tg1-indagato-per-omicidio-il-figlio-della-badante-trovata-morta-in-umbria_029c45cd-3785-4c73-a7fb-b7af3472106b.html",
+     "data": "2026-12-29T19:42:23+00:00"
+    },
+    {
+     "titolo": "Donna trovata morta in un fosso alla periferia di Foligno",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/donna-trovata-morta-in-un-fosso-a-foligno_3891c7b5-da09-48a3-b5d1-d11b73379791.html",
+     "data": "2026-12-29T19:43:58+00:00"
+    },
+    {
+     "titolo": "Ragazza uccisa a Bologna, si pensa sia una giovane scomparsa",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-uccisa-a-bologna-si-vaglia-la-segnalazione-su-una-giovane-scomparsa_3a636a45-87ad-4597-8825-d85278fdbe6e.html",
+     "data": "2026-12-29T22:56:11+00:00"
+    },
+    {
      "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_5d53d73a-18b6-456e-9276-3ddaf70a6a3f.html",
      "data": "2026-12-29T18:54:22+00:00"
     },
     {
-     "titolo": "Ragazza morta in casa a Bologna, ipotesi omicidio",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ragazza-morta-in-casa-a-bologna-ipotesi-omicidio_3a636a45-87ad-4597-8825-d85278fdbe6e.html",
-     "data": "2026-12-29T18:51:10+00:00"
-    },
-    {
      "titolo": "Prefetto Roma 'omicidio molto grave, droga piaga per la città'",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/prefetto-roma-omicidio-molto-grave-droga-piaga-per-la-citta_b864f718-5176-4359-b35f-0a03a2803c9b.html",
      "data": "2026-12-29T18:23:45+00:00"
+    },
+    {
+     "titolo": "Morti tre escursionisti, nel Bellunese, nel Bresciano e in Abruzzo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/morti-tre-escursionisti-nel-bellunese-nel-bresciano-e-in-abruzzo_d3ace40f-a0af-4856-aad8-323d93295e0a.html",
+     "data": "2026-12-29T19:53:59+00:00"
     },
     {
      "titolo": "Cicciobello contro Bimbobello, guerra dei bambolotti in tribunale",
@@ -169,27 +184,17 @@
      "titolo": "Escursionista scivola sul sentiero davanti alla moglie e muore",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/escursionista-scivola-sul-sentiero-davanti-alla-moglie-e-muore_6e669b39-1851-4aa4-af35-ffb8a840ca18.html",
      "data": "2026-12-29T16:41:31+00:00"
-    },
-    {
-     "titolo": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_0f3cbf8f-1b26-4525-8bd1-662eefa968f2.html",
-     "data": "2026-12-29T16:29:23+00:00"
-    },
-    {
-     "titolo": "Ranucci ai pm: 'Lavitola mi disse che Salvini mi faceva spiare'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
-     "data": "2026-12-29T16:24:37+00:00"
-    },
-    {
-     "titolo": "Si lancia con mini-paracadute dalla Torre di Pisa e atterra incolume",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/si-lancia-con-mini-paracadute-dalla-torre-di-pisa-e-atterra-incolume_7cfff16b-be35-40cd-ad5e-7e402532dfec.html",
-     "data": "2026-12-29T16:20:37+00:00"
     }
    ]
   },
   "politica": {
    "nome": "Politica",
    "voci": [
+    {
+     "titolo": "Salvini, il Consiglio federale é andato bene, termina una giornata ricca",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/salvini-il-consiglio-federale-e-andato-bene-termina-una-giornata-ricca_22c35b42-7461-44b6-8f84-e05eef7b5a97.html",
+     "data": "2026-12-29T20:00:30+00:00"
+    },
     {
      "titolo": "La manovra è legge. Le opposizioni: 'Per fortuna è l'ultima'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
@@ -238,17 +243,7 @@
     {
      "titolo": "Il governo non strappa con Trump, l'opposizione insorge. Tajani: 'Nessuna criticità per gli italiani a Cuba'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html",
-     "data": "2026-12-29T18:02:46+00:00"
-    },
-    {
-     "titolo": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_22e404c6-861f-4a1d-8b16-9a5409e5d103.html",
-     "data": "2026-12-28T20:45:18+00:00"
-    },
-    {
-     "titolo": "Ultima battaglia in Aula sulla manovra. Il governo pone la fiducia, le opposizioni all'attacco",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html",
-     "data": "2026-12-28T20:51:47+00:00"
+     "data": "2026-12-29T23:01:11+00:00"
     }
    ]
   },
@@ -283,7 +278,7 @@
     {
      "titolo": "Manovra, famiglie, imprese, sanità, scuola: tutte le misure",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html",
-     "data": "2026-12-29T17:12:42+00:00"
+     "data": "2026-12-29T19:51:03+00:00"
     },
     {
      "titolo": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
@@ -320,6 +315,26 @@
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Nicaragua, espulso giocatore di baseball per scritta 'Viva Cuba libre' su Instagram",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/nicaragua-espulso-giocatore-di-baseball-per-scritta-viva-cuba-libre-su-instagram_1168bfb9-4ba4-4c62-9302-fe22e057f0e7.html",
+     "data": "2026-12-29T22:40:31+00:00"
+    },
+    {
+     "titolo": "Gli Usa riaprono alle compagnie americane lo spazio aereo su Cuba",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_67f86a10-fb6d-47b1-83dd-ddbd06a6c1c6.html",
+     "data": "2026-12-29T22:14:20+00:00"
+    },
+    {
+     "titolo": "In Brasile governo avvia procedura per contromisure commerciali contro l'Ue",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/in-brasile-governo-avvia-procedura-per-contromisure-commerciali-contro-lue_5c19f2b1-5c47-431d-b020-e26cbbe16e63.html",
+     "data": "2026-12-29T21:13:55+00:00"
+    },
+    {
+     "titolo": "L'allerta inondazioni passa dal Paraguay all'Argentina, 24 porti a rischio evacuazione",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lallerta-inondazioni-passa-dal-paraguay-allargentina-24-porti-a-rischio-evacuazione_19fa3e83-217e-46c6-8783-86ee71343471.html",
+     "data": "2026-12-29T20:38:57+00:00"
+    },
     {
      "titolo": "Milei vende la cittadinanza argentina per 500 mila dollari o un milione in bond",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/milei-vende-la-cittadinanza-argentina-per-500-mila-dollari-o-un-milione-in-bond_fb466add-1697-4dec-bcf3-61a0e3bc243f.html",
@@ -359,26 +374,6 @@
      "titolo": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_7db70247-b5d2-4ea4-8831-b539304ce22a.html",
      "data": "2026-12-29T12:04:59+00:00"
-    },
-    {
-     "titolo": "Slovacchia, 'nel testo Ue su Cuba neppure indicati gli Usa come responsabili'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/slovacchia-nel-testo-ue-su-cuba-neppure-indicati-gli-usa-come-responsabili_f8af6840-4b23-4e79-a428-655720407d1a.html",
-     "data": "2026-12-29T12:05:00+00:00"
-    },
-    {
-     "titolo": "L'opposizione a Cuba, 'almeno 4 attivisti arrestati nelle ultime ore'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/29/lopposizione-a-cuba-almeno-4-attivisti-arrestati-nelle-ultime-ore_8a7a222f-ce71-43c3-ae3d-d5639cf2b265.html",
-     "data": "2026-12-29T10:35:26+00:00"
-    },
-    {
-     "titolo": "La Cina esorta aziende a rafforzare la cybersecurity dopo gli attacchi hacker con l'Ia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/29/la-cina-esorta-aziende-a-rafforzare-la-cybersecurity-dopo-gli-attacchi-hacker-con_7c69c18e-95ec-4e0f-9b33-40ab06eff3fb.html",
-     "data": "2026-12-29T10:07:26+00:00"
-    },
-    {
-     "titolo": "Saddam Haftar promette di lavorare per la riunificazione della Libia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/africa/2026/12/29/saddam-haftar-promette-di-lavorare-per-la-riunificazione-della-libia_3e7e951c-161c-43fd-aac4-a4f1c618d38f.html",
-     "data": "2026-12-29T10:05:49+00:00"
     }
    ]
   },
@@ -451,6 +446,31 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Premier: Everton-City a reti bianche, super parata sostituto di Donnarumma",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-everton-city-a-reti-bianche-super-parata-sostituto-di-donnarumma_424eb5b9-8802-4d53-80ee-66f1e2d2a63d.html",
+     "data": "2026-12-29T22:27:54+00:00"
+    },
+    {
+     "titolo": "Sci: da Coppa Europa a 10 anni Oberholz,al via programma tra sport e cultura Obereggen",
+     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/sci-da-coppa-europa-a-10-anni-oberholzal-via-programma-tra-sport-e-cultura_aa25394c-e766-4786-8620-9a25d470c911.html",
+     "data": "2026-12-29T20:07:42+00:00"
+    },
+    {
+     "titolo": "Basket: Schio vince la Supercoppa femminile, battuta Venezia 74-62",
+     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/basket-schio-vince-la-supercoppa-femminile-battuta-venezia-74-62_3631dfa2-ab1c-47ce-90e7-10aa3a43d004.html",
+     "data": "2026-12-29T19:33:07+00:00"
+    },
+    {
+     "titolo": "Premier: la scelta di Maresca, Donnarumma fuori dopo gli ultimi errori",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-la-scelta-di-maresca-donnarumma-fuori-dopo-gli-ultimi-errori_39d605bb-7e52-4397-9f49-2d1ecf6ec7e9.html",
+     "data": "2026-12-29T19:20:18+00:00"
+    },
+    {
+     "titolo": "Nba: Green saluta i Warriors dopo 14 anni, a Golden State arriva Davis",
+     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/nba-green-saluta-i-warriors-dopo-14-anni-a-golden-state-arriva-davis_cd9558be-50ec-461a-acaf-be6972cd7833.html",
+     "data": "2026-12-29T19:12:01+00:00"
+    },
+    {
      "titolo": "Capodanno: al via la 15/a edizione della Atleticom We Run Rome",
      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/capodanno-al-via-la-15a-edizione-della-atleticom-we-run-rome_d0cd504b-cf6b-4442-b43a-956102563254.html",
      "data": "2026-12-29T18:38:09+00:00"
@@ -484,31 +504,6 @@
      "titolo": "Kimi, Sara e gli altri, la gioventù dorata del 2026",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/kimi-sara-e-gli-altri-la-gioventu-dorata-del-2026_cab978b6-92a4-442f-9298-2c1164f558b6.html",
      "data": "2026-12-29T16:02:49+00:00"
-    },
-    {
-     "titolo": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone_ac2710f5-e53e-4e7a-9109-0ec5bfdc46cd.html",
-     "data": "2026-12-29T14:23:05+00:00"
-    },
-    {
-     "titolo": "Serie B: Fabio Liverani nuovo tecnico del Vicenza",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-fabio-liverani-nuovo-tecnico-del-vicenza_7d491830-bc96-40c1-9cd7-619b4cf098fe.html",
-     "data": "2026-12-29T14:00:09+00:00"
-    },
-    {
-     "titolo": "Non solo campioni, i dieci oggetti da ricordare del 2026",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/non-solo-campioni-i-dieci-oggetti-da-ricordare-del-2026_1f0855f5-ae94-4325-ba2e-bc8ee83496da.html",
-     "data": "2026-12-29T16:01:52+00:00"
-    },
-    {
-     "titolo": "Ghiaccio al Colosseo, oltre 35mila presenze tra pattinaggio e curling",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/ghiaccio-al-colosseo-oltre-35mila-presenze-tra-pattinaggio-e-curling_bae2a667-5299-4ba4-b66d-3542255d29f4.html",
-     "data": "2026-12-29T13:39:18+00:00"
-    },
-    {
-     "titolo": "Calcio: offese a Inzaghi e Palermo, procura Figc apre indagine su Izzo",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-offese-a-inzaghi-e-palermo-procura-fic-apre-indagine-su-izzo_489a8459-9a18-4089-9a58-e121616cedd2.html",
-     "data": "2026-12-29T13:26:00+00:00"
     }
    ]
   }
