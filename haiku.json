@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-30T11:26:37.991515+00:00",
- "data": "2026-12-30",
- "testo": "Pioggia dicembre\nsul manubrio arrugginito\npende uno straccio",
- "nota": "Un manubrio abbandonato sotto la pioggia, con uno straccio dimenticato.",
+ "aggiornato": "2026-12-31T11:44:50.666887+00:00",
+ "data": "2026-12-31",
+ "testo": "Ultimo giorno\nnella pozza del vicolo\nnuota un petardo",
+ "nota": "Un petardo bagnato galleggia in una pozza d'acqua piovana, fine d'anno.",
  "archivio": [
+  {
+   "data": "2026-12-31",
+   "testo": "Ultimo giorno\nnella pozza del vicolo\nnuota un petardo",
+   "nota": "Un petardo bagnato galleggia in una pozza d'acqua piovana, fine d'anno."
+  },
   {
    "data": "2026-12-30",
    "testo": "Pioggia dicembre\nsul manubrio arrugginito\npende uno straccio",
@@ -448,11 +453,6 @@
    "data": "2026-10-01",
    "testo": "Nuvola in fuga\nsul coppo del tetto basso\nscivola un'ombra",
    "nota": "Il cielo a tratti coperto muove ombre veloci sui tetti perugini."
-  },
-  {
-   "data": "2026-09-30",
-   "testo": "Sole d'ottobre\nsul manico del rastrello\nposa una vespa",
-   "nota": "Un rastrello appoggiato al muro dell'orto, con una vespa ferma sul legno."
   }
  ]
 }
