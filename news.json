@@ -1,10 +1,25 @@
 {
- "aggiornato": "2026-12-30T20:56:33.306264+00:00",
+ "aggiornato": "2026-12-31T01:25:53.892745+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html",
+     "data": "2026-12-31T00:59:25+00:00"
+    },
+    {
+     "titolo": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_be5843c7-c1d7-4938-8efb-7a871e6ed557.html",
+     "data": "2026-12-31T00:41:08+00:00"
+    },
+    {
+     "titolo": "Presidente Corte Suprema israeliana, 'i coloni violenti sono terroristi ebrei'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/presidente-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei_b0fd6d27-9b17-4d32-9485-0f5d4b288e56.html",
+     "data": "2026-12-30T22:04:14+00:00"
+    },
     {
      "titolo": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html",
@@ -39,27 +54,17 @@
      "titolo": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
      "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/lo-spread-tra-btp-e-bund-chiude-sopra-i-107-punti_ea5a62a9-bcef-4145-8886-44a6bc05b9cf.html",
      "data": "2026-12-30T17:10:46+00:00"
-    },
-    {
-     "titolo": "Kering chiude in Borsa a -2%, resta su minimi 10 anni",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_6717f19c-59fb-46c8-bf89-8cabfd1c91df.html",
-     "data": "2026-12-30T17:09:43+00:00"
-    },
-    {
-     "titolo": "Giovani democratici, il voto ai sedicenni alle primarie per noi è identitario",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_c557a503-36e5-4196-a9bb-9fe1b6ac7903.html",
-     "data": "2026-12-30T16:56:33+00:00"
-    },
-    {
-     "titolo": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_85d733ef-796f-419d-8bcb-fd52a6a81fb5.html",
-     "data": "2026-12-30T16:55:45+00:00"
     }
    ]
   },
   "umbria": {
    "nome": "Umbria",
    "voci": [
+    {
+     "titolo": "A Terni si terrà la serata musicale di Capodanno a piazzale Bosco",
+     "link": "https://www.ansa.it/umbria/notizie/2026/12/30/a-terni-si-terra-la-serata-musicale-di-capodanno-a-piazzale-bosco_8a0295aa-07d0-40b9-bbd8-eddac889fb29.html",
+     "data": "2026-12-30T21:37:12+00:00"
+    },
     {
      "titolo": "Umbria Jazz Winter al via, Orvieto si accende di musica",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/30/umbria-jazz-winter-al-via-orvieto-si-accende-di-musica_7397c168-de28-4462-8196-1ab2196b9953.html",
@@ -79,11 +84,6 @@
      "titolo": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
      "link": "https://www.ansa.it/umbria/notizie/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_1cd1bd10-9f05-46f9-bfee-1bb0ddfb0933.html",
      "data": "2026-12-30T17:46:53+00:00"
-    },
-    {
-     "titolo": "Slitta l'evento organizzato dal Comune di Terni per la sera di Capodanno",
-     "link": "https://www.ansa.it/umbria/notizie/2026/12/30/slitta-levento-organizzato-dal-comune-di-terni-per-la-sera-di-capodanno_6042b094-a7c9-4c10-91af-b3789137108c.html",
-     "data": "2026-12-30T17:43:36+00:00"
     },
     {
      "titolo": "Il questore di Terni Mosca, 'c'è da fare, ma siamo sul pezzo'",
@@ -203,7 +203,7 @@
     {
      "titolo": "'Primarie aperte al voto dei sedicenni'. E al centro si affollano i candidati",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_558762a5-3bfe-4c7c-b2bd-4fa9e6619400.html",
-     "data": "2026-12-30T19:22:56+00:00"
+     "data": "2026-12-30T22:22:45+00:00"
     },
     {
      "titolo": "Salvini, dalle parole ai fatti, per il 2027 10.000 militari,saranno in ogni capoluogo",
@@ -235,6 +235,11 @@
   "economia": {
    "nome": "Economia",
    "voci": [
+    {
+     "titolo": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_e745bdb7-73e1-4e88-94bf-697860a17db8.html",
+     "data": "2026-12-31T00:41:08+00:00"
+    },
     {
      "titolo": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html",
@@ -289,17 +294,37 @@
      "titolo": "De Meo, affermazioni su clienti e team fuori luogo, me ne scuso",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/de-meo-affermazioni-su-clienti-e-team-fuori-luogo-me-ne-scuso_b7c6ecd9-1091-4cec-addc-b41cc555de3e.html",
      "data": "2026-12-30T14:29:34+00:00"
-    },
-    {
-     "titolo": "Fipe, a Capodanno saranno stappate 1,4 milioni di bottiglie nei ristoranti",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/fipe-a-capodanno-saranno-stappate-14-milioni-di-bottiglie-nei-ristoranti_671966ae-07a0-450b-89d1-745495f5574f.html",
-     "data": "2026-12-30T14:32:42+00:00"
     }
    ]
   },
   "mondo": {
    "nome": "Mondo",
    "voci": [
+    {
+     "titolo": "Raid Usa a Cuba, per Sheinbaum 'pochissimi Paesi hanno sostenuto l'attacco'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/raid-usa-a-cuba-per-sheinbaum-pochissimi-paesi-hanno-sostenuto-lattacco_cb15272b-c417-404a-888e-0edc44545221.html",
+     "data": "2026-12-31T01:00:56+00:00"
+    },
+    {
+     "titolo": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_5c0f2696-adbc-46d3-95be-4f18479930a6.html",
+     "data": "2026-12-31T00:59:40+00:00"
+    },
+    {
+     "titolo": "Riprendono i voli charter da Miami a Cuba",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/riprendono-i-voli-charter-da-miami-a-cuba_f0b09d12-00fb-4f8e-8f78-d850cbafd91f.html",
+     "data": "2026-12-31T00:20:01+00:00"
+    },
+    {
+     "titolo": "Rodrigo Paz, 'sosteniamo tutto ciò che favorisce la libertà a Cuba'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/rodrigo-paz-sosteniamo-tutto-cio-che-favorisce-la-liberta-a-cuba_adf2056d-ea12-438c-af7f-5980429b2395.html",
+     "data": "2026-12-30T21:02:59+00:00"
+    },
+    {
+     "titolo": "Argentina, almeno 37 morti per il caldo estremo nel nord-ovest",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/argentina-almeno-37-morti-per-il-caldo-estremo-nel-nord-ovest_0c2d59c3-1c74-4c0c-8210-1466b8faf14a.html",
+     "data": "2026-12-30T21:02:29+00:00"
+    },
     {
      "titolo": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_e7b8e870-9691-46bb-b14e-9fa5467f5744.html",
@@ -334,31 +359,6 @@
      "titolo": "Corte suprema nega a Bolsonaro lo sconto di pena previsto dalla nuova legge",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/corte-suprema-nega-a-bolsonaro-lo-sconto-di-pena-previsto-dalla-nuova-legge_52c45a1c-8870-4336-af9a-c7ac8a05b377.html",
      "data": "2026-12-30T19:23:45+00:00"
-    },
-    {
-     "titolo": "Esperti in evacuazioni, migliaia di statunitensi rischiano di rimanere bloccati a Cuba",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/esperti-in-evacuazioni-migliaia-di-statunitensi-rischiano-di-rimanere-bloccati-a-cuba_d509faa1-1c52-48f0-a41d-ea5d1d2af7bb.html",
-     "data": "2026-12-30T19:21:58+00:00"
-    },
-    {
-     "titolo": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_fd55eca9-2fe4-4c3d-bbae-25dead714675.html",
-     "data": "2026-12-30T17:39:15+00:00"
-    },
-    {
-     "titolo": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_9258b627-e02d-485d-8400-2700e57eaede.html",
-     "data": "2026-12-30T16:55:45+00:00"
-    },
-    {
-     "titolo": "Escalation di violenza in Colombia, maxi taglia sul guerrigliero più ricercato",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/escalation-di-violenza-in-colombia-maxi-taglia-sul-guerrigliero-piu-ricercato_ebb20718-2518-4c4c-a723-066155230768.html",
-     "data": "2026-12-30T16:37:54+00:00"
-    },
-    {
-     "titolo": "Milei accusa Cuba di aver spiato e cercato di destabilizzare l'Argentina",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/30/milei-accusa-cuba-di-aver-spiato-e-cercato-di-destabilizzare-largentina_0197be35-65a1-4f2b-bc7e-e2f7b245f6b1.html",
-     "data": "2026-12-30T15:45:31+00:00"
     }
    ]
   },
@@ -431,6 +431,31 @@
    "nome": "Sport",
    "voci": [
     {
+     "titolo": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
+     "data": "2026-12-30T22:45:25+00:00"
+    },
+    {
+     "titolo": "Djokovic \"Lorenzo ha giocato in modo incredibile, meritava di vincere\"",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+     "data": "2026-12-30T22:21:21+00:00"
+    },
+    {
+     "titolo": "Eurolega: Virtus Bologna-Olimpia Milano 84-100",
+     "link": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/30/eurolega-virtus-bologna-olimpia-milano-84-100_40708859-6b56-4c4c-9bbd-fb02be36ff22.html",
+     "data": "2026-12-30T22:14:00+00:00"
+    },
+    {
+     "titolo": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+     "data": "2026-12-30T23:13:42+00:00"
+    },
+    {
+     "titolo": "Musetti batte Djokovic e vince il Six Kings Slam",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
+     "data": "2026-12-30T21:19:12+00:00"
+    },
+    {
      "titolo": "Calciomercato: Andrè raggiunge il Napoli, Roma idea Chiesa",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calciomercato-andre-raggiunge-il-napoli-roma-idea-chiesa_4095df78-654e-4694-9d26-23569e15a108.html",
      "data": "2026-12-30T19:12:07+00:00"
@@ -451,11 +476,6 @@
      "data": "2026-12-30T19:11:39+00:00"
     },
     {
-     "titolo": "Tennis: Six Kings Slam, Alcaraz batte Zverev e chiude al terzo posto",
-     "link": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-six-kings-slam-alcaraz-batte-zverev-e-chiude-al-terzo-posto_194202da-b0e2-4e17-8725-35c00b149a09.html",
-     "data": "2026-12-30T19:57:40+00:00"
-    },
-    {
      "titolo": "Calcio: 'Giocare 10 contro 10'. Provocazione di Del Piero fa discutere",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calcio-giocare-10-contro-10.-provocazione-di-del-piero-fa-discutere_1ae39d35-69d8-488e-b54d-aeac0a1ef398.html",
      "data": "2026-12-30T19:14:57+00:00"
@@ -469,26 +489,6 @@
      "titolo": "Tamberi e Battocletti sono gli atleti italiani dell'anno Fidal",
      "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/tamberi-e-battocletti-sono-gli-atleti-italiani-dellanno-fidal_80d7e5b0-9b64-458d-9acf-e5bfde494ec8.html",
      "data": "2026-12-30T16:39:10+00:00"
-    },
-    {
-     "titolo": ">>>ANSA/Diogenes morto in mare, per calcio del Brasile un' altra fine d'anno tragica",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/ansadiogenes-morto-in-mare-per-calcio-del-brasile-un-altra-fine-danno_227de6e1-f6b9-473b-acd0-af89626626de.html",
-     "data": "2026-12-30T16:14:30+00:00"
-    },
-    {
-     "titolo": "Manovra: Pella (FI), 1,5 milioni ai Cammini del Benessere, traguardo di sport e salute",
-     "link": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/manovra-pella-fi-15-milioni-ai-cammini-del-benessere-traguardo-di-sport-e-salute_7cb45976-4128-4d6b-bd72-862335d24d45.html",
-     "data": "2026-12-30T15:40:05+00:00"
-    },
-    {
-     "titolo": "Serie A: tutti a caccia della Lazio, tre turni di fila inaugurano 2027",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/serie-a-tutti-a-caccia-della-lazio-tre-turni-di-fila-inaugurano-2027_73fc018e-183f-4d2c-b810-c5fe41de2c4a.html",
-     "data": "2026-12-30T15:47:03+00:00"
-    },
-    {
-     "titolo": "Serie A: Roma-Frosinone in campo il 2 gennaio alle 18 DIRETTA",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-roma-frosinone-in-campo-il-2-gennaio-alle-18-diretta_f9a54f7c-f968-43b7-8d95-95ab92638d52.html",
-     "data": "2026-12-30T15:34:40+00:00"
     }
    ]
   }
