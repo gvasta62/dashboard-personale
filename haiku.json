@@ -1,9 +1,14 @@
 {
- "aggiornato": "2026-12-31T11:44:50.666887+00:00",
- "data": "2026-12-31",
- "testo": "Ultimo giorno\nnella pozza del vicolo\nnuota un petardo",
- "nota": "Un petardo bagnato galleggia in una pozza d'acqua piovana, fine d'anno.",
+ "aggiornato": "2027-01-01T11:58:39.564393+00:00",
+ "data": "2027-01-01",
+ "testo": "Primo dell'anno\nsul cancello di ferro\nspenta una lampadina",
+ "nota": "Una lampadina bruciata resta attaccata al cancello dopo la festa.",
  "archivio": [
+  {
+   "data": "2027-01-01",
+   "testo": "Primo dell'anno\nsul cancello di ferro\nspenta una lampadina",
+   "nota": "Una lampadina bruciata resta attaccata al cancello dopo la festa."
+  },
   {
    "data": "2026-12-31",
    "testo": "Ultimo giorno\nnella pozza del vicolo\nnuota un petardo",
@@ -448,11 +453,6 @@
    "data": "2026-10-02",
    "testo": "Cielo coperto\nsul cerchio della botte\nsiede una mosca",
    "nota": "In cantina, sul legno curvo di una botte, una mosca immobile nella luce grigia."
-  },
-  {
-   "data": "2026-10-01",
-   "testo": "Nuvola in fuga\nsul coppo del tetto basso\nscivola un'ombra",
-   "nota": "Il cielo a tratti coperto muove ombre veloci sui tetti perugini."
   }
  ]
 }
