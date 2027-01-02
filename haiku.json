@@ -1,9 +1,14 @@
 {
- "aggiornato": "2027-01-01T11:58:39.564393+00:00",
- "data": "2027-01-01",
- "testo": "Primo dell'anno\nsul cancello di ferro\nspenta una lampadina",
- "nota": "Una lampadina bruciata resta attaccata al cancello dopo la festa.",
+ "aggiornato": "2027-01-02T10:58:19.180381+00:00",
+ "data": "2027-01-02",
+ "testo": "Scroscia il temporale\nsotto la tegola storta\ncrepita un nido",
+ "nota": "Durante il temporale, un nido vuoto sotto una tegola trema ai tuoni.",
  "archivio": [
+  {
+   "data": "2027-01-02",
+   "testo": "Scroscia il temporale\nsotto la tegola storta\ncrepita un nido",
+   "nota": "Durante il temporale, un nido vuoto sotto una tegola trema ai tuoni."
+  },
   {
    "data": "2027-01-01",
    "testo": "Primo dell'anno\nsul cancello di ferro\nspenta una lampadina",
@@ -448,11 +453,6 @@
    "data": "2026-10-03",
    "testo": "Nubi a tratti chiare\nsul bordo della fontana\nbeve un passero",
    "nota": "Un passero si abbevera all'acqua della fontana, sotto un cielo variabile."
-  },
-  {
-   "data": "2026-10-02",
-   "testo": "Cielo coperto\nsul cerchio della botte\nsiede una mosca",
-   "nota": "In cantina, sul legno curvo di una botte, una mosca immobile nella luce grigia."
   }
  ]
 }
