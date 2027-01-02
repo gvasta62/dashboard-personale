@@ -1,10 +1,25 @@
 {
- "aggiornato": "2027-01-01T23:54:01.924117+00:00",
+ "aggiornato": "2027-01-02T03:46:09.805732+00:00",
  "fonte": "ANSA.it",
  "categorie": {
   "ultimaora": {
    "nome": "Ultima ora",
    "voci": [
+    {
+     "titolo": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_931c5ae4-02e7-4efd-ad59-865e2271e118.html",
+     "data": "2027-01-02T03:28:56+00:00"
+    },
+    {
+     "titolo": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_8850c5ab-b825-4361-a7d5-6cb795c52200.html",
+     "data": "2027-01-02T03:26:12+00:00"
+    },
+    {
+     "titolo": "Trump, 'è più facile sconfiggere l'Iran che fare un accordo'",
+     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_a68970a5-68e8-4384-b731-fba78b3fc790.html",
+     "data": "2027-01-02T03:24:21+00:00"
+    },
     {
      "titolo": "Axios, Usa e Israele hanno lanciato attacco a Iran",
      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_05e171f2-cdda-4a82-8b81-207db5f79961.html",
@@ -39,21 +54,6 @@
      "titolo": "Media, via libera commissione a piano Trump su quattro progetti a Washington",
      "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/media-via-libera-commissione-a-piano-trump-su-quattro-progetti-a-washington_1b4fab57-e863-444d-a899-4bc8e1a27f35.html",
      "data": "2027-01-01T17:05:23+00:00"
-    },
-    {
-     "titolo": "Axios, vertici 007 Usa avevano avvisato su crescenti capacità di Cuba nei droni",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/axios-vertici-007-usa-avevano-avvisato-su-crescenti-capacita-di-cuba-nei_2bb242a0-0168-4089-bdb3-3f6df45dda2d.html",
-     "data": "2027-01-01T16:58:34+00:00"
-    },
-    {
-     "titolo": "Ufficiale cubano, 'droni nel sito bombardato dagli Usa erano solo a scopo difensivo'",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/ufficiale-cubano-droni-nel-sito-bombardato-dagli-usa-erano-solo_d5fc7a7b-9338-454c-b8a8-630ff68056e1.html",
-     "data": "2027-01-01T16:57:31+00:00"
-    },
-    {
-     "titolo": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
-     "link": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_96f5f080-7c13-4742-a476-629f8efa3646.html",
-     "data": "2027-01-01T16:02:00+00:00"
     }
    ]
   },
@@ -301,6 +301,26 @@
    "nome": "Mondo",
    "voci": [
     {
+     "titolo": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/axios-per-israele-khamenei-e-stato-ucciso-ma-non-e-ancora-confermato_84921189-4ec6-49a9-ab89-9389d0e1cb68.html",
+     "data": "2027-01-02T03:29:12+00:00"
+    },
+    {
+     "titolo": "Media Iran, 'nell'attacco ucciso Jalili, collaboratore di Khamenei'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/media-iran-nellattacco-ucciso-jalili-collaboratore-di-khamenei_532b00cd-0ed2-4adb-a46f-13f3898ff733.html",
+     "data": "2027-01-02T03:26:12+00:00"
+    },
+    {
+     "titolo": "Trump, 'è più facile sconfiggere l'Iran che fare un accordo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/02/trump-e-piu-facile-sconfiggere-liran-che-fare-un-accordo_e7cd0515-1f30-4a37-932a-eb828de6693a.html",
+     "data": "2027-01-02T03:24:23+00:00"
+    },
+    {
+     "titolo": "Messico, la settimana lavorativa scende da 48 a 46 ore",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/messico-la-settimana-lavorativa-scende-da-48-a-46-ore_bb10ef5a-490e-48ff-afb2-7041583bb2fd.html",
+     "data": "2027-01-02T00:57:05+00:00"
+    },
+    {
      "titolo": "Lula attacca Putin e Trump, 'falsi pretesti per le guerre'",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/02/lula-attacca-putin-e-trump-falsi-pretesti-per-le-guerre_d1177b94-b5f6-45c6-8344-2d06b3b4ca55.html",
      "data": "2027-01-01T23:37:46+00:00"
@@ -339,26 +359,6 @@
      "titolo": "Ex ambasciatore cubano, 'i Castro preferirebbero morire piuttosto che lasciare Cuba'",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2027/01/01/ex-ambasciatore-cubano-i-castro-preferirebbero-morire-piuttosto-che-lasciare-cuba_30bad366-08fc-472b-9a07-d9cbc8cf385f.html",
      "data": "2027-01-01T17:18:34+00:00"
-    },
-    {
-     "titolo": "Musk l'uomo più ricco del mondo nel 2026, ha un patrimonio di 953 miliardi",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/musk-luomo-piu-ricco-del-mondo-nel-2026-ha-un-patrimonio-di-953_96d6550a-8210-4d96-adbf-38872ecac1dc.html",
-     "data": "2027-01-01T17:09:37+00:00"
-    },
-    {
-     "titolo": "Manifestazioni Hezbollah in Libano, oltre 20 militari feriti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/manifestazioni-hezbollah-in-libano-oltre-20-militari-feriti_7fe5fc35-ea34-458b-a506-e0864326ba2c.html",
-     "data": "2027-01-01T17:06:48+00:00"
-    },
-    {
-     "titolo": "Media, via libera commissione a piano Trump su quattro progetti a Washington",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/media-via-libera-commissione-a-piano-trump-su-quattro-progetti-a-washington_be45b580-74c6-4857-afc1-82b90c8f6c20.html",
-     "data": "2027-01-01T17:05:27+00:00"
-    },
-    {
-     "titolo": "Eisenkot, ogni decisione sull'Iran si baserà solo sull'interesse a lungo termine",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/eisenkot-ogni-decisione-sulliran-si-basera-solo-sullinteresse-a-lungo-termine_46892728-a912-4f52-a303-f7e277073fb4.html",
-     "data": "2027-01-01T17:03:19+00:00"
     }
    ]
   },
